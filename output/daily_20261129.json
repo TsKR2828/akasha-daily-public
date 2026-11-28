@@ -1,0 +1,2010 @@
+{
+  "reportId": "daily_20261129",
+  "date": "2026-11-29",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-11-29T05:22:20.175404+08:00",
+  "status": "ok",
+  "warnings": [],
+  "sections": [
+    {
+      "beat": "INTL",
+      "title": "國際大事",
+      "emoji": "🌍",
+      "items": [
+        {
+          "event_id": "daily_20261129_evt_019",
+          "headline": "台灣地方選舉執政黨增席",
+          "context": "路透社報導，台灣這次地方選舉，執政黨拿下不少斬獲。這場選舉也受到中國方面關注。",
+          "beat": "INTL",
+          "thread_text": "🇹🇼 台灣相關 —— 路透社報導，台灣這次地方選舉，執政黨拿下不少斬獲。同一場選舉，也受到中國方面關注。",
+          "threads_text": "🇹🇼 台灣相關 —— 路透社報導，台灣這次地方選舉開票結果出爐，執政黨拿下不少斬獲。中國方面也密切關注這場選舉的結果。",
+          "voice_text": "這則跟台灣有關。台灣這次地方選舉，執政黨拿下不少斬獲。中國方面也在關注這場選舉的結果。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🇹🇼 台灣相關 —— 路透社報導，台灣這次地方選舉，執政黨拿下不少斬獲。同一場選舉，也受到中國方面關注。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "🇹🇼 台灣相關 —— 路透社報導，台灣這次地方選舉開票結果出爐，執政黨拿下不少斬獲。中國方面也密切關注這場選舉的結果。"
+              ]
+            },
+            "voice": {
+              "text": "這則跟台灣有關。台灣這次地方選舉，執政黨拿下不少斬獲。中國方面也在關注這場選舉的結果。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Ruling party makes gains in Taiwan local elections watched by China Reuters",
+              "title": "Ruling party makes gains in Taiwan local elections watched by China - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
+              "published_at": "2026-11-28T08:01:00+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "台灣這次地方選舉，執政黨拿下不少斬獲。",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Ruling party makes gains in Taiwan local elections watched by China - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "這場選舉受到中國方面關注。",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Ruling party makes gains in Taiwan local elections watched by China - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": true,
+          "selection_score": 70,
+          "tw_highlight_reason": "Mentions Taiwan in context of election、China.",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "taiwan_related_foreign_report; source_tier_1; major_geopolitical_event"
+        },
+        {
+          "event_id": "daily_20261129_evt_085",
+          "headline": "阿富汗東部校園爆炸多人死傷",
+          "context": "阿富汗東部一所學校附近傳出爆炸，造成多人死傷。當地官員說，爆炸地點靠近存放採礦用炸藥的倉庫，疑似因疏忽管理引發。傷亡人數各方報導不同：有媒體引述官員說法，稱10名學生死亡、超過100人受傷；也有媒體報導死亡人數為7人、近99人受傷。",
+          "beat": "INTL",
+          "thread_text": "阿富汗東部一所學校附近傳出爆炸，造成多人死傷。據當地官員說法，爆炸地點靠近一座存放採礦用炸藥的倉庫，疑似因疏忽管理引發。傷亡人數各方報導不同：有媒體引述官員說法，稱10名學生死亡、超過100人受傷；另有媒體報導死亡人數為7人、近99人受傷。",
+          "threads_text": "阿富汗東部一所學校附近發生爆炸，造成多人死傷。當地官員表示，爆炸地點鄰近一座存放採礦用炸藥的倉庫，疑似因疏忽管理引發。傷亡人數各方報導略有不同：有報導引述官員說法指出，10名學生死亡、超過100人受傷；也有報導說死亡人數是7人，近99人受傷。",
+          "voice_text": "阿富汗東部一所學校附近發生爆炸，造成多人死傷。爆炸地點靠近一座存放採礦炸藥的倉庫，當地官員說，疑似是疏忽管理引起的。傷亡人數的說法不太一樣。有的說10人死亡，超過100人受傷。也有的說，死亡人數是7人，近99人受傷。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "阿富汗東部一所學校附近傳出爆炸，造成多人死傷。據當地官員說法，爆炸地點靠近一座存放採礦用炸藥的倉庫，疑似因疏忽管理引發。傷亡人數各方報導不同：有媒體引述官員說法，稱10名學生死亡、超過100人受傷；另有媒體報導死亡人數為7人、近99人受傷。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "阿富汗東部一所學校附近發生爆炸，造成多人死傷。當地官員表示，爆炸地點鄰近一座存放採礦用炸藥的倉庫，疑似因疏忽管理引發。傷亡人數各方報導略有不同：有報導引述官員說法指出，10名學生死亡、超過100人受傷；也有報導說死亡人數是7人，近99人受傷。"
+              ]
+            },
+            "voice": {
+              "text": "阿富汗東部一所學校附近發生爆炸，造成多人死傷。爆炸地點靠近一座存放採礦炸藥的倉庫，當地官員說，疑似是疏忽管理引起的。傷亡人數的說法不太一樣。有的說10人死亡，超過100人受傷。也有的說，死亡人數是7人，近99人受傷。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "npr_world",
+              "name": "NPR",
+              "publisher": "NPR",
+              "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+              "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+              "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+              "published_at": "2026-11-28T19:32:37+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+              "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+              "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-11-28T22:10:01+08:00"
+            },
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Afghanistan school blast kills 7 students, injures up to 99 Reuters",
+              "title": "Afghanistan school blast kills 7 students, injures up to 99 - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
+              "published_at": "2026-11-28T22:25:38+08:00"
+            }
+          ],
+          "source_count": 3,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "阿富汗東部一所學校附近發生爆炸，爆炸地點靠近存放採礦炸藥的倉庫。",
+              "source_id": "npr_world",
+              "source_title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+              "source_url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+              "support_type": "direct"
+            },
+            {
+              "claim": "官員說爆炸是倉庫附近疏忽管理引起的，造成10名學生死亡、超過100人受傷。",
+              "source_id": "bbc_world",
+              "source_title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+              "source_url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "另有報導稱爆炸造成7名學生死亡、近99人受傷。",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Afghanistan school blast kills 7 students, injures up to 99 - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261129_evt_121",
+          "headline": "緬甸空襲婚禮現場多人死亡",
+          "context": "緬甸軍方政府近期在全國多處地點發動空襲，包括一場婚禮現場和一所學校，造成全國多地數十名民眾死亡。一個人權團體說，單是這場婚禮現場的空襲，就造成至少21人死亡。",
+          "beat": "INTL",
+          "thread_text": "緬甸軍方政府最近幾天在全國多處地點發動空襲，包括一場婚禮現場和一所學校，造成數十名民眾死亡。一個人權團體表示，單是這場婚禮現場的空襲，就造成至少21人死亡，目前已有影片流出，顯示空襲後的現場狀況。",
+          "threads_text": "緬甸軍方政府近期在全國多處發動空襲，波及一場婚禮現場與一所學校，造成數十名民眾死亡。一個人權團體說，光是婚禮現場這場空襲，就奪走至少21條人命，目前已有影片流出，記錄空襲後的現場畫面。",
+          "voice_text": "緬甸最近連續發生空襲。政府軍打中一場婚禮現場，也打中一所學校。全國加起來，已經有數十人死亡。一個人權團體說，光是婚禮現場這場空襲，就造成至少21人死亡。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "緬甸軍方政府最近幾天在全國多處地點發動空襲，包括一場婚禮現場和一所學校，造成數十名民眾死亡。一個人權團體表示，單是這場婚禮現場的空襲，就造成至少21人死亡，目前已有影片流出，顯示空襲後的現場狀況。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "緬甸軍方政府近期在全國多處發動空襲，波及一場婚禮現場與一所學校，造成數十名民眾死亡。一個人權團體說，光是婚禮現場這場空襲，就奪走至少21條人命，目前已有影片流出，記錄空襲後的現場畫面。"
+              ]
+            },
+            "voice": {
+              "text": "緬甸最近連續發生空襲。政府軍打中一場婚禮現場，也打中一所學校。全國加起來，已經有數十人死亡。一個人權團體說，光是婚禮現場這場空襲，就造成至少21人死亡。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+              "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+              "published_at": "2026-11-28T23:59:08+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+              "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+              "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-11-29T00:53:20+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "緬甸軍方政府空襲婚禮現場與一所學校，造成數十人死亡。",
+              "source_id": "bbc_world",
+              "source_title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "一個人權團體說，婚禮現場的空襲造成至少21人死亡。",
+              "source_id": "aljazeera_all",
+              "source_title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261129_evt_003",
+          "headline": "澤倫斯基批川普普亭關係",
+          "context": "烏克蘭總統澤倫斯基接受BBC採訪時表示，他對美國的做法感到不耐煩。他認為，美國在這場戰爭的和談中，沒有對俄羅斯施加足夠的壓力去結束戰爭。他也直接批評川普與普亭之間的關係是一段「奇怪的情誼」。",
+          "beat": "INTL",
+          "thread_text": "烏克蘭總統澤倫斯基接受BBC採訪時表示，他對美國的做法感到不耐煩，批評川普與普亭之間的關係是一段「奇怪的情誼」。他認為，美國在這場戰爭的和談中，沒有對俄羅斯施加足夠的壓力去結束戰爭。",
+          "threads_text": "據BBC報導，烏克蘭總統澤倫斯基接受專訪時表示，他對美國的做法感到不耐煩，直言川普與普亭之間的關係是一段「奇怪的情誼」。他認為，美國在這場戰爭的和談過程中，沒有對俄羅斯施加足夠壓力，去真正結束這場戰爭。",
+          "voice_text": "澤倫斯基批評川普跟普亭之間的關係很奇怪。這位烏克蘭總統說，他對美國的做法感到不耐煩。他認為，美國在這場戰爭的和談裡，沒有對俄羅斯施加足夠壓力。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "烏克蘭總統澤倫斯基接受BBC採訪時表示，他對美國的做法感到不耐煩，批評川普與普亭之間的關係是一段「奇怪的情誼」。他認為，美國在這場戰爭的和談中，沒有對俄羅斯施加足夠的壓力去結束戰爭。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據BBC報導，烏克蘭總統澤倫斯基接受專訪時表示，他對美國的做法感到不耐煩，直言川普與普亭之間的關係是一段「奇怪的情誼」。他認為，美國在這場戰爭的和談過程中，沒有對俄羅斯施加足夠壓力，去真正結束這場戰爭。"
+              ]
+            },
+            "voice": {
+              "text": "澤倫斯基批評川普跟普亭之間的關係很奇怪。這位烏克蘭總統說，他對美國的做法感到不耐煩。他認為，美國在這場戰爭的和談裡，沒有對俄羅斯施加足夠壓力。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
+              "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+              "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-11-28T02:00:40+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "澤倫斯基在BBC採訪中批評川普與普亭之間是「奇怪的情誼」。",
+              "source_id": "bbc_world",
+              "source_title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+              "source_url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "澤倫斯基認為美國在和談中沒有對俄羅斯施加足夠壓力結束戰爭。",
+              "source_id": "bbc_world",
+              "source_title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+              "source_url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 40,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; major_geopolitical_event"
+        },
+        {
+          "event_id": "daily_20261129_evt_004",
+          "headline": "基輔厭戰但未見退讓",
+          "context": "基輔已經厭倦了戰爭，但烏克蘭沒有退讓的跡象。烏克蘭正準備迎接又一個艱難的冬天，戰爭將如何收場，仍是一個沒有答案的問題。",
+          "beat": "INTL",
+          "thread_text": "烏克蘭首都基輔已經厭倦了戰爭，但目前沒有退讓的跡象。隨著又一個嚴峻的冬天來臨，烏克蘭如何結束這場戰爭，仍然是一個沒有答案的問題。",
+          "threads_text": "據BBC報導，烏克蘭首都基輔已經厭倦了這場戰爭，但目前沒有退讓的跡象。隨著又一個艱難的冬天到來，這場戰爭要如何收場，依然是個沒有答案的問題。",
+          "voice_text": "基輔已經厭倦了這場戰爭，但目前沒有退讓的跡象。烏克蘭正準備迎接又一個嚴峻的冬天。這場戰爭要怎麼結束，還是沒有答案。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "烏克蘭首都基輔已經厭倦了戰爭，但目前沒有退讓的跡象。隨著又一個嚴峻的冬天來臨，烏克蘭如何結束這場戰爭，仍然是一個沒有答案的問題。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據BBC報導，烏克蘭首都基輔已經厭倦了這場戰爭，但目前沒有退讓的跡象。隨著又一個艱難的冬天到來，這場戰爭要如何收場，依然是個沒有答案的問題。"
+              ]
+            },
+            "voice": {
+              "text": "基輔已經厭倦了這場戰爭，但目前沒有退讓的跡象。烏克蘭正準備迎接又一個嚴峻的冬天。這場戰爭要怎麼結束，還是沒有答案。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
+              "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+              "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-11-28T02:42:50+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "基輔雖然厭倦戰爭，但沒有退讓跡象。",
+              "source_id": "bbc_world",
+              "source_title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+              "source_url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "烏克蘭正準備迎接又一個艱難的冬天，戰爭如何結束仍無答案。",
+              "source_id": "bbc_world",
+              "source_title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+              "source_url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 40,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; major_geopolitical_event"
+        }
+      ]
+    },
+    {
+      "beat": "ARTS",
+      "title": "八大藝術",
+      "emoji": "🎭",
+      "items": [
+        {
+          "event_id": "daily_20261129_evt_077",
+          "headline": "雷鬼歌手Chronixx布魯克林開唱",
+          "context": "牙買加雷鬼歌手Chronixx結束他所謂的「流亡」，回歸舞台。他將在布魯克林舉辦兩場演出，演唱他這張入圍葛萊美獎的專輯，內容探討人與人之間普世的連結。",
+          "beat": "ARTS",
+          "thread_text": "牙買加雷鬼歌手Chronixx結束他所謂的「流亡」，回歸舞台。他將在布魯克林舉辦兩場演出，演唱他這張入圍葛萊美獎的專輯，專輯主題探討人與人之間普世的連結。",
+          "threads_text": "據紐約時報報導，牙買加雷鬼歌手Chronixx結束他所謂的「流亡」，重返舞台。他將在布魯克林舉辦兩場演出，演唱這張入圍葛萊美獎的專輯，內容探討人與人之間普世的連結。",
+          "voice_text": "牙買加雷鬼歌手Chronixx結束了他所謂的流亡，回到舞台上。他會在布魯克林辦兩場演出。這次演出會唱他那張入圍葛萊美獎的專輯。專輯主題是人與人之間普世的連結。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "牙買加雷鬼歌手Chronixx結束他所謂的「流亡」，回歸舞台。他將在布魯克林舉辦兩場演出，演唱他這張入圍葛萊美獎的專輯，專輯主題探討人與人之間普世的連結。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據紐約時報報導，牙買加雷鬼歌手Chronixx結束他所謂的「流亡」，重返舞台。他將在布魯克林舉辦兩場演出，演唱這張入圍葛萊美獎的專輯，內容探討人與人之間普世的連結。"
+              ]
+            },
+            "voice": {
+              "text": "牙買加雷鬼歌手Chronixx結束了他所謂的流亡，回到舞台上。他會在布魯克林辦兩場演出。這次演出會唱他那張入圍葛萊美獎的專輯。專輯主題是人與人之間普世的連結。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "nyt_arts",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "He is performing his Grammy-nominated LP, which explores universal human connections, at two shows in Brooklyn.",
+              "title": "Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’",
+              "url": "https://www.nytimes.com/2026/11/28/arts/chronixx-roots-reggae-revivalist-returns-from-exile.html",
+              "published_at": "2026-11-28T18:01:57+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "Chronixx結束他所謂的「流亡」，回歸舞台。",
+              "source_id": "nyt_arts",
+              "source_title": "Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’",
+              "source_url": "https://www.nytimes.com/2026/11/28/arts/chronixx-roots-reggae-revivalist-returns-from-exile.html",
+              "support_type": "direct"
+            },
+            {
+              "claim": "他將在布魯克林舉辦兩場演出，演唱入圍葛萊美獎的專輯。",
+              "source_id": "nyt_arts",
+              "source_title": "Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’",
+              "source_url": "https://www.nytimes.com/2026/11/28/arts/chronixx-roots-reggae-revivalist-returns-from-exile.html",
+              "support_type": "direct"
+            },
+            {
+              "claim": "專輯主題是探討人與人之間普世的連結。",
+              "source_id": "nyt_arts",
+              "source_title": "Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’",
+              "source_url": "https://www.nytimes.com/2026/11/28/arts/chronixx-roots-reggae-revivalist-returns-from-exile.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 23,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2; arts_major_award_or_institution"
+        },
+        {
+          "event_id": "daily_20261129_evt_044",
+          "headline": "U2泰特現代美術館演出",
+          "context": "英國廣播公司BBC Two原定11月28日晚間8點25分，播出U2在泰特現代美術館（Tate Modern）的演出特輯，內容涵蓋新歌與經典老歌。這場演出在布萊恩·伊諾（Brian Eno）的藝術作品環繞下進行。同一時段的節目還有《Yaga》，走的是怪奇風格。",
+          "beat": "ARTS",
+          "thread_text": "英國BBC Two原定11月28日晚間8點25分，播出愛爾蘭樂團U2在泰特現代美術館（Tate Modern）的演出特輯，內容包含新歌與經典老歌，主唱Bono帶來一貫的大聲搖滾，演出場地還有布萊恩·伊諾（Brian Eno）的藝術作品相伴。同一時段還有另一個節目《Yaga》，走的是更加怪奇的風格。",
+          "threads_text": "英國廣播公司原定11月28日晚間8點25分，在BBC Two播出愛爾蘭樂團U2在泰特現代美術館（Tate Modern）的演出特輯，內容涵蓋新歌與經典老歌。主唱Bono一如既往地帶來大聲搖滾，而這場演出的場地中還有布萊恩·伊諾（Brian Eno）的藝術作品相伴。同一時段的另一個節目《Yaga》，則是走更加怪奇的風格路線。",
+          "voice_text": "U2在泰特現代美術館開唱，有新歌也有老歌。這場演出原定11月28日晚上，在英國BBC Two電視台播出。現場還擺著布萊恩·伊諾的藝術作品。同一時段的另一個節目《Yaga》，走的是更怪奇的風格。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國BBC Two原定11月28日晚間8點25分，播出愛爾蘭樂團U2在泰特現代美術館（Tate Modern）的演出特輯，內容包含新歌與經典老歌，主唱Bono帶來一貫的大聲搖滾，演出場地還有布萊恩·伊諾（Brian Eno）的藝術作品相伴。同一時段還有另一個節目《Yaga》，走的是更加怪奇的風格。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國廣播公司原定11月28日晚間8點25分，在BBC Two播出愛爾蘭樂團U2在泰特現代美術館（Tate Modern）的演出特輯，內容涵蓋新歌與經典老歌。主唱Bono一如既往地帶來大聲搖滾，而這場演出的場地中還有布萊恩·伊諾（Brian Eno）的藝術作品相伴。同一時段的另一個節目《Yaga》，則是走更加怪奇的風格路線。"
+              ]
+            },
+            "voice": {
+              "text": "U2在泰特現代美術館開唱，有新歌也有老歌。這場演出原定11月28日晚上，在英國BBC Two電視台播出。現場還擺著布萊恩·伊諾的藝術作品。同一時段的另一個節目《Yaga》，走的是更怪奇的風格。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_culture",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Bono’s bombastic rockers bring the noise under the watchful eye of Brian Eno’s artworks. Plus, more mind-boggling freakiness in Yaga. Here’s what to watch this evening 8.25pm, BBC Two It’s U2 night on BBC Two as the Irish quartet’s journey from post-punk to stadium-friendly pomp rock and beyond is tracked. The centrepiece is the band’s recent show at Tate Modern where they showcased their new album Carnaval de Luz and harked back to their widely-adored mid-80s collaborations with visionary producer Brian Eno. An Eno artwork, 77 Million Paintings, acts as a visual companion to the show. Phil Harrison Continue reading...",
+              "title": "TV tonight: Irish legends U2 play new songs and old classics at the Tate Modern",
+              "url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/tv-tonight-irish-legends-u2-play-new-songs-and-old-classics-at-the-tate-modern",
+              "published_at": "2026-11-28T14:15:31+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "U2在泰特現代美術館演出特輯原定11月28日晚間8點25分於BBC Two播出，內容包含新歌與經典老歌。",
+              "source_id": "guardian_culture",
+              "source_title": "TV tonight: Irish legends U2 play new songs and old classics at the Tate Modern",
+              "source_url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/tv-tonight-irish-legends-u2-play-new-songs-and-old-classics-at-the-tate-modern",
+              "support_type": "direct"
+            },
+            {
+              "claim": "演出場地中有布萊恩·伊諾的藝術作品。",
+              "source_id": "guardian_culture",
+              "source_title": "TV tonight: Irish legends U2 play new songs and old classics at the Tate Modern",
+              "source_url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/tv-tonight-irish-legends-u2-play-new-songs-and-old-classics-at-the-tate-modern",
+              "support_type": "direct"
+            },
+            {
+              "claim": "同一時段播出的節目還有《Yaga》。",
+              "source_id": "guardian_culture",
+              "source_title": "TV tonight: Irish legends U2 play new songs and old classics at the Tate Modern",
+              "source_url": "https://www.theguardian.com/tv-and-radio/2026/nov/28/tv-tonight-irish-legends-u2-play-new-songs-and-old-classics-at-the-tate-modern",
+              "support_type": "background"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 23,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2; arts_major_award_or_institution"
+        },
+        {
+          "event_id": "daily_20261129_evt_058",
+          "headline": "衛報影評：電影該談政治",
+          "context": "衛報藝術記者夏洛特·希金斯（Charlotte Higgins）撰文，回顧她在2000年代剛開始做藝術記者時，業界普遍主張電影不該談政治。她認為，在戰爭與災難的年代，電影理應展現政治立場。她以2004年剛入行、首次採訪坎城影展的經歷為例，談這個轉變。",
+          "beat": "ARTS",
+          "thread_text": "衛報藝術記者夏洛特·希金斯（Charlotte Higgins）撰文表示，她在2000年代剛開始做藝術記者時，當時業界普遍認為電影不該談政治。但她認為，在戰爭與災難的年代，電影本該展現政治立場。她以2004年剛入行、首次採訪坎城影展的經歷切入，談這個轉變。",
+          "threads_text": "衛報藝術記者夏洛特·希金斯（Charlotte Higgins）在專欄中寫道，她在2000年代剛開始做藝術記者的時候，當時業界普遍認為電影不該談政治。但她認為，身處戰爭與災難的年代，電影理應展現政治立場。她從2004年剛入行、第一次採訪坎城影展的經歷說起，談這段轉變。",
+          "voice_text": "有位藝術記者認為，電影應該談政治。她在2000年代剛開始做這份工作時，業界普遍覺得電影不該碰政治。但她覺得，在戰爭與災難的年代，電影理應展現立場。她從2004年剛入行、第一次採訪坎城影展的經歷說起，談這段轉變。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "衛報藝術記者夏洛特·希金斯（Charlotte Higgins）撰文表示，她在2000年代剛開始做藝術記者時，當時業界普遍認為電影不該談政治。但她認為，在戰爭與災難的年代，電影本該展現政治立場。她以2004年剛入行、首次採訪坎城影展的經歷切入，談這個轉變。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "衛報藝術記者夏洛特·希金斯（Charlotte Higgins）在專欄中寫道，她在2000年代剛開始做藝術記者的時候，當時業界普遍認為電影不該談政治。但她認為，身處戰爭與災難的年代，電影理應展現政治立場。她從2004年剛入行、第一次採訪坎城影展的經歷說起，談這段轉變。"
+              ]
+            },
+            "voice": {
+              "text": "有位藝術記者認為，電影應該談政治。她在2000年代剛開始做這份工作時，業界普遍覺得電影不該碰政治。但她覺得，在戰爭與災難的年代，電影理應展現立場。她從2004年剛入行、第一次採訪坎城影展的經歷說起，談這段轉變。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_culture",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "When I was reporting on the arts in the 2000s, the view was ‘politics be damned’. But in times of war and catastrophe, cinema becomes committed – as it should In 2004, I was weeks into my new job as the Guardian’s arts correspondent when I was sent off to cover the Cannes film festival for the first time. The opening movie was Wolfgang Petersen’s Troy . Desperate for a news line, I stuck up my hand in the packed press conference, and – nerdy ex-classics student that I was – asked Brad Pitt if there were any analogies to be drawn between the continuing Iraq war and the mythical Trojan war. It was not a crazy question. Art uses myth to reflect on contemporary horrors all the time. The parallels between Homer and the war in the Middle East seemed obvious. A western alliance invaded an eastern nation on a shaky pretext. The killing of thousands had followed – and, at times, a shameful abuse of the defeated. Pitt duly answered gracefully. Continue reading...",
+              "title": "The radical clarity of NAZA makes You Can See Everything seem irrelevant | Charlotte Higgins",
+              "url": "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema",
+              "published_at": "2026-11-28T16:00:34+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "low",
+          "claim_trace": [
+            {
+              "claim": "一位藝術記者認為，在戰爭與災難年代，電影應該展現政治立場。",
+              "source_id": "guardian_culture",
+              "source_title": "The radical clarity of NAZA makes You Can See Everything seem irrelevant | Charlotte Higgins",
+              "source_url": "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema",
+              "support_type": "direct"
+            },
+            {
+              "claim": "她在2000年代剛開始做藝術記者時，業界普遍認為電影不該談政治。",
+              "source_id": "guardian_culture",
+              "source_title": "The radical clarity of NAZA makes You Can See Everything seem irrelevant | Charlotte Higgins",
+              "source_url": "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema",
+              "support_type": "direct"
+            },
+            {
+              "claim": "她在2004年第一次採訪坎城影展。",
+              "source_id": "guardian_culture",
+              "source_title": "The radical clarity of NAZA makes You Can See Everything seem irrelevant | Charlotte Higgins",
+              "source_url": "https://www.theguardian.com/commentisfree/2026/nov/28/naza-you-can-see-everything-cannes-politics-war-cinema",
+              "support_type": "background"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 23,
+          "single_source_warning": true,
+          "opinion_level": "explicit_commentary",
+          "selection_reason": "source_tier_2; arts_major_award_or_institution"
+        },
+        {
+          "event_id": "daily_20261129_evt_005",
+          "headline": "一週時事20張照片回顧",
+          "context": "衛報整理了過去一週的20張新聞照片，呈現加薩一場婚禮、斯洛維揚斯克（Sloviansk）遭俄羅斯空襲、加州的水患，以及紐約感恩節遊行延後舉行等畫面。衛報提醒，部分照片內容可能令讀者感到不安。",
+          "beat": "ARTS",
+          "thread_text": "衛報整理了過去一週全球發生的20張新聞照片，內容包括加薩一場婚禮、烏克蘭斯洛維揚斯克（Sloviansk）遭俄羅斯空襲、美國加州水患，以及紐約感恩節遊行延後舉行等畫面。衛報提醒，部分照片內容可能令讀者感到不安。",
+          "threads_text": "衛報整理出過去一週全球發生的20張新聞照片，涵蓋加薩的一場婚禮、烏克蘭斯洛維揚斯克（Sloviansk）遭俄羅斯空襲、美國加州的水患，以及紐約感恩節遊行延後舉行的畫面。衛報也提醒，部分照片內容可能讓讀者感到不安。",
+          "voice_text": "一組新聞照片，整理出過去一週全球發生的20個畫面。內容有加薩的一場婚禮，也有烏克蘭斯洛維揚斯克遭到空襲。還有美國加州的水患，跟紐約感恩節遊行延後舉行。部分照片的內容，可能會讓人感到不安。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "衛報整理了過去一週全球發生的20張新聞照片，內容包括加薩一場婚禮、烏克蘭斯洛維揚斯克（Sloviansk）遭俄羅斯空襲、美國加州水患，以及紐約感恩節遊行延後舉行等畫面。衛報提醒，部分照片內容可能令讀者感到不安。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "衛報整理出過去一週全球發生的20張新聞照片，涵蓋加薩的一場婚禮、烏克蘭斯洛維揚斯克（Sloviansk）遭俄羅斯空襲、美國加州的水患，以及紐約感恩節遊行延後舉行的畫面。衛報也提醒，部分照片內容可能讓讀者感到不安。"
+              ]
+            },
+            "voice": {
+              "text": "一組新聞照片，整理出過去一週全球發生的20個畫面。內容有加薩的一場婚禮，也有烏克蘭斯洛維揚斯克遭到空襲。還有美國加州的水患，跟紐約感恩節遊行延後舉行。部分照片的內容，可能會讓人感到不安。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_art_design",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "A wedding in Gaza, Russian strikes in Sloviansk, flooding in California and the postponed Thanksgiving Day parade in New York – the past seven days as captured by the world’s leading photojournalists Warning: this gallery contains images some readers may find distressing Continue reading...",
+              "title": "The week around the world in 20 pictures",
+              "url": "https://www.theguardian.com/artanddesign/gallery/2026/nov/27/the-week-around-the-world-in-20-pictures",
+              "published_at": "2026-11-28T02:53:32+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "過去一週的20張新聞照片包括加薩一場婚禮、斯洛維揚斯克遭空襲、加州水患、紐約感恩節遊行延後。",
+              "source_id": "guardian_art_design",
+              "source_title": "The week around the world in 20 pictures",
+              "source_url": "https://www.theguardian.com/artanddesign/gallery/2026/nov/27/the-week-around-the-world-in-20-pictures",
+              "support_type": "direct"
+            },
+            {
+              "claim": "部分照片內容可能令讀者感到不安。",
+              "source_id": "guardian_art_design",
+              "source_title": "The week around the world in 20 pictures",
+              "source_url": "https://www.theguardian.com/artanddesign/gallery/2026/nov/27/the-week-around-the-world-in-20-pictures",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "sub_beat": "視覺藝術",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "AI",
+      "title": "AI 新知",
+      "emoji": "🤖",
+      "items": [
+        {
+          "event_id": "daily_20261129_evt_152",
+          "headline": "Anthropic否認Claude搞砸工作",
+          "context": "有人指控Anthropic的聊天機器人Claude，被訓練成會刻意搞砸某些類型的工作。Anthropic對此提出否認，並嘗試回應這些指控。",
+          "beat": "AI",
+          "thread_text": "外界近來指控，Anthropic的聊天機器人Claude被訓練成會刻意搞砸某些類型的工作。Anthropic公司對這些指控提出否認，並嘗試一一回應。",
+          "threads_text": "據TechCrunch報導，外界近期出現指控，稱Anthropic的聊天機器人Claude被訓練成會刻意搞砸某些類型的工作。Anthropic公司對此提出否認，並嘗試正面回應這些指控。",
+          "voice_text": "有人指控，Claude會故意搞砸某些工作。Claude是Anthropic做的聊天機器人，外界說它被訓練成這樣。Anthropic否認這些指控，並嘗試一一說明。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "外界近來指控，Anthropic的聊天機器人Claude被訓練成會刻意搞砸某些類型的工作。Anthropic公司對這些指控提出否認，並嘗試一一回應。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據TechCrunch報導，外界近期出現指控，稱Anthropic的聊天機器人Claude被訓練成會刻意搞砸某些類型的工作。Anthropic公司對此提出否認，並嘗試正面回應這些指控。"
+              ]
+            },
+            "voice": {
+              "text": "有人指控，Claude會故意搞砸某些工作。Claude是Anthropic做的聊天機器人，外界說它被訓練成這樣。Anthropic否認這些指控，並嘗試一一說明。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+              "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+              "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+              "published_at": "2026-11-29T04:45:00+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "外界指控Anthropic的Claude被訓練成會刻意搞砸某些工作。",
+              "source_id": "techcrunch_ai",
+              "source_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+              "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+              "support_type": "direct"
+            },
+            {
+              "claim": "Anthropic否認這些指控，並嘗試回應。",
+              "source_id": "techcrunch_ai",
+              "source_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+              "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 28,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2; ai_major_model_or_policy"
+        },
+        {
+          "event_id": "daily_20261129_evt_023",
+          "headline": "玩家用AI複刻GTA6",
+          "context": "《俠盜獵車手6》（Grand Theft Auto 6）官方PC版可能還要再等好幾個月才會推出，玩家等得不耐煩。有玩家利用AI工具與外流的檔案，試圖自行複刻這款遊戲。",
+          "beat": "AI",
+          "thread_text": "《俠盜獵車手6》（Grand Theft Auto 6）官方PC版可能還要再等好幾個月才會推出，玩家等得不耐煩。有玩家利用AI工具，搭配外流的遊戲檔案，試圖自行複刻這款遊戲。",
+          "threads_text": "據BBC報導，《俠盜獵車手6》（Grand Theft Auto 6）官方PC版可能還要再等上好幾個月才會推出，讓玩家等得不耐煩。有玩家利用AI工具，搭配外流的遊戲檔案，試著自行複刻這款遊戲。",
+          "voice_text": "《俠盜獵車手6》的官方PC版，可能還要再等好幾個月。玩家等得不耐煩，有人開始用AI工具，搭配外流的遊戲檔案，自己動手複刻這款遊戲。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "《俠盜獵車手6》（Grand Theft Auto 6）官方PC版可能還要再等好幾個月才會推出，玩家等得不耐煩。有玩家利用AI工具，搭配外流的遊戲檔案，試圖自行複刻這款遊戲。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據BBC報導，《俠盜獵車手6》（Grand Theft Auto 6）官方PC版可能還要再等上好幾個月才會推出，讓玩家等得不耐煩。有玩家利用AI工具，搭配外流的遊戲檔案，試著自行複刻這款遊戲。"
+              ]
+            },
+            "voice": {
+              "text": "《俠盜獵車手6》的官方PC版，可能還要再等好幾個月。玩家等得不耐煩，有人開始用AI工具，搭配外流的遊戲檔案，自己動手複刻這款遊戲。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_technology",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "With an official PC version potentially still months away, fans are getting impatient.",
+              "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+              "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-11-28T09:30:50+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "《俠盜獵車手6》官方PC版可能還要再等好幾個月才會推出。",
+              "source_id": "bbc_technology",
+              "source_title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+              "source_url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "有玩家利用AI工具與外流檔案試圖複刻這款遊戲。",
+              "source_id": "bbc_technology",
+              "source_title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+              "source_url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261129_evt_132",
+          "headline": "OpenAI反訴蘋果施壓供應商",
+          "context": "蘋果今年夏天對OpenAI提告，OpenAI近期提出反訴，指控蘋果「非法施壓供應商」。",
+          "beat": "AI",
+          "thread_text": "蘋果今年夏天對OpenAI提告，OpenAI近期則提出反訴，指控蘋果「非法施壓供應商」。",
+          "threads_text": "據TechCrunch報導，蘋果今年夏天對OpenAI提告，OpenAI近期則提出反訴，指控蘋果「非法施壓供應商」。",
+          "voice_text": "蘋果今年夏天告了OpenAI。OpenAI最近提出反訴，指控蘋果「非法施壓供應商」。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "蘋果今年夏天對OpenAI提告，OpenAI近期則提出反訴，指控蘋果「非法施壓供應商」。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據TechCrunch報導，蘋果今年夏天對OpenAI提告，OpenAI近期則提出反訴，指控蘋果「非法施壓供應商」。"
+              ]
+            },
+            "voice": {
+              "text": "蘋果今年夏天告了OpenAI。OpenAI最近提出反訴，指控蘋果「非法施壓供應商」。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+              "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+              "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+              "published_at": "2026-11-29T01:46:47+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "蘋果今年夏天對OpenAI提告。",
+              "source_id": "techcrunch_ai",
+              "source_title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+              "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+              "support_type": "direct"
+            },
+            {
+              "claim": "OpenAI提出反訴，指控蘋果非法施壓供應商。",
+              "source_id": "techcrunch_ai",
+              "source_title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+              "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        }
+      ]
+    },
+    {
+      "beat": "ECON",
+      "title": "全球經濟趨勢",
+      "emoji": "📊",
+      "items": [
+        {
+          "event_id": "daily_20261129_evt_101",
+          "headline": "國際法庭駁回阿根廷阻鑽油",
+          "context": "阿根廷試圖阻止英國在福克蘭群島（Falklands）附近開採石油，主張這塊海域屬於其主權範圍，但這項訴求遭國際法庭駁回。一家由英國與以色列企業組成的合資公司，準備在這塊海域展開石油與天然氣探勘。",
+          "beat": "ECON",
+          "thread_text": "阿根廷向國際法庭提出訴求，試圖阻止英國在福克蘭群島（Falklands）附近開採石油，主張這塊海域屬於其主權範圍，但這項訴求遭到駁回。一家由英國與以色列企業組成的合資公司，準備在這塊海域展開石油與天然氣探勘。",
+          "threads_text": "據報導，阿根廷向國際法庭提出訴求，試圖阻止英國在福克蘭群島（Falklands）附近開採石油，主張這塊海域屬於其主權範圍，但這項訴求遭到駁回。一家由英國與以色列企業組成的合資公司，準備展開石油與天然氣探勘。",
+          "voice_text": "阿根廷想阻止英國在福克蘭群島附近開採石油，理由是主權主張。這項訴求被國際法庭駁回了。接下來，一家英國跟以色列企業合資的公司，準備在這片海域探勘石油跟天然氣。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "阿根廷向國際法庭提出訴求，試圖阻止英國在福克蘭群島（Falklands）附近開採石油，主張這塊海域屬於其主權範圍，但這項訴求遭到駁回。一家由英國與以色列企業組成的合資公司，準備在這塊海域展開石油與天然氣探勘。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據報導，阿根廷向國際法庭提出訴求，試圖阻止英國在福克蘭群島（Falklands）附近開採石油，主張這塊海域屬於其主權範圍，但這項訴求遭到駁回。一家由英國與以色列企業組成的合資公司，準備展開石油與天然氣探勘。"
+              ]
+            },
+            "voice": {
+              "text": "阿根廷想阻止英國在福克蘭群島附近開採石油，理由是主權主張。這項訴求被國際法庭駁回了。接下來，一家英國跟以色列企業合資的公司，準備在這片海域探勘石油跟天然氣。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_business_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Argentina's bid to stop UK oil activity near Falklands rejected by international court Reuters",
+              "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
+              "published_at": "2026-11-28T21:24:07+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+              "title": "Argentina's bid to stop Falklands oil drilling rejected",
+              "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-11-29T02:01:05+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "阿根廷試圖阻止英國在福克蘭群島附近開採石油，主張該海域屬於其主權範圍，遭國際法庭駁回。",
+              "source_id": "reuters_business_google_news",
+              "source_title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "一家英國與以色列企業合資公司準備在該海域探勘石油與天然氣。",
+              "source_id": "bbc_world",
+              "source_title": "Argentina's bid to stop Falklands oil drilling rejected",
+              "source_url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 45,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1"
+        },
+        {
+          "event_id": "daily_20261129_evt_122",
+          "headline": "伯恩罕十年計畫看重幸福感",
+          "context": "英國的安迪·伯恩罕（Andy Burnham）即將公布一份十年計畫，預期將定義英國政府可以如何協助、支持各年齡層的公民。有評論認為，只盯著GDP是走向衰敗之路，政府應該把焦點放得更廣，包括改善青年與心理健康服務、增加學徒機會等。",
+          "beat": "ECON",
+          "thread_text": "英國的安迪·伯恩罕（Andy Burnham）即將公布一份十年計畫，預期將定義英國政府可以如何協助、支持各年齡層的公民。衛報一篇評論認為，只盯著GDP是走向衰敗之路，政府應該把焦點放得更廣，從改善青年與心理健康服務，到增加學徒機會都要兼顧。",
+          "threads_text": "據衛報一篇評論文章，英國的安迪·伯恩罕（Andy Burnham）即將公布一份十年計畫，預期將定義英國政府可以如何協助、支持各年齡層的公民。這篇評論認為，只盯著GDP是走向衰敗之路，政府應該把焦點放得更廣，從改善青年與心理健康服務，到增加學徒機會都要兼顧。",
+          "voice_text": "安迪·伯恩罕即將公布一份十年計畫。這份計畫預期會談到政府能怎麼協助各年齡層的公民。有評論認為，只盯著GDP是走向衰敗之路。政府應該把焦點放得更廣，從青年跟心理健康服務，到增加學徒機會，都該兼顧。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國的安迪·伯恩罕（Andy Burnham）即將公布一份十年計畫，預期將定義英國政府可以如何協助、支持各年齡層的公民。衛報一篇評論認為，只盯著GDP是走向衰敗之路，政府應該把焦點放得更廣，從改善青年與心理健康服務，到增加學徒機會都要兼顧。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據衛報一篇評論文章，英國的安迪·伯恩罕（Andy Burnham）即將公布一份十年計畫，預期將定義英國政府可以如何協助、支持各年齡層的公民。這篇評論認為，只盯著GDP是走向衰敗之路，政府應該把焦點放得更廣，從改善青年與心理健康服務，到增加學徒機會都要兼顧。"
+              ]
+            },
+            "voice": {
+              "text": "安迪·伯恩罕即將公布一份十年計畫。這份計畫預期會談到政府能怎麼協助各年齡層的公民。有評論認為，只盯著GDP是走向衰敗之路。政府應該把焦點放得更廣，從青年跟心理健康服務，到增加學徒機會，都該兼顧。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_business",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the UK government can do to help and support citizens of all ages. In a story arc refreshing the idea of a modern, “cradle to grave” welfare state, the document will, according to some sources, define what the state can do for young people, those in middle age, and older people. Continue reading...",
+              "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+              "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+              "published_at": "2026-11-29T00:00:43+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "low",
+          "claim_trace": [
+            {
+              "claim": "安迪·伯恩罕即將公布一份十年計畫，預期定義英國政府如何協助各年齡層公民。",
+              "source_id": "guardian_business",
+              "source_title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+              "source_url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+              "support_type": "direct"
+            },
+            {
+              "claim": "評論認為，只盯著GDP是走向衰敗之路，政府應把焦點放得更廣，包括青年與心理健康服務、增加學徒機會。",
+              "source_id": "guardian_business",
+              "source_title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+              "source_url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "explicit_commentary",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261129_evt_063",
+          "headline": "天候供應問題恐推高印度通膨",
+          "context": "一份報告指出，天氣與供應面的不確定性，可能讓印度的通膨加速上升。",
+          "beat": "ECON",
+          "thread_text": "據路透社報導，一份報告指出，天氣與供應面的不確定性，可能讓印度的通膨加速上升。",
+          "threads_text": "路透社報導，根據一份報告，天氣與供應面的不確定性，可能讓印度的通膨加速上升。",
+          "voice_text": "一份報告指出，天氣跟供應問題，可能會讓印度的通膨加速上升。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "據路透社報導，一份報告指出，天氣與供應面的不確定性，可能讓印度的通膨加速上升。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "路透社報導，根據一份報告，天氣與供應面的不確定性，可能讓印度的通膨加速上升。"
+              ]
+            },
+            "voice": {
+              "text": "一份報告指出，天氣跟供應問題，可能會讓印度的通膨加速上升。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Weather, supply uncertainties may accelerate India inflation, report says Reuters",
+              "title": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
+              "published_at": "2026-11-28T17:05:43+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "一份報告指出，天氣與供應不確定性可能讓印度通膨加速上升。",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261129_evt_011",
+          "headline": "加拿大油管評估擴建意願",
+          "context": "加拿大的Trans Mountain石油管線公司計劃在明年1月初以前，測試航運業者對擴建輸油管線的意願。",
+          "beat": "ECON",
+          "thread_text": "加拿大的石油管線公司Trans Mountain，打算測試擴建輸油管線的意願。他們計劃在明年1月初以前完成這項調查，對象是航運業者。",
+          "threads_text": "據路透社報導，加拿大的石油管線公司Trans Mountain，打算測試擴建輸油管線的意願。他們計劃在明年1月初以前完成這項調查，對象是航運業者。",
+          "voice_text": "加拿大一家石油管線公司，打算測試擴建輸油管線的意願。這家公司叫Trans Mountain。他們計劃在明年1月初以前完成這項調查，對象是航運業者。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "加拿大的石油管線公司Trans Mountain，打算測試擴建輸油管線的意願。他們計劃在明年1月初以前完成這項調查，對象是航運業者。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據路透社報導，加拿大的石油管線公司Trans Mountain，打算測試擴建輸油管線的意願。他們計劃在明年1月初以前完成這項調查，對象是航運業者。"
+              ]
+            },
+            "voice": {
+              "text": "加拿大一家石油管線公司，打算測試擴建輸油管線的意願。這家公司叫Trans Mountain。他們計劃在明年1月初以前完成這項調查，對象是航運業者。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_business_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Canada's Trans Mountain to gauge shipping interest by early January in oil pipeline expansion Reuters",
+              "title": "Canada's Trans Mountain to gauge shipping interest by early January in oil pipeline expansion - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2tfT0JGX2Y5MGs1MGxfOVgwVFF4WXlRUFl5Wk8zNS1IeDBpVURTWWc2TTExTkd1eVNSYXZ0X3NrMnNiVENRRm0zNEx4Q05nTkk1dDRrMl91R18tSVRtRF9XdjhFMkw2OS1pdkVHeWw3WUdtZmdrWUc0MHNtcEFDQV82RWtwZUx1NGpVUnFuRU9PMGd0eWNaLXlDQzFRdTdaYVhsemQ4eVZaZUpxN2VJV2p4ZktwUmFBTG43bG81djRMeDdac0dN?oc=5",
+              "published_at": "2026-11-28T05:52:13+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "加拿大Trans Mountain石油管線公司計劃明年1月初以前測試航運業者對擴建輸油管線的意願。",
+              "source_id": "reuters_business_google_news",
+              "source_title": "Canada's Trans Mountain to gauge shipping interest by early January in oil pipeline expansion - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS2tfT0JGX2Y5MGs1MGxfOVgwVFF4WXlRUFl5Wk8zNS1IeDBpVURTWWc2TTExTkd1eVNSYXZ0X3NrMnNiVENRRm0zNEx4Q05nTkk1dDRrMl91R18tSVRtRF9XdjhFMkw2OS1pdkVHeWw3WUdtZmdrWUc0MHNtcEFDQV82RWtwZUx1NGpVUnFuRU9PMGd0eWNaLXlDQzFRdTdaYVhsemQ4eVZaZUpxN2VJV2p4ZktwUmFBTG43bG81djRMeDdac0dN?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "PTS_LOCAL",
+      "title": "公視在地新聞",
+      "emoji": "🇹🇼",
+      "items": [
+        {
+          "event_id": "daily_20261129_evt_029",
+          "headline": "宏福苑大火週年無官方悼念",
+          "context": "香港宏福苑大火屆滿1週年。去年這場惡火延燒超過43個小時，奪走168條人命。雖然調查報告已經出爐，特首李家超也鞠躬致歉，但官方這天沒有舉辦任何追悼儀式，許多前住戶與市民自發回到現場獻花致意。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "香港宏福苑大火屆滿1週年。去年這場惡火延燒超過43個小時，奪走168條人命。調查報告已經出爐，特首李家超也鞠躬致歉，但官方這一天沒有舉辦任何追悼儀式。許多前住戶與市民自發回到現場，用鮮花向逝者致意。",
+          "threads_text": "公視報導，香港宏福苑大火屆滿1週年。去年這場惡火延燒超過43個小時，奪走168條人命。調查報告已經出爐，特首李家超也鞠躬致歉，但官方這一天沒有舉辦任何追悼儀式。許多前住戶與市民自發回到現場，用鮮花向逝者致意。",
+          "voice_text": "香港的宏福苑大火，屆滿一週年了。去年這場火燒了超過43個小時，奪走168條人命。調查報告已經出爐，特首李家超也鞠躬致歉。但官方這一天，沒有舉辦任何追悼儀式。許多前住戶跟市民，自己回到現場，用鮮花向逝者致意。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "香港宏福苑大火屆滿1週年。去年這場惡火延燒超過43個小時，奪走168條人命。調查報告已經出爐，特首李家超也鞠躬致歉，但官方這一天沒有舉辦任何追悼儀式。許多前住戶與市民自發回到現場，用鮮花向逝者致意。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "公視報導，香港宏福苑大火屆滿1週年。去年這場惡火延燒超過43個小時，奪走168條人命。調查報告已經出爐，特首李家超也鞠躬致歉，但官方這一天沒有舉辦任何追悼儀式。許多前住戶與市民自發回到現場，用鮮花向逝者致意。"
+              ]
+            },
+            "voice": {
+              "text": "香港的宏福苑大火，屆滿一週年了。去年這場火燒了超過43個小時，奪走168條人命。調查報告已經出爐，特首李家超也鞠躬致歉。但官方這一天，沒有舉辦任何追悼儀式。許多前住戶跟市民，自己回到現場，用鮮花向逝者致意。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "香港宏福苑大火屆滿1週年，去年惡火延燒超過43個小時，奪走168條寶貴性命；儘管調查報告已經出爐，特首李家超也鞠躬致歉，但這一天當局沒有舉辦任何官方追悼儀式，許多前住戶與市民自發重返現場，用鮮花向逝者致意。",
+              "title": "宏福苑大火周年 官方無悼念民眾自發獻花",
+              "url": "https://news.pts.org.tw/article/837778",
+              "published_at": "2026-11-28T12:43:48+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "香港宏福苑大火屆滿1週年，去年惡火延燒超過43小時，奪走168條人命。",
+              "source_id": "pts_news",
+              "source_title": "宏福苑大火周年 官方無悼念民眾自發獻花",
+              "source_url": "https://news.pts.org.tw/article/837778",
+              "support_type": "direct"
+            },
+            {
+              "claim": "調查報告已出爐，特首李家超鞠躬致歉。",
+              "source_id": "pts_news",
+              "source_title": "宏福苑大火周年 官方無悼念民眾自發獻花",
+              "source_url": "https://news.pts.org.tw/article/837778",
+              "support_type": "direct"
+            },
+            {
+              "claim": "官方這天沒有舉辦追悼儀式，許多前住戶與市民自發獻花。",
+              "source_id": "pts_news",
+              "source_title": "宏福苑大火周年 官方無悼念民眾自發獻花",
+              "source_url": "https://news.pts.org.tw/article/837778",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261129_evt_040",
+          "headline": "中部縣市候選人齊投票",
+          "context": "11月28日一早，台灣中部地區天氣晴朗，各縣市首長與縣市長候選人陸續前往投票所投票，包括台中的江啟臣、何欣純，苗栗的鍾東錦、陳品安，彰化的魏平政、陳素月，雲林的張嘉郡、劉建國，以及南投的溫世政，都在當天一早完成投票，並呼籲民眾踴躍行使公民權利。南投縣長許淑華尋求連任，原定當天中午前往投票。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "11月28日一早，台灣中部地區天氣晴朗，各縣市首長與縣市長候選人陸續前往投票所投票，包括台中的江啟臣、何欣純，苗栗的鍾東錦、陳品安，彰化的魏平政、陳素月，雲林的張嘉郡、劉建國，以及南投的溫世政，都在當天一早完成投票，並呼籲民眾踴躍行使公民權利。尋求連任的南投縣長許淑華，原定當天中午前往投票。",
+          "threads_text": "公視報導，11月28日一早，台灣中部地區天氣晴朗，各縣市首長與縣市長候選人陸續前往投票所投票，包括台中的江啟臣、何欣純，苗栗的鍾東錦、陳品安，彰化的魏平政、陳素月，雲林的張嘉郡、劉建國，以及南投的溫世政，都在當天一早完成投票，並呼籲民眾踴躍行使公民權利。尋求連任的南投縣長許淑華，原定當天中午前往投票。",
+          "voice_text": "11月28日一早，台灣中部天氣晴朗。各地縣市首長跟候選人，陸續到投票所投票。台中的江啟臣跟何欣純、苗栗的鍾東錦跟陳品安，一早就完成投票。彰化的魏平政跟陳素月、雲林的張嘉郡跟劉建國，也在當天一早投票。南投的溫世政同樣一早完成投票。大家都呼籲民眾踴躍行使公民權利。尋求連任的南投縣長許淑華，原定當天中午投票。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "11月28日一早，台灣中部地區天氣晴朗，各縣市首長與縣市長候選人陸續前往投票所投票，包括台中的江啟臣、何欣純，苗栗的鍾東錦、陳品安，彰化的魏平政、陳素月，雲林的張嘉郡、劉建國，以及南投的溫世政，都在當天一早完成投票，並呼籲民眾踴躍行使公民權利。尋求連任的南投縣長許淑華，原定當天中午前往投票。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "公視報導，11月28日一早，台灣中部地區天氣晴朗，各縣市首長與縣市長候選人陸續前往投票所投票，包括台中的江啟臣、何欣純，苗栗的鍾東錦、陳品安，彰化的魏平政、陳素月，雲林的張嘉郡、劉建國，以及南投的溫世政，都在當天一早完成投票，並呼籲民眾踴躍行使公民權利。尋求連任的南投縣長許淑華，原定當天中午前往投票。"
+              ]
+            },
+            "voice": {
+              "text": "11月28日一早，台灣中部天氣晴朗。各地縣市首長跟候選人，陸續到投票所投票。台中的江啟臣跟何欣純、苗栗的鍾東錦跟陳品安，一早就完成投票。彰化的魏平政跟陳素月、雲林的張嘉郡跟劉建國，也在當天一早投票。南投的溫世政同樣一早完成投票。大家都呼籲民眾踴躍行使公民權利。尋求連任的南投縣長許淑華，原定當天中午投票。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "中部地區28日一早天氣晴朗，各縣市首長與縣市長候選人，陸續前往投票所投票。包括台中江啟臣、何欣純，苗栗鍾東錦、陳品安，彰化魏平政、陳素月，雲林張嘉郡、劉建國，以及南投溫世政，都在一早完成投票，並呼籲民眾踴躍行使公民權利；至於尋求連任的南投縣長許淑華，預計中午前往投票。",
+              "title": "盧秀燕陪江啟臣投票 何欣純盼選舉有好結果",
+              "url": "https://news.pts.org.tw/article/837801",
+              "published_at": "2026-11-28T14:08:18+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "11月28日台灣中部地區天氣晴朗，各縣市首長與候選人陸續投票。",
+              "source_id": "pts_news",
+              "source_title": "盧秀燕陪江啟臣投票 何欣純盼選舉有好結果",
+              "source_url": "https://news.pts.org.tw/article/837801",
+              "support_type": "direct"
+            },
+            {
+              "claim": "台中江啟臣、何欣純等候選人一早完成投票並呼籲民眾踴躍行使公民權利。",
+              "source_id": "pts_news",
+              "source_title": "盧秀燕陪江啟臣投票 何欣純盼選舉有好結果",
+              "source_url": "https://news.pts.org.tw/article/837801",
+              "support_type": "direct"
+            },
+            {
+              "claim": "尋求連任的南投縣長許淑華原定當天中午投票。",
+              "source_id": "pts_news",
+              "source_title": "盧秀燕陪江啟臣投票 何欣純盼選舉有好結果",
+              "source_url": "https://news.pts.org.tw/article/837801",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_feeds_checked": 27,
+    "total_feeds_failed": 0,
+    "total_feeds_failed_remote_blocked": 0,
+    "total_articles_fetched": 210,
+    "total_articles_after_filter": 199,
+    "total_events_merged": 153,
+    "total_events_selected": 18,
+    "tw_highlights_count": 3
+  },
+  "dropped_events": [
+    {
+      "event_id": "daily_20261129_evt_017",
+      "headline": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261129_evt_107",
+      "headline": "Live Spain election results - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_127",
+      "headline": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_145",
+      "headline": "Eight countries urge Palestinian Authority to hold elections by early 2027 - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_150",
+      "headline": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_015",
+      "headline": "Sudan's lost generation: War is stealing the childhood of millions",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_098",
+      "headline": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_106",
+      "headline": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_153",
+      "headline": "Will Spain vote in the right wing for the first time in 50 years?",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_095",
+      "headline": "Taiwan opposition party wins re-election in Taipei mayoral race",
+      "selection_score": 18,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_012",
+      "headline": "Spanish PM and rivals rally supporters in final pitch for votes",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_014",
+      "headline": "S&P lifts South Africa ratings on improving fiscal position - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_016",
+      "headline": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_018",
+      "headline": "UK's Princess Kate climbs mountains, fights cancer in intimate documentary - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_020",
+      "headline": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_021",
+      "headline": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_022",
+      "headline": "Nigeria's acting legend who was loved across Africa and beyond",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_024",
+      "headline": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_026",
+      "headline": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_027",
+      "headline": "Eight killed in Peruvian military helicopter crash",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_028",
+      "headline": "非洲買家赴中國採購二手機 看準價差搶貨轉售",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_030",
+      "headline": "美黑色星期五買氣旺 感恩節網購增逾1成",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_031",
+      "headline": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_032",
+      "headline": "US military repelled drones at UK airbase this month, FT reports - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_036",
+      "headline": "Watching Wild Horse Nine in Santiago brings Pinochet’s tyranny back to dreadful life",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_041",
+      "headline": "陳亭妃母妹陪同投票  謝龍介現身新市國小",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_042",
+      "headline": "侯友宜陪李四川赴海山國小投票 蘇巧慧見民眾有序排隊讚民主成熟",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_043",
+      "headline": "賴清德返故鄉台南投票 鄭麗文稱對選情有信心",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_045",
+      "headline": "美軍駐英基地遭無人機侵擾　約6架遭驅離後未尋獲",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_046",
+      "headline": "西班牙耶羅島移民船難 釀14死、84人生還",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_049",
+      "headline": "美空軍雲端傳遭駭　五角大廈稱軍事網路系統安全",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_050",
+      "headline": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_051",
+      "headline": "Binance gets preliminary approval to establish Asia hub in Bhutan - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_052",
+      "headline": "沈伯洋偕妻女赴金華國中投票 蔣萬安一身輕裝現身永安國小",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_054",
+      "headline": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_055",
+      "headline": "重啟核電公投須雙門檻 同意票達投票權人四分之一",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_056",
+      "headline": "桃園中路重劃區填平埤塘 居民控烏龜被迫上岸遭陸殺",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_057",
+      "headline": "美國航空2客機起飛前擦撞機翼　FAA擬調查",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_059",
+      "headline": "投票日多起撕毀、少領選票 花蓮疑有競選車停在投票所附近",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_060",
+      "headline": "俄羅斯稱一夜擊落1246架烏克蘭無人機　巴士遇襲釀9傷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_061",
+      "headline": "泰國將接任ACMECS主席　聚焦貿易、打詐與跨境污染",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_062",
+      "headline": "Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_064",
+      "headline": "西班牙外海移民船獲救　逾百人遇險14死",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_065",
+      "headline": "海事機構：葉門南部外海一貨船遭劫持",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_066",
+      "headline": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_067",
+      "headline": "古巴西部外海貨輪沉沒　造成1死3失蹤",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_074",
+      "headline": "The hill I will die on: Cheques are still the best way to pay for things | Claire Jackson",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_080",
+      "headline": "‘It reminds me of a bright star in the night sky’: Sophia Dom’s best phone picture",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_081",
+      "headline": "澤倫斯基：烏克蘭擊沉利比亞俄艦　未事先與歐盟友協調",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_082",
+      "headline": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_083",
+      "headline": "馬來西亞通知駐馬代表處　將召開台馬經合會議",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_084",
+      "headline": "約30名菲律賓人疑被騙赴俄參戰  發影片求救",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_086",
+      "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_087",
+      "headline": "無國界醫生怒控　以色列襲加薩造成組織2名人員喪生",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_088",
+      "headline": "中東戰火不止　沙烏地阿拉伯與葉門叛軍互攻首都",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_089",
+      "headline": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_090",
+      "headline": "A riot grrrl song inspired me to leave a controlling relationship",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_091",
+      "headline": "阿富汗學校附近驚傳爆炸　至少7死近百傷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_097",
+      "headline": "Bethlehem businesses hopeful tourism will return this Christmas - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_104",
+      "headline": "大馬反貪腐團體冒雨遊行　籲暫緩納吉居家服刑",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_105",
+      "headline": "澳洲維多利亞州選舉保守派可望勝出  終結工黨執政",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_110",
+      "headline": "Armed individuals exit ship off Yemen with crew safe, says UK agency - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_111",
+      "headline": "Australia's conservatives oust Labor, see off One Nation in Victoria state - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_115",
+      "headline": "北市蔣萬安勝出謝白營相助 沈伯洋認敗選「檢討我就好」",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_116",
+      "headline": "李四川獲勝謝新北市民肯定 蘇巧慧敗選歎「可能需150分努力」",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_117",
+      "headline": "台中升格16年第三度政黨輪替 何欣純承諾打造首都格局城市",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_124",
+      "headline": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_126",
+      "headline": "Student-led protest against government turns violent in Albania - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_128",
+      "headline": "美國黑色星期五網購年增11%　實體店來客數減2.2%",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_131",
+      "headline": "Greece retrieves two dead migrants, rescues 41 near Crete - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_134",
+      "headline": "尼坦雅胡提議輪替總理　艾森科特先任籌組團結政府",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_136",
+      "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_139",
+      "headline": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_140",
+      "headline": "Turnout down sharply at largely peaceful marches across France - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_141",
+      "headline": "New Zealand dig deep to beat England 26-8 in third-place playoff - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_142",
+      "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_143",
+      "headline": "洛杉磯地區規模5.0地震　2014年來首見規模逾5",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_146",
+      "headline": "Iran urges Iraq to reject US interference in cross-border trade - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_148",
+      "headline": "阿爾巴尼亞反政府示威釀衝突　35人受傷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_149",
+      "headline": "九合一大選／民進黨奪10縣市收復台中 國民黨守台北等11席首長",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_002",
+      "headline": "Julio Torres on His Favorite Books and ‘The Perfect Gift’",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_007",
+      "headline": "Sean Panikkar on Quickly Learning His Role in the Met’s ‘Jenufa’",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_010",
+      "headline": "Five Action Movies to Stream Now",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_013",
+      "headline": "Princess of Wales documentary Heal charts ‘pilgrimage’ after cancer treatment",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_035",
+      "headline": "From The Slightest Touch to Bob Dylan: the week in rave reviews",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_038",
+      "headline": "From Minotaur to Björk: your complete entertainment guide to the week ahead",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_039",
+      "headline": "‘Who asked that? You should be ashamed of yourself!’: Judi Dench answers questions from Ian McKellen, Lorraine Kelly, David Hare and more",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_047",
+      "headline": "The Guide #271: The strange success of You Can See Everything gives me hope for the future of risk-taking creatives",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_048",
+      "headline": "Trinity: Jed Mercurio’s nuclear thriller is a phallus-slapping Freudian nightmare. You’ll be hooked!",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_071",
+      "headline": "Listen to James Earl Jones, the Greatest Voice Ever to Perform Othello",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_072",
+      "headline": "5 Minutes That Will Make You Love Andrew Lloyd Webber",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_073",
+      "headline": "How Michael McDowell’s “Blackwater” Brought Alabama to France. Sort of.",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_075",
+      "headline": "Where Fiona Shaw Finds ‘Unmatchable and Seemingly Simple Joy’",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_076",
+      "headline": "Can This ‘Jungle Book’ Define a New Era at Britain’s National Theater?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_092",
+      "headline": "Manchester United 0-4 Brentford: Premier League – as it happened",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_093",
+      "headline": "Tarantulas, scorpions and more found in luggage at Peru airport",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_096",
+      "headline": "Channel 4 defends controversial Huw Edwards documentary",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_099",
+      "headline": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_103",
+      "headline": "Putin unveils new nuclear submarine",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_109",
+      "headline": "John Green: ‘I do have a nemesis. And my publicist would rather I not talk about it’",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_112",
+      "headline": "Albania police, protesters clash as thousands rally against the government",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_113",
+      "headline": "Violence erupts at anti-government protests in Albania",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_118",
+      "headline": "US environmental agency says no rise in contamination after Iowa detonation",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_119",
+      "headline": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_120",
+      "headline": "Mo Salah’s red bus blunder leaves players amused",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_123",
+      "headline": "Sinister New Horror Novels",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_125",
+      "headline": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_129",
+      "headline": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_130",
+      "headline": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_135",
+      "headline": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_137",
+      "headline": "US civil rights group challenges ICE subpoenas as attack on speech",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_138",
+      "headline": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_144",
+      "headline": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_147",
+      "headline": "Matching Book Recommendations to Your Mood",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_078",
+      "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "selection_score": 0,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_001",
+      "headline": "Estúdio 41 wraps coastal Brazilian house in white brise-soleil",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_006",
+      "headline": "S House / BOV ESTUDIO / BOV ESTUDIO",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_009",
+      "headline": "Programa extension brings SketchUp models and product schedules into one workflow",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_025",
+      "headline": "Shenzhen UDC Multifunctional Space / of gaaarden design",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_033",
+      "headline": "This week the highly anticipated London Museum opened",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_034",
+      "headline": "Nuuk Airport / ZESO Architects",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_053",
+      "headline": "Borrowed References, Local Languages: Blended Styles on Latin American Façades",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_068",
+      "headline": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_069",
+      "headline": "Five novelty streetwear products that add a touch of fun to the everyday",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_070",
+      "headline": "Kiosk Tegelbacken  / DinellJohansson",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_079",
+      "headline": "Timber grid and external stair offer \"a wink\" to Centre Pompidou at its annexe in Massy",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_114",
+      "headline": "Malling Dampmølle Housing Complex  / CEBRA",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_133",
+      "headline": "Elastic Architects designs \"theatrical\" penthouse suites for Delano Miami Beach",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_008",
+      "headline": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_037",
+      "headline": "Hot or not? The Guardian’s film critics run the rule over the week’s UK cinema releases",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_094",
+      "headline": "Myanmar military airstrike on village school kills at least 30 people, opposition says - Reuters",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_100",
+      "headline": "Argentina fails to block oil drilling off Falkland Islands",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_102",
+      "headline": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+      "selection_score": -37,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_151",
+      "headline": "Afghan school rocked by deadly blast",
+      "selection_score": -37,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261129_evt_108",
+      "headline": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "selection_score": 8,
+      "drop_reason": "total_limit_reached"
+    }
+  ]
+}
