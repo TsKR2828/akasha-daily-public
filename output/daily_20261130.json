@@ -1,0 +1,1913 @@
+{
+  "reportId": "daily_20261130",
+  "date": "2026-11-30",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-11-30T05:21:33.781066+08:00",
+  "status": "ok",
+  "warnings": [],
+  "sections": [
+    {
+      "beat": "INTL",
+      "title": "國際大事",
+      "emoji": "🌍",
+      "items": [
+        {
+          "event_id": "daily_20261130_evt_140",
+          "headline": "沙烏地籲胡塞回談判桌",
+          "context": "沙烏地主導聯軍發言人圖爾基·馬利基（Turki al-Maliki）說，葉門戰爭明天就能結束，條件是胡塞武裝願意回到談判桌。這是聯軍再次公開呼籲胡塞重啟協商。",
+          "beat": "INTL",
+          "thread_text": "沙烏地主導聯軍的發言人圖爾基·馬利基說，葉門戰爭明天就能結束——只要胡塞武裝回到談判桌。這是聯軍再次公開呼籲胡塞重啟協商。",
+          "threads_text": "據報導，沙烏地主導聯軍的發言人圖爾基·馬利基（Turki al-Maliki）表示，葉門戰爭明天就能結束，條件是胡塞武裝願意回到談判桌。這段話是在聯軍呼籲胡塞重啟協商之後說的。",
+          "voice_text": "葉門戰爭明天就能結束。這是沙烏地主導聯軍發言人圖爾基·馬利基說的。他說條件是胡塞武裝願意回到談判桌。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "沙烏地主導聯軍的發言人圖爾基·馬利基說，葉門戰爭明天就能結束——只要胡塞武裝回到談判桌。這是聯軍再次公開呼籲胡塞重啟協商。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據報導，沙烏地主導聯軍的發言人圖爾基·馬利基（Turki al-Maliki）表示，葉門戰爭明天就能結束，條件是胡塞武裝願意回到談判桌。這段話是在聯軍呼籲胡塞重啟協商之後說的。"
+              ]
+            },
+            "voice": {
+              "text": "葉門戰爭明天就能結束。這是沙烏地主導聯軍發言人圖爾基·馬利基說的。他說條件是胡塞武裝願意回到談判桌。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says Reuters",
+              "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
+              "published_at": "2026-11-30T03:00:29+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+              "title": "Saudi-led coalition urges Houthis to return to negotiations",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+              "published_at": "2026-11-30T03:14:13+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "沙烏地主導聯軍發言人圖爾基·馬利基說，葉門戰爭明天就能結束，條件是胡塞武裝回到談判桌。",
+              "source_id": "aljazeera_all",
+              "source_title": "Saudi-led coalition urges Houthis to return to negotiations",
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "路透社同樣報導聯軍呼籲胡塞回談判桌的說法。",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 78,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2; major_geopolitical_event"
+        },
+        {
+          "event_id": "daily_20261130_evt_020",
+          "headline": "中國對台灣選後喊統一",
+          "context": "台灣剛完成地方選舉，中國方面在選後再次公開呼籲『統一』。這是北京對選舉結果的回應。",
+          "beat": "INTL",
+          "thread_text": "🇹🇼 台灣相關 —— 台灣剛完成地方選舉，中國方面在選後再次公開呼籲『統一』，這是北京對選舉結果的回應。",
+          "threads_text": "🇹🇼 台灣相關 —— 台灣地方選舉結果出爐後，中國方面再次公開呼籲『統一』。這是北京對這次選舉結果的回應。",
+          "voice_text": "這則跟台灣有關。台灣剛完成地方選舉，中國方面在選後再次公開呼籲統一。這是北京對選舉結果的回應。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🇹🇼 台灣相關 —— 台灣剛完成地方選舉，中國方面在選後再次公開呼籲『統一』，這是北京對選舉結果的回應。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "🇹🇼 台灣相關 —— 台灣地方選舉結果出爐後，中國方面再次公開呼籲『統一』。這是北京對這次選舉結果的回應。"
+              ]
+            },
+            "voice": {
+              "text": "這則跟台灣有關。台灣剛完成地方選舉，中國方面在選後再次公開呼籲統一。這是北京對選舉結果的回應。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "China responds to Taiwan local elections with new call for 'reunification' Reuters",
+              "title": "China responds to Taiwan local elections with new call for 'reunification' - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
+              "published_at": "2026-11-29T09:15:00+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "台灣完成地方選舉後，中國方面再次公開呼籲統一，這是北京對選舉結果的回應。",
+              "source_id": "reuters_world_google_news",
+              "source_title": "China responds to Taiwan local elections with new call for 'reunification' - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": true,
+          "selection_score": 70,
+          "tw_highlight_reason": "Mentions Taiwan in context of election、China.",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "taiwan_related_foreign_report; source_tier_1; major_geopolitical_event"
+        },
+        {
+          "event_id": "daily_20261130_evt_009",
+          "headline": "台灣地方選舉牽動區域局勢",
+          "context": "台灣這次地方選舉雖然以民生議題為主，但選舉結果牽動這個有爭議島嶼的政治局勢，也是 2028 年總統大選前的一次觀察指標。",
+          "beat": "INTL",
+          "thread_text": "🇹🇼 台灣相關 —— 台灣這次地方選舉雖然以民生議題為主，但結果牽動這個有爭議島嶼的政治局勢，也是 2028 年總統大選前的一次觀察指標。",
+          "threads_text": "🇹🇼 台灣相關 —— 據報導，台灣這次地方選舉雖然以民生議題為主，但選舉結果會牽動這個有爭議島嶼的政治局勢，也將是 2028 年總統大選前的一次觀察指標。",
+          "voice_text": "這則跟台灣有關。台灣這次地方選舉以民生議題為主。但選舉結果會牽動這個有爭議島嶼的政治局勢。也會是 2028 年總統大選前的一次觀察指標。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🇹🇼 台灣相關 —— 台灣這次地方選舉雖然以民生議題為主，但結果牽動這個有爭議島嶼的政治局勢，也是 2028 年總統大選前的一次觀察指標。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "🇹🇼 台灣相關 —— 據報導，台灣這次地方選舉雖然以民生議題為主，但選舉結果會牽動這個有爭議島嶼的政治局勢，也將是 2028 年總統大選前的一次觀察指標。"
+              ]
+            },
+            "voice": {
+              "text": "這則跟台灣有關。台灣這次地方選舉以民生議題為主。但選舉結果會牽動這個有爭議島嶼的政治局勢。也會是 2028 年總統大選前的一次觀察指標。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "npr_world",
+              "name": "NPR",
+              "publisher": "NPR",
+              "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
+              "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+              "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+              "published_at": "2026-11-29T06:24:42+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "台灣這次地方選舉以民生議題為主，但選舉結果會牽動這個有爭議島嶼的政治局勢，也是2028年總統大選前的觀察指標。",
+              "source_id": "npr_world",
+              "source_title": "Taiwan's local elections could have big impact on geopolitics across the region",
+              "source_url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": true,
+          "selection_score": 63,
+          "tw_highlight_reason": "Mentions Taiwan in context of election.",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "taiwan_related_foreign_report; source_tier_2; major_geopolitical_event"
+        },
+        {
+          "event_id": "daily_20261130_evt_127",
+          "headline": "艾森科特淡化聯合政府機會",
+          "context": "以色列的艾森科特（Eisenkot）跟尼坦雅胡（Netanyahu）會面後，淡化組成聯合政府的可能性。尼坦雅胡原本提出願意暫時放棄權力，換取雙方組成聯合政府，雙方形容這場會面『務實』。",
+          "beat": "INTL",
+          "thread_text": "以色列的艾森科特跟尼坦雅胡會面後，淡化了組成聯合政府的可能性。尼坦雅胡原本提出願意暫時放棄權力，換取雙方組成聯合政府，雙方形容這場會面『務實』。",
+          "threads_text": "據報導，以色列的艾森科特（Eisenkot）跟尼坦雅胡（Netanyahu）會面後，淡化了組成聯合政府的可能性。尼坦雅胡原本提出願意暫時放棄權力，換取雙方組成聯合政府，兩人形容這場會面是『務實』的。",
+          "voice_text": "以色列的艾森科特跟尼坦雅胡會面後，淡化了組成聯合政府的可能性。尼坦雅胡原本提出願意暫時放棄權力，換取雙方組成聯合政府。兩人形容這場會面很務實。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "以色列的艾森科特跟尼坦雅胡會面後，淡化了組成聯合政府的可能性。尼坦雅胡原本提出願意暫時放棄權力，換取雙方組成聯合政府，雙方形容這場會面『務實』。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據報導，以色列的艾森科特（Eisenkot）跟尼坦雅胡（Netanyahu）會面後，淡化了組成聯合政府的可能性。尼坦雅胡原本提出願意暫時放棄權力，換取雙方組成聯合政府，兩人形容這場會面是『務實』的。"
+              ]
+            },
+            "voice": {
+              "text": "以色列的艾森科特跟尼坦雅胡會面後，淡化了組成聯合政府的可能性。尼坦雅胡原本提出願意暫時放棄權力，換取雙方組成聯合政府。兩人形容這場會面很務實。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Israel's Eisenkot plays down unity government option after meeting Netanyahu Reuters",
+              "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+              "published_at": "2026-11-30T01:26:59+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+              "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+              "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+              "published_at": "2026-11-30T04:16:24+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "以色列的艾森科特跟尼坦雅胡會面後，淡化了組成聯合政府的可能性。",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "尼坦雅胡原本提出願意暫時放棄權力，雙方形容這場會面是務實的。",
+              "source_id": "aljazeera_all",
+              "source_title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+              "source_url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261130_evt_114",
+          "headline": "巴國俾路支11礦工遭槍殺",
+          "context": "巴基斯坦西南部俾路支省（Balochistan）發生槍擊案，槍手殺害 11 名煤礦工人。當地近來持續發生針對勞工的暴力事件。",
+          "beat": "INTL",
+          "thread_text": "巴基斯坦西南部俾路支省發生槍擊案，槍手殺害 11 名煤礦工人。當地近來持續發生針對勞工的暴力事件，這起案件正是在這波暴力中發生的。",
+          "threads_text": "據報導，巴基斯坦西南部俾路支省（Balochistan）發生槍擊案，槍手殺害 11 名煤礦工人。當地近來持續出現針對勞工的暴力事件，這起案件正是在這波暴力浪潮中發生的。",
+          "voice_text": "巴基斯坦西南部傳出槍擊案。槍手殺害了 11 名煤礦工人。這裡最近一直有針對勞工的暴力事件。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "巴基斯坦西南部俾路支省發生槍擊案，槍手殺害 11 名煤礦工人。當地近來持續發生針對勞工的暴力事件，這起案件正是在這波暴力中發生的。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據報導，巴基斯坦西南部俾路支省（Balochistan）發生槍擊案，槍手殺害 11 名煤礦工人。當地近來持續出現針對勞工的暴力事件，這起案件正是在這波暴力浪潮中發生的。"
+              ]
+            },
+            "voice": {
+              "text": "巴基斯坦西南部傳出槍擊案。槍手殺害了 11 名煤礦工人。這裡最近一直有針對勞工的暴力事件。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Gunmen kill 11 coal miners in Pakistan's Balochistan Reuters",
+              "title": "Gunmen kill 11 coal miners in Pakistan's Balochistan - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTdJbjhDN0EyQmNWM2dfNHltQzFiLUZCSTdXcW9udnJKLTJ1LXZHbmRrR0xqVGp5ZGhXTkdaQ18yLXJTQk5Ld2hZaTdRUXZLVVk2MHp0VTlTMXFUUVJVLW1VeTJ3NktoYmFpM2k1U3Y1ZkxCMXVLUXJnSWtDelREZ3ZZTVZJMnFyT0g5V2NCVHNwZGlLTW9TWExHbWwxbXFYMnlVa05R?oc=5",
+              "published_at": "2026-11-29T23:46:57+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+              "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+              "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+              "published_at": "2026-11-30T04:17:47+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "巴基斯坦西南部俾路支省發生槍擊案，槍手殺害11名煤礦工人。",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Gunmen kill 11 coal miners in Pakistan's Balochistan - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTdJbjhDN0EyQmNWM2dfNHltQzFiLUZCSTdXcW9udnJKLTJ1LXZHbmRrR0xqVGp5ZGhXTkdaQ18yLXJTQk5Ld2hZaTdRUXZLVVk2MHp0VTlTMXFUUVJVLW1VeTJ3NktoYmFpM2k1U3Y1ZkxCMXVLUXJnSWtDelREZ3ZZTVZJMnFyT0g5V2NCVHNwZGlLTW9TWExHbWwxbXFYMnlVa05R?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "這起殺害發生在俾路支省近期針對勞工的一波暴力事件之中。",
+              "source_id": "aljazeera_all",
+              "source_title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+              "source_url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        }
+      ]
+    },
+    {
+      "beat": "ARTS",
+      "title": "八大藝術",
+      "emoji": "🎭",
+      "items": [
+        {
+          "event_id": "daily_20261130_evt_066",
+          "headline": "海灘男孩麥克·洛夫逝世",
+          "context": "海灘男孩（The Beach Boys）創始成員麥克·洛夫（Mike Love）過世，享耆壽 85 歲。他跟表哥布萊恩·威爾森（Brian Wilson）合作，寫下了《California Girls》《Good Vibrations》等多首經典歌曲的歌詞。",
+          "beat": "ARTS",
+          "thread_text": "海灘男孩創始成員麥克·洛夫過世，享耆壽 85 歲。他跟表哥布萊恩·威爾森合作，寫下《California Girls》《Good Vibrations》等多首經典歌曲的歌詞，不過他比較抗拒樂隊往更實驗性的方向發展。",
+          "threads_text": "海灘男孩（The Beach Boys）創始成員麥克·洛夫（Mike Love）過世，享耆壽 85 歲。他跟表哥布萊恩·威爾森（Brian Wilson）合作，寫下《California Girls》《Good Vibrations》等多首陽光沙灘風格的經典歌曲歌詞。相較之下，他比較抗拒樂隊往更內省、更實驗性的方向發展，例如 1966 年的專輯《Pet Sounds》。他也曾控告自己的樂團夥伴，並公開支持川普，但這些經典歌曲至今仍持續巡演。",
+          "voice_text": "海灘男孩的創始成員麥克·洛夫過世了。他享耆壽 85 歲。他跟表哥布萊恩·威爾森合作寫歌，兩人寫出了多首陽光沙灘風格的經典歌曲。洛夫比較抗拒樂隊走向更內省的音樂風格。他也曾控告自己的樂團夥伴，並公開支持過川普。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "海灘男孩創始成員麥克·洛夫過世，享耆壽 85 歲。他跟表哥布萊恩·威爾森合作，寫下《California Girls》《Good Vibrations》等多首經典歌曲的歌詞，不過他比較抗拒樂隊往更實驗性的方向發展。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "海灘男孩（The Beach Boys）創始成員麥克·洛夫（Mike Love）過世，享耆壽 85 歲。他跟表哥布萊恩·威爾森（Brian Wilson）合作，寫下《California Girls》《Good Vibrations》等多首陽光沙灘風格的經典歌曲歌詞。相較之下，他比較抗拒樂隊往更內省、更實驗性的方向發展，例如 1966 年的專輯《Pet Sounds》。他也曾控告自己的樂團夥伴，並公開支持川普，但這些經典歌曲至今仍持續巡演。"
+              ]
+            },
+            "voice": {
+              "text": "海灘男孩的創始成員麥克·洛夫過世了。他享耆壽 85 歲。他跟表哥布萊恩·威爾森合作寫歌，兩人寫出了多首陽光沙灘風格的經典歌曲。洛夫比較抗拒樂隊走向更內省的音樂風格。他也曾控告自己的樂團夥伴，並公開支持過川普。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_art_design",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "The Beach Boys co-founder has died aged 85 Beach Boys co-founder and singer Mike Love dies aged 85 Continue reading...",
+              "title": "Mike Love of the Beach Boys – a life in pictures",
+              "url": "https://www.theguardian.com/artanddesign/gallery/2026/nov/29/mike-love-the-beach-boys-life-in-pictures",
+              "published_at": "2026-11-29T18:03:52+08:00"
+            },
+            {
+              "source_id": "guardian_culture",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Beach Boys singer and songwriter reluctant to move away from sun-drenched beach culture into uncharted musical territory In the opinion of Mike Love, a founder member of the Beach Boys, who had written and sung the lyrics to the melodies created by his cousin Brian Wilson for California Girls , Good Vibrations , I Get Around , Fun, Fun, Fun and other hits in the early 1960s, their music was all about sunshine, surfing, girls and cars, in no particular order. He was not happy when Wilson, the group’s musical prodigy, began to expand their horizons as the decade went on, collaborating with other lyricists on songs that examined more introspective feelings, including uncertainty and loss, most clearly expressed in the classic 1966 album Pet Sounds. Continue reading...",
+              "title": "Mike Love obituary",
+              "url": "https://www.theguardian.com/music/2026/nov/29/mike-love-obituary",
+              "published_at": "2026-11-29T19:36:32+08:00"
+            },
+            {
+              "source_id": "guardian_music",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Love was infamous for suing his bandmates and supporting Trump. But he also co-wrote the band’s sun-kissed classics and never stopped touring them: God only knows what they would have done without him Beach Boys co-founder and singer Mike Love dies aged 85 Mike Love of the Beach Boys – a life in pictures To say Mike Love was a controversial figure within the story of the Beach Boys is to risk accusations of hopeless understatement. Some observers of the bizarre, tragicomic soap opera that was the career of America’s Band have painted Love as another villainous figure in a saga that never wanted for bad guys, among them the Wilson brothers’ abusive father, Murry, and Eugene Landy, the dubious psychologist who first saved, then took complete control of Brian Wilson’s life. Not even his most vociferous detractor would claim that Love was quite that bad, but the charge sheet against him was lengthy. He was alleged to be the Beach Boy who baulked at 1966’s Pet Sounds and 1967’s Smile, hearing not Wilson’s songwriting and production genius at its fullest experimental flower, but the band’s increasingly unstable mastermind imperilling the Beach Boys’ livelihood by, as Love was reputed to have put it, “fucking with the formula” that had made them successful in the first place. (Love denied he said this.) Continue reading...",
+              "title": "Mike Love was hard to love – but his influence on the Beach Boys, from R&B to business sense, was undeniable",
+              "url": "https://www.theguardian.com/music/2026/nov/29/mike-love-hard-to-love-influence-beach-boys-r-and-b-undeniable",
+              "published_at": "2026-11-30T00:50:34+08:00"
+            },
+            {
+              "source_id": "nyt_arts",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.",
+              "title": "Mike Love’s 6 Essential Beach Boys Songs",
+              "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html",
+              "published_at": "2026-11-30T03:27:06+08:00"
+            }
+          ],
+          "source_count": 4,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "海灘男孩創始成員麥克·洛夫過世，享耆壽85歲。",
+              "source_id": "guardian_art_design",
+              "source_title": "Mike Love of the Beach Boys – a life in pictures",
+              "source_url": "https://www.theguardian.com/artanddesign/gallery/2026/nov/29/mike-love-the-beach-boys-life-in-pictures",
+              "support_type": "direct"
+            },
+            {
+              "claim": "洛夫跟表哥布萊恩·威爾森合作，寫下多首陽光沙灘風格的經典歌曲歌詞，但比較抗拒樂隊走向更內省實驗的音樂方向。",
+              "source_id": "guardian_culture",
+              "source_title": "Mike Love obituary",
+              "source_url": "https://www.theguardian.com/music/2026/nov/29/mike-love-obituary",
+              "support_type": "direct"
+            },
+            {
+              "claim": "洛夫曾控告自己的樂團夥伴，也公開支持過川普，但這些歌曲至今仍持續巡演。",
+              "source_id": "guardian_music",
+              "source_title": "Mike Love was hard to love – but his influence on the Beach Boys, from R&B to business sense, was undeniable",
+              "source_url": "https://www.theguardian.com/music/2026/nov/29/mike-love-hard-to-love-influence-beach-boys-r-and-b-undeniable",
+              "support_type": "direct"
+            },
+            {
+              "claim": "洛夫的演唱帶有doo-wop風格，歌詞偏好浪漫、輕快的基調。",
+              "source_id": "nyt_arts",
+              "source_title": "Mike Love’s 6 Essential Beach Boys Songs",
+              "source_url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "sub_beat": "視覺藝術",
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261130_evt_118",
+          "headline": "高爾漫畫看布克獎",
+          "context": "英國漫畫家湯姆·高爾德（Tom Gauld）畫了一幅關於 2026 年布克獎（Booker Prize）的漫畫。",
+          "beat": "ARTS",
+          "thread_text": "英國漫畫家湯姆·高爾德畫了一幅關於 2026 年布克獎的漫畫。",
+          "threads_text": "英國漫畫家湯姆·高爾德（Tom Gauld）畫了一幅關於 2026 年布克獎（Booker Prize）的漫畫。",
+          "voice_text": "英國漫畫家湯姆·高爾德，畫了一幅跟 2026 年布克獎有關的漫畫。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國漫畫家湯姆·高爾德畫了一幅關於 2026 年布克獎的漫畫。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國漫畫家湯姆·高爾德（Tom Gauld）畫了一幅關於 2026 年布克獎（Booker Prize）的漫畫。"
+              ]
+            },
+            "voice": {
+              "text": "英國漫畫家湯姆·高爾德，畫了一幅跟 2026 年布克獎有關的漫畫。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_books",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Continue reading...",
+              "title": "Tom Gauld on the 2026 Booker prize – cartoon",
+              "url": "https://www.theguardian.com/books/picture/2026/nov/29/tom-gauld-on-the-2026-booker-prize-cartoon",
+              "published_at": "2026-11-30T00:00:13+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "low",
+          "claim_trace": [
+            {
+              "claim": "英國漫畫家湯姆·高爾德畫了一幅關於2026年布克獎的漫畫。",
+              "source_id": "guardian_books",
+              "source_title": "Tom Gauld on the 2026 Booker prize – cartoon",
+              "source_url": "https://www.theguardian.com/books/picture/2026/nov/29/tom-gauld-on-the-2026-booker-prize-cartoon",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 30,
+          "sub_beat": "文學",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; arts_major_award_or_institution"
+        },
+        {
+          "event_id": "daily_20261130_evt_063",
+          "headline": "英國耶誕喜劇巡演登場",
+          "context": "英國耶誕喜劇巡演系列『Live at Christmas』正在全英巡迴，持續到 12 月 20 日。喜劇演員伊利斯·詹姆斯（Elis James）、羅斯·馬塔菲奧（Rose Matafeo）、芬恩·布雷迪（Fern Brady）等人都有多場演出，安雅·馬利安諾（Ania Magliano）只在布萊頓（Brighton）12 月 20 日登場，露·桑德斯（Lou Sanders）則只在吉爾福（Guildford）12 月 2 日演出。",
+          "beat": "ARTS",
+          "thread_text": "英國耶誕喜劇巡演系列『Live at Christmas』正在全英巡迴，持續到 12 月 20 日。多位喜劇演員都安排了好幾場演出，像安雅·馬利安諾只在布萊頓 12 月 20 日登場，露·桑德斯則只在吉爾福 12 月 2 日演出。",
+          "threads_text": "英國一檔耶誕喜劇巡演系列『Live at Christmas』正在全英巡迴，持續到 12 月 20 日。陣容包括伊利斯·詹姆斯、羅斯·馬塔菲奧、芬恩·布雷迪等多位喜劇演員，他們大多安排了好幾場演出。不過安雅·馬利安諾只在布萊頓 12 月 20 日登場，露·桑德斯則只在吉爾福 12 月 2 日演出。",
+          "voice_text": "英國一項耶誕喜劇巡演，正在全英巡迴，到 12 月 20 日。這個系列叫《Live at Christmas》。好幾位喜劇演員都安排了多場演出。安雅·馬利安諾只在布萊頓演出，時間是 12 月 20 日。露·桑德斯只在吉爾福演出，時間是 12 月 2 日。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國耶誕喜劇巡演系列『Live at Christmas』正在全英巡迴，持續到 12 月 20 日。多位喜劇演員都安排了好幾場演出，像安雅·馬利安諾只在布萊頓 12 月 20 日登場，露·桑德斯則只在吉爾福 12 月 2 日演出。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國一檔耶誕喜劇巡演系列『Live at Christmas』正在全英巡迴，持續到 12 月 20 日。陣容包括伊利斯·詹姆斯、羅斯·馬塔菲奧、芬恩·布雷迪等多位喜劇演員，他們大多安排了好幾場演出。不過安雅·馬利安諾只在布萊頓 12 月 20 日登場，露·桑德斯則只在吉爾福 12 月 2 日演出。"
+              ]
+            },
+            "voice": {
+              "text": "英國一項耶誕喜劇巡演，正在全英巡迴，到 12 月 20 日。這個系列叫《Live at Christmas》。好幾位喜劇演員都安排了多場演出。安雅·馬利安諾只在布萊頓演出，時間是 12 月 20 日。露·桑德斯只在吉爾福演出，時間是 12 月 2 日。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_art_design",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Why stay at home watching repeats or underwhelming festive specials when you could be out on the town clutching hot tickets to go with your hot mulled wine? Here’s the best culture to see you into 2027 Live at Christmas Touring to 20 December Nationwide comedy tours tend to fizzle out around this time of year, but this gig series more than makes up for that by taking a selection of comics to towns and cities across the UK. The bumper lineups vary according to location – Saturday Night Live UK’s Ania Magliano can only be seen in Brighton (20 December), and only Guildford gets Lou Sanders (2 December) – but many standups are doing multiple dates. Grab your chance to see bite-size sets from Elis James, Rose Matafeo, Fern Brady, Tim Key, Michelle de Swarte and many more. Rachel Aroesti Continue reading...",
+              "title": "Musketeers, Mariah Carey and the Messiah: the hottest tickets to theatre, comedy, music and more around the UK this Christmas",
+              "url": "https://www.theguardian.com/culture/2026/nov/29/christmas-culture-guide-mariah-three-musketeers-rsc-nutcracker-jungle-book-pride-messiah",
+              "published_at": "2026-11-29T18:00:06+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "英國耶誕喜劇巡演系列《Live at Christmas》正在全英巡迴，到12月20日為止。",
+              "source_id": "guardian_art_design",
+              "source_title": "Musketeers, Mariah Carey and the Messiah: the hottest tickets to theatre, comedy, music and more around the UK this Christmas",
+              "source_url": "https://www.theguardian.com/culture/2026/nov/29/christmas-culture-guide-mariah-three-musketeers-rsc-nutcracker-jungle-book-pride-messiah",
+              "support_type": "direct"
+            },
+            {
+              "claim": "安雅·馬利安諾只在布萊頓12月20日登場演出，露·桑德斯只在吉爾福12月2日演出。",
+              "source_id": "guardian_art_design",
+              "source_title": "Musketeers, Mariah Carey and the Messiah: the hottest tickets to theatre, comedy, music and more around the UK this Christmas",
+              "source_url": "https://www.theguardian.com/culture/2026/nov/29/christmas-culture-guide-mariah-three-musketeers-rsc-nutcracker-jungle-book-pride-messiah",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "sub_beat": "視覺藝術",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261130_evt_069",
+          "headline": "康明詼諧演出窈窕淑女",
+          "context": "蘇格蘭的皮特洛赫里節日劇院（Pitlochry Festival Theatre）上演《窈窕淑女》（My Fair Lady），亞倫·康明（Alan Cumming）飾演語言學教授亨利·希金斯（Henry Higgins），有評論形容他表現活潑帶點頑皮。薇瑞蒂·鮑爾（Verity Power）與整個合唱班底在大合唱場面也很出色。",
+          "beat": "ARTS",
+          "thread_text": "蘇格蘭的皮特洛赫里節日劇院上演《窈窕淑女》，亞倫·康明飾演語言學教授亨利·希金斯，衛報劇評形容他演得活潑又帶點頑皮，把角色的強勢一面演得更鮮明。搭檔薇瑞蒂·鮑爾跟整個合唱班底，在大合唱場面也表現出色。",
+          "threads_text": "蘇格蘭的皮特洛赫里節日劇院（Pitlochry Festival Theatre）上演經典音樂劇《窈窕淑女》（My Fair Lady），亞倫·康明（Alan Cumming）飾演語言學教授亨利·希金斯（Henry Higgins）。衛報劇評形容他演得活潑風趣又帶點頑皮，把角色的強勢一面演得更鮮明。搭檔薇瑞蒂·鮑爾（Verity Power）表現討喜，整個合唱班底在大合唱場面同樣出色。",
+          "voice_text": "蘇格蘭的皮特洛赫里節日劇院，正在上演《窈窕淑女》。有評論形容，亞倫·康明飾演的亨利·希金斯活潑又帶點頑皮。搭檔薇瑞蒂·鮑爾表現討喜，整個合唱班底在大合唱場面也很出色。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "蘇格蘭的皮特洛赫里節日劇院上演《窈窕淑女》，亞倫·康明飾演語言學教授亨利·希金斯，衛報劇評形容他演得活潑又帶點頑皮，把角色的強勢一面演得更鮮明。搭檔薇瑞蒂·鮑爾跟整個合唱班底，在大合唱場面也表現出色。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "蘇格蘭的皮特洛赫里節日劇院（Pitlochry Festival Theatre）上演經典音樂劇《窈窕淑女》（My Fair Lady），亞倫·康明（Alan Cumming）飾演語言學教授亨利·希金斯（Henry Higgins）。衛報劇評形容他演得活潑風趣又帶點頑皮，把角色的強勢一面演得更鮮明。搭檔薇瑞蒂·鮑爾（Verity Power）表現討喜，整個合唱班底在大合唱場面同樣出色。"
+              ]
+            },
+            "voice": {
+              "text": "蘇格蘭的皮特洛赫里節日劇院，正在上演《窈窕淑女》。有評論形容，亞倫·康明飾演的亨利·希金斯活潑又帶點頑皮。搭檔薇瑞蒂·鮑爾表現討喜，整個合唱班底在大合唱場面也很出色。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_stage",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Pitlochry Festival theatre The classic musical’s moral knottiness is unravelled by a riotous Cumming, a delightful Verity Power and a powerful ensemble especially glorious in the big numbers When Mrs Higgins remarks that her son Henry, a professor of phonetics, and his companion Col Pickering are “a couple of babies playing with [their] live doll,” you know exactly what she means. Played by Julie Legrand – an amusing mixture of the haughty and perceptive – she has seen right through them. Not so much Pickering who, in the hands of Martin Ball, is the bluff, avuncular figure you expect. But as Henry Higgins, Alan Cumming is disarmingly playful. With an eccentric riot of grey hair, John Lennon glasses and a single button clasping his cardigan, he slips behind the Covent Garden columns of Tim Hatley’s set like a naughty toddler trying to make himself disappear. He emerges with a flash of teeth and a boyish giggle. You would think such frivolity would diminish his authoritarian streak, but it only makes it more sinister. Continue reading...",
+              "title": "Alan Cumming’s boyish charm brings out the spiky streak in a joyfully spirited My Fair Lady",
+              "url": "https://www.theguardian.com/stage/2026/nov/29/alan-cummings-my-fair-lady-pitlochry-festival-theatre",
+              "published_at": "2026-11-29T18:51:44+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "low",
+          "claim_trace": [
+            {
+              "claim": "蘇格蘭的皮特洛赫里節日劇院上演《窈窕淑女》，亞倫·康明飾演亨利·希金斯，評論形容他演得活潑又帶點頑皮。",
+              "source_id": "guardian_stage",
+              "source_title": "Alan Cumming’s boyish charm brings out the spiky streak in a joyfully spirited My Fair Lady",
+              "source_url": "https://www.theguardian.com/stage/2026/nov/29/alan-cummings-my-fair-lady-pitlochry-festival-theatre",
+              "support_type": "direct"
+            },
+            {
+              "claim": "薇瑞蒂·鮑爾跟整個合唱班底，在大合唱場面表現出色。",
+              "source_id": "guardian_stage",
+              "source_title": "Alan Cumming’s boyish charm brings out the spiky streak in a joyfully spirited My Fair Lady",
+              "source_url": "https://www.theguardian.com/stage/2026/nov/29/alan-cummings-my-fair-lady-pitlochry-festival-theatre",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "sub_beat": "戲劇",
+          "single_source_warning": true,
+          "opinion_level": "light_context",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "AI",
+      "title": "AI 新知",
+      "emoji": "🤖",
+      "items": [
+        {
+          "event_id": "daily_20261130_evt_111",
+          "headline": "印度AI新創Rocket熄燈",
+          "context": "印度 AI 程式開發平台 Rocket，宣布即將關閉。這家公司背後有 Accel 跟 Salesforce Ventures 投資，但原本規劃的一輪募資被投資人取消，公司只剩下幾個月的營運資金。",
+          "beat": "AI",
+          "thread_text": "印度 AI 程式開發平台 Rocket 宣布即將關閉。這家公司背後有 Accel 跟 Salesforce Ventures 投資，但原本規劃的一輪募資被投資人取消，只剩下幾個月的營運資金。Rocket 被視為 Lovable 跟 Replit 的印度對手。",
+          "threads_text": "印度 AI 程式開發平台 Rocket 宣布即將關閉。這家公司背後有 Accel 跟 Salesforce Ventures 投資，但原本規劃的一輪募資被投資人取消，導致公司只剩下幾個月的營運資金可以運作。Rocket 原本被視為 Lovable 跟 Replit 在印度市場的對手。",
+          "voice_text": "印度的 AI 程式開發平台 Rocket，宣布即將關閉。背後金主是 Accel 跟 Salesforce Ventures。但原本規劃的一輪募資被投資人取消，公司因此只剩下幾個月的營運資金。它原本被視為 Lovable 跟 Replit 在印度市場的對手。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "印度 AI 程式開發平台 Rocket 宣布即將關閉。這家公司背後有 Accel 跟 Salesforce Ventures 投資，但原本規劃的一輪募資被投資人取消，只剩下幾個月的營運資金。Rocket 被視為 Lovable 跟 Replit 的印度對手。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "印度 AI 程式開發平台 Rocket 宣布即將關閉。這家公司背後有 Accel 跟 Salesforce Ventures 投資，但原本規劃的一輪募資被投資人取消，導致公司只剩下幾個月的營運資金可以運作。Rocket 原本被視為 Lovable 跟 Replit 在印度市場的對手。"
+              ]
+            },
+            "voice": {
+              "text": "印度的 AI 程式開發平台 Rocket，宣布即將關閉。背後金主是 Accel 跟 Salesforce Ventures。但原本規劃的一輪募資被投資人取消，公司因此只剩下幾個月的營運資金。它原本被視為 Lovable 跟 Replit 在印度市場的對手。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+              "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+              "published_at": "2026-11-29T23:36:00+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "印度AI程式開發平台Rocket宣布即將關閉，被視為Lovable跟Replit的印度對手。",
+              "source_id": "techcrunch_ai",
+              "source_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+              "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+              "support_type": "direct"
+            },
+            {
+              "claim": "Rocket背後有Accel跟Salesforce Ventures投資，但原本規劃的一輪募資被投資人取消，公司只剩下幾個月的營運資金。",
+              "source_id": "techcrunch_ai",
+              "source_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+              "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        },
+        {
+          "event_id": "daily_20261130_evt_035",
+          "headline": "輕量OCR模型OCRia上線",
+          "context": "LlamaIndex 發布了一款輕量 OCR 模型 OCRia-nano-1，只有 810 萬個參數，可以在 CPU 上跑。這款模型內嵌在 LiteParse 裡，能辨識文字、重建表格並還原版面，在 ParseBench-2 的分數是 59.2，每頁處理時間約 426 毫秒。",
+          "beat": "AI",
+          "thread_text": "LlamaIndex 發布了一款輕量 OCR 模型 OCRia-nano-1，只有 810 萬個參數，可以在 CPU 上跑。這款模型內嵌在 LiteParse 裡，能辨識文字、重建表格並還原版面，在 ParseBench-2 上拿下 59.2 分，每頁處理約 426 毫秒。",
+          "threads_text": "AI 開發工具公司 LlamaIndex 發布了一款輕量 OCR 模型，叫 OCRia-nano-1，參數量只有 810 萬，開源權重，可以直接在 CPU 上執行。這款模型內嵌在 LiteParse 架構裡，能辨識文字、重建表格並還原版面，在 ParseBench-2 基準測試拿下 59.2 分，每頁處理時間約 426 毫秒。",
+          "voice_text": "LlamaIndex 推出了一款很小的 OCR 模型。它叫 OCRia-nano-1，只有 810 萬個參數，可以直接在 CPU 上跑。這款模型能辨識文字、重建表格，還能還原版面。它在一個叫 ParseBench-2 的測試裡拿下 59.2 分。每頁處理時間大概 426 毫秒。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "LlamaIndex 發布了一款輕量 OCR 模型 OCRia-nano-1，只有 810 萬個參數，可以在 CPU 上跑。這款模型內嵌在 LiteParse 裡，能辨識文字、重建表格並還原版面，在 ParseBench-2 上拿下 59.2 分，每頁處理約 426 毫秒。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "AI 開發工具公司 LlamaIndex 發布了一款輕量 OCR 模型，叫 OCRia-nano-1，參數量只有 810 萬，開源權重，可以直接在 CPU 上執行。這款模型內嵌在 LiteParse 架構裡，能辨識文字、重建表格並還原版面，在 ParseBench-2 基準測試拿下 59.2 分，每頁處理時間約 426 毫秒。"
+              ]
+            },
+            "voice": {
+              "text": "LlamaIndex 推出了一款很小的 OCR 模型。它叫 OCRia-nano-1，只有 810 萬個參數，可以直接在 CPU 上跑。這款模型能辨識文字、重建表格，還能還原版面。它在一個叫 ParseBench-2 的測試裡拿下 59.2 分。每頁處理時間大概 426 毫秒。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "marktechpost",
+              "name": "MarkTechPost",
+              "publisher": "MarkTechPost",
+              "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared first on MarkTechPost .",
+              "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+              "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+              "published_at": "2026-11-29T13:22:39+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "low",
+          "claim_trace": [
+            {
+              "claim": "LlamaIndex發布OCRia-nano-1，是一款8.1M參數（約810萬）的開源OCR模型，可在CPU上透過LiteParse運作。",
+              "source_id": "marktechpost",
+              "source_title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+              "source_url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+              "support_type": "direct"
+            },
+            {
+              "claim": "OCRia-nano-1能辨識文字、重建表格並還原版面，在ParseBench-2拿下59.2分，每頁處理約426毫秒。",
+              "source_id": "marktechpost",
+              "source_title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+              "source_url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": -12,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_3; single_low_tier_source"
+        }
+      ]
+    },
+    {
+      "beat": "ECON",
+      "title": "全球經濟趨勢",
+      "emoji": "📊",
+      "items": [
+        {
+          "event_id": "daily_20261130_evt_143",
+          "headline": "OPEC+2027決策現分歧",
+          "context": "石油輸出國組織與夥伴國（OPEC+）針對 2027 年的重要決策沒有取得進展，成員之間出現分歧。",
+          "beat": "ECON",
+          "thread_text": "石油輸出國組織與夥伴國（OPEC+）針對 2027 年的重要決策沒有取得進展，成員之間出現分歧。",
+          "threads_text": "據報導，石油輸出國組織與夥伴國（OPEC+）針對 2027 年的幾項重要決策沒有取得進展，成員之間出現了分歧。",
+          "voice_text": "石油輸出國組織跟夥伴國，在 2027 年的重要決策上沒有進展。成員之間出現了分歧。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "石油輸出國組織與夥伴國（OPEC+）針對 2027 年的重要決策沒有取得進展，成員之間出現分歧。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據報導，石油輸出國組織與夥伴國（OPEC+）針對 2027 年的幾項重要決策沒有取得進展，成員之間出現了分歧。"
+              ]
+            },
+            "voice": {
+              "text": "石油輸出國組織跟夥伴國，在 2027 年的重要決策上沒有進展。成員之間出現了分歧。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_business_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters",
+              "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+              "published_at": "2026-11-30T03:13:52+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "石油輸出國組織與夥伴國（OPEC+）針對2027年的重要決策沒有取得進展，成員之間出現分歧。",
+              "source_id": "reuters_business_google_news",
+              "source_title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261130_evt_097",
+          "headline": "英歐重啟協議效益砍半",
+          "context": "德意志銀行分析指出，英國首相安迪·伯納姆（Andy Burnham）本月跟歐盟談成的『重啟協議』，其中兩項內容到 2040 年只能讓英國 GDP 成長 0.16%，大約是政府宣稱的 0.34% 的一半。伯納姆原本說，這份協議每年能為英國創造高達 170 億英鎊的效益。",
+          "beat": "ECON",
+          "thread_text": "德意志銀行分析，英國首相安迪·伯納姆跟歐盟談成的重啟協議，兩項關鍵內容到 2040 年只能讓英國 GDP 成長 0.16%——大約是政府宣稱 0.34% 的一半。伯納姆原先說，這份協議每年能創造高達 170 億英鎊的效益。",
+          "threads_text": "據報導，德意志銀行的分析顯示，英國首相安迪·伯納姆（Andy Burnham）本月跟歐盟談成的『重啟協議』，其中兩項內容到 2040 年只能讓英國 GDP 成長 0.16%，大約是政府宣稱 0.34% 的一半。伯納姆原本表示，這份協議每年能為英國創造高達 170 億英鎊的效益，能降低企業成本，也能壓低家庭物價，還能替年輕人創造機會。",
+          "voice_text": "英國跟歐盟的重啟協議，效益可能只有政府說的一半。德意志銀行分析，協議裡兩項內容到 2040 年只能讓英國經濟成長 0.16%。政府原本宣稱是 0.34%。英國首相安迪·伯納姆說，這份協議每年能帶來 170 億英鎊的效益。這能降低企業成本，也能壓低家庭物價。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "德意志銀行分析，英國首相安迪·伯納姆跟歐盟談成的重啟協議，兩項關鍵內容到 2040 年只能讓英國 GDP 成長 0.16%——大約是政府宣稱 0.34% 的一半。伯納姆原先說，這份協議每年能創造高達 170 億英鎊的效益。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據報導，德意志銀行的分析顯示，英國首相安迪·伯納姆（Andy Burnham）本月跟歐盟談成的『重啟協議』，其中兩項內容到 2040 年只能讓英國 GDP 成長 0.16%，大約是政府宣稱 0.34% 的一半。伯納姆原本表示，這份協議每年能為英國創造高達 170 億英鎊的效益，能降低企業成本，也能壓低家庭物價，還能替年輕人創造機會。"
+              ]
+            },
+            "voice": {
+              "text": "英國跟歐盟的重啟協議，效益可能只有政府說的一半。德意志銀行分析，協議裡兩項內容到 2040 年只能讓英國經濟成長 0.16%。政府原本宣稱是 0.34%。英國首相安迪·伯納姆說，這份協議每年能帶來 170 億英鎊的效益。這能降低企業成本，也能壓低家庭物價。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_business",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Bank analysis suggests two elements of Andy Burnham’s deal will add 0.16% to GDP by 2040 compared with government claim of 0.34% Andy Burnham’s EU reset deal is likely to generate about half the economic benefit the government claims, according to a leading City bank. After a landmark agreement with Brussels this month, the prime minister said the reset would cut costs for businesses, keep prices down for households and create opportunities for young people worth as much as £17bn a year. Continue reading...",
+              "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+              "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+              "published_at": "2026-11-29T21:16:20+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "德意志銀行分析，安迪·伯納姆跟歐盟談成的重啟協議中，兩項內容到2040年只能讓英國GDP成長0.16%，是政府宣稱0.34%的一半。",
+              "source_id": "guardian_business",
+              "source_title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+              "source_url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+              "support_type": "direct"
+            },
+            {
+              "claim": "伯納姆原本說，這份重啟協議每年能為英國創造高達170億英鎊的效益，包括降低企業成本、壓低家庭物價與創造年輕人機會。",
+              "source_id": "guardian_business",
+              "source_title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
+              "source_url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261130_evt_102",
+          "headline": "英製造業籲電價大改革",
+          "context": "英國遊說團體 Make UK 呼籲對電價進行『大改造』，認為這能降低通膨、提升經濟成長，也能替產業減輕電費負擔。他們委託的模擬顯示，把電網成本等政策成本從電費移到一般稅收，能讓一般家庭電費少付 350 英鎊，中型製造業者每年也能省下 50 萬英鎊。",
+          "beat": "ECON",
+          "thread_text": "英國遊說團體 Make UK 呼籲對電價進行『大改造』，認為這能降低通膨、提升經濟成長，也能替產業減輕電費負擔。模擬顯示，把電網成本等政策成本從電費移到一般稅收，能讓一般家庭電費少付 350 英鎊，中型製造業者每年也能省下 50 萬英鎊。",
+          "threads_text": "英國遊說團體 Make UK 呼籲對電價進行『大改造』，說這麼做能降低通膨、提升經濟成長，也能替產業減輕電費負擔。這是英國首相伯納姆再工業化十年計畫的首批考驗之一。Make UK 委託的模擬顯示，如果把電網成本等政策成本從電費移到一般稅收，一般家庭電費能少付 350 英鎊，中型製造業者每年也能省下 50 萬英鎊。",
+          "voice_text": "英國的製造業者，呼籲政府大改造電價。這個遊說團體叫 Make UK。他們說這麼做能降低通膨，也能幫產業減輕電費負擔。模擬顯示，家庭電費能少付 350 英鎊。中型製造業者每年能省下 50 萬英鎊。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國遊說團體 Make UK 呼籲對電價進行『大改造』，認為這能降低通膨、提升經濟成長，也能替產業減輕電費負擔。模擬顯示，把電網成本等政策成本從電費移到一般稅收，能讓一般家庭電費少付 350 英鎊，中型製造業者每年也能省下 50 萬英鎊。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國遊說團體 Make UK 呼籲對電價進行『大改造』，說這麼做能降低通膨、提升經濟成長，也能替產業減輕電費負擔。這是英國首相伯納姆再工業化十年計畫的首批考驗之一。Make UK 委託的模擬顯示，如果把電網成本等政策成本從電費移到一般稅收，一般家庭電費能少付 350 英鎊，中型製造業者每年也能省下 50 萬英鎊。"
+              ]
+            },
+            "voice": {
+              "text": "英國的製造業者，呼籲政府大改造電價。這個遊說團體叫 Make UK。他們說這麼做能降低通膨，也能幫產業減輕電費負擔。模擬顯示，家庭電費能少付 350 英鎊。中型製造業者每年能省下 50 萬英鎊。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_business",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Lobby group Made UK says bringing down cost will be one of first tests of Burnham’s reindustrialisation drive in 10-year plan Britain’s manufacturers are calling for a “big bang” reform of electricity prices, claiming it would reduce inflation and increase economic growth, as well as cutting bills for industry. Modelling commissioned by the lobby group Make UK suggests that moving policy costs, including the cost of the electricity grid, off bills and on to general taxation would knock £350 off the average household bill and save £500,000 a year for a medium-sized manufacturer. Continue reading...",
+              "title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
+              "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+              "published_at": "2026-11-29T22:00:12+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "英國遊說團體Make UK呼籲對電價進行大改造，認為能降低通膨、提升經濟成長並替產業減輕電費負擔，這是英國再工業化十年計畫的首批考驗之一。",
+              "source_id": "guardian_business",
+              "source_title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
+              "source_url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+              "support_type": "direct"
+            },
+            {
+              "claim": "Make UK委託的模擬顯示，把電網成本等政策成本移到一般稅收，能讓一般家庭電費少付350英鎊，中型製造業者每年省下50萬英鎊。",
+              "source_id": "guardian_business",
+              "source_title": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
+              "source_url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        }
+      ]
+    },
+    {
+      "beat": "PTS_LOCAL",
+      "title": "公視在地新聞",
+      "emoji": "🇹🇼",
+      "items": [
+        {
+          "event_id": "daily_20261130_evt_027",
+          "headline": "花蓮游淑貞險勝聲請驗票",
+          "context": "花蓮縣長選舉，國民黨籍的游淑貞以 357 票的差距，險勝無黨籍的張峻，張峻已經宣布要申請驗票。宜蘭由民進黨的林國漳翻轉藍營版圖，贏吳宗憲超過 10 個百分點。台東則是國民黨的吳秀華，以超過 5 成 8 的得票率勝選，延續藍營在當地的執政版圖。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "花蓮縣長選舉，國民黨籍的游淑貞以 357 票之差，險勝無黨籍的張峻，張峻已宣布要申請驗票。宜蘭則由民進黨的林國漳翻轉版圖，贏過國民黨的吳宗憲超過 10 個百分點。台東由國民黨的吳秀華以超過 5 成 8 的得票率勝選，延續藍營在當地的執政版圖。",
+          "threads_text": "這次地方選舉，花蓮縣長由國民黨籍的游淑貞以 357 票之差，險勝無黨籍的張峻，張峻已經宣布要申請驗票，結果還沒完全確定。宜蘭縣則由民進黨的林國漳翻轉藍營版圖，以超過 10 個百分點的差距擊敗國民黨籍的吳宗憲。台東縣仍由國民黨的吳秀華勝選，得票率超過 5 成 8，延續藍營在當地的執政版圖。",
+          "voice_text": "花蓮縣長選舉，游淑貞只贏 357 票。她是國民黨籍，對手是無黨籍的張峻，張峻已經宣布要申請驗票。宜蘭這邊，民進黨的林國漳翻轉了藍營版圖，贏過對手超過 10 個百分點。台東仍然是國民黨的吳秀華勝選，得票率超過 5 成 8。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "花蓮縣長選舉，國民黨籍的游淑貞以 357 票之差，險勝無黨籍的張峻，張峻已宣布要申請驗票。宜蘭則由民進黨的林國漳翻轉版圖，贏過國民黨的吳宗憲超過 10 個百分點。台東由國民黨的吳秀華以超過 5 成 8 的得票率勝選，延續藍營在當地的執政版圖。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "這次地方選舉，花蓮縣長由國民黨籍的游淑貞以 357 票之差，險勝無黨籍的張峻，張峻已經宣布要申請驗票，結果還沒完全確定。宜蘭縣則由民進黨的林國漳翻轉藍營版圖，以超過 10 個百分點的差距擊敗國民黨籍的吳宗憲。台東縣仍由國民黨的吳秀華勝選，得票率超過 5 成 8，延續藍營在當地的執政版圖。"
+              ]
+            },
+            "voice": {
+              "text": "花蓮縣長選舉，游淑貞只贏 357 票。她是國民黨籍，對手是無黨籍的張峻，張峻已經宣布要申請驗票。宜蘭這邊，民進黨的林國漳翻轉了藍營版圖，贏過對手超過 10 個百分點。台東仍然是國民黨的吳秀華勝選，得票率超過 5 成 8。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "宜蘭由民進黨候選人林國漳翻轉藍天，以超過10個百分點差距擊敗國民黨吳宗憲；花蓮則是一度膠著，最終由國民黨籍的游淑貞險勝無黨籍的張峻，不過，兩人的票數差距357票，張峻宣布要申請驗票；還有國民黨台東縣長候選人吳秀華，則以超過5成8的得票率勝出，延續藍營執政版圖。",
+              "title": "花蓮游淑貞以357票險勝 張峻聲請驗票",
+              "url": "https://news.pts.org.tw/article/837813",
+              "published_at": "2026-11-29T13:11:52+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "花蓮縣長選舉，國民黨籍游淑貞以357票之差險勝無黨籍張峻，張峻已宣布申請驗票。",
+              "source_id": "pts_news",
+              "source_title": "花蓮游淑貞以357票險勝 張峻聲請驗票",
+              "source_url": "https://news.pts.org.tw/article/837813",
+              "support_type": "direct"
+            },
+            {
+              "claim": "宜蘭由民進黨林國漳翻轉版圖，以超過10個百分點差距擊敗國民黨吳宗憲。",
+              "source_id": "pts_news",
+              "source_title": "花蓮游淑貞以357票險勝 張峻聲請驗票",
+              "source_url": "https://news.pts.org.tw/article/837813",
+              "support_type": "direct"
+            },
+            {
+              "claim": "台東由國民黨吳秀華以超過5成8得票率勝選，延續藍營執政版圖。",
+              "source_id": "pts_news",
+              "source_title": "花蓮游淑貞以357票險勝 張峻聲請驗票",
+              "source_url": "https://news.pts.org.tw/article/837813",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261130_evt_028",
+          "headline": "張善政連任桃園市長",
+          "context": "桃竹地區選舉結果，桃園市長張善政成功連任，他感謝選民讓他再繼續服務 4 年。新竹市方面，無黨籍的高虹安挺過政治風暴，成功連任市長。新竹縣原本選前藍白整合未成，最後由民進黨候選人鄭朝方一路領先徐欣瑩，讓藍營執政版圖轉綠。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "桃竹地區選舉結果，桃園市長張善政成功連任，他感謝選民讓他再繼續服務 4 年。新竹市無黨籍的高虹安挺過政治風暴，成功連任市長。新竹縣選前藍白整合未成，最後由民進黨候選人鄭朝方一路領先徐欣瑩，讓藍營執政版圖轉綠。",
+          "threads_text": "桃竹地區這次選舉，桃園市長張善政成功連任，開票後就一路保持領先，他也感謝選民讓他再繼續服務 4 年。新竹市的無黨籍市長高虹安，挺過先前的政治風暴，同樣成功連任。新竹縣選前藍白整合未能談成，最後由民進黨候選人鄭朝方一路領先國民黨籍的徐欣瑩，讓這裡的執政版圖從藍轉綠。",
+          "voice_text": "桃園市長張善政成功連任了。開票後他就一路保持領先。他感謝選民，讓他再繼續服務 4 年。新竹市的高虹安是無黨籍，挺過政治風暴之後也連任成功。新竹縣這邊，選前藍白整合沒有談成。最後民進黨的鄭朝方一路領先，讓這裡從藍營版圖變成綠營版圖。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "桃竹地區選舉結果，桃園市長張善政成功連任，他感謝選民讓他再繼續服務 4 年。新竹市無黨籍的高虹安挺過政治風暴，成功連任市長。新竹縣選前藍白整合未成，最後由民進黨候選人鄭朝方一路領先徐欣瑩，讓藍營執政版圖轉綠。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "桃竹地區這次選舉，桃園市長張善政成功連任，開票後就一路保持領先，他也感謝選民讓他再繼續服務 4 年。新竹市的無黨籍市長高虹安，挺過先前的政治風暴，同樣成功連任。新竹縣選前藍白整合未能談成，最後由民進黨候選人鄭朝方一路領先國民黨籍的徐欣瑩，讓這裡的執政版圖從藍轉綠。"
+              ]
+            },
+            "voice": {
+              "text": "桃園市長張善政成功連任了。開票後他就一路保持領先。他感謝選民，讓他再繼續服務 4 年。新竹市的高虹安是無黨籍，挺過政治風暴之後也連任成功。新竹縣這邊，選前藍白整合沒有談成。最後民進黨的鄭朝方一路領先，讓這裡從藍營版圖變成綠營版圖。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "桃竹地區選戰，桃園市長張善政成功連任，感謝選民讓他再繼續服務4年，無黨籍的新竹市長高虹安，挺過政治風暴，成功連任；而選前藍白整合未果的新竹縣，民進黨候選人鄭朝方一路領先徐欣瑩，成功讓藍天變綠地。",
+              "title": "開票即保持領先 張善政成功連任桃園市長",
+              "url": "https://news.pts.org.tw/article/837814",
+              "published_at": "2026-11-29T13:12:28+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "桃園市長張善政開票後一路領先，成功連任，感謝選民讓他再繼續服務4年。",
+              "source_id": "pts_news",
+              "source_title": "開票即保持領先 張善政成功連任桃園市長",
+              "source_url": "https://news.pts.org.tw/article/837814",
+              "support_type": "direct"
+            },
+            {
+              "claim": "新竹市無黨籍市長高虹安挺過政治風暴，成功連任。",
+              "source_id": "pts_news",
+              "source_title": "開票即保持領先 張善政成功連任桃園市長",
+              "source_url": "https://news.pts.org.tw/article/837814",
+              "support_type": "direct"
+            },
+            {
+              "claim": "新竹縣選前藍白整合未果，民進黨候選人鄭朝方一路領先徐欣瑩，讓藍天變綠地。",
+              "source_id": "pts_news",
+              "source_title": "開票即保持領先 張善政成功連任桃園市長",
+              "source_url": "https://news.pts.org.tw/article/837814",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_feeds_checked": 27,
+    "total_feeds_failed": 0,
+    "total_feeds_failed_remote_blocked": 0,
+    "total_articles_fetched": 212,
+    "total_articles_after_filter": 202,
+    "total_events_merged": 156,
+    "total_events_selected": 16,
+    "tw_highlights_count": 4
+  },
+  "dropped_events": [
+    {
+      "event_id": "daily_20261130_evt_005",
+      "headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "selection_score": -12,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261130_evt_141",
+      "headline": "Chronixx, Roots Reggae Revivalist, Returns From ‘Exile’",
+      "selection_score": -17,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261130_evt_002",
+      "headline": "Argentina's bid to stop Falklands oil drilling rejected",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261130_evt_012",
+      "headline": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_013",
+      "headline": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_017",
+      "headline": "High turnout as Spain votes in election that could allow far right into government - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_053",
+      "headline": "Why Spain's election is so important",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_057",
+      "headline": "South Korea's Lee says North Korea-China summit hard to predict, though desirable - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_103",
+      "headline": "Switzerland votes to ease strict arms export rules",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_125",
+      "headline": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_142",
+      "headline": "Spain's right appears on course for majority in election, survey shows - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_010",
+      "headline": "Why Spain's upcoming election matters to the world",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_058",
+      "headline": "Spaniards vote in contentious election that could see far-right gains",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_119",
+      "headline": "Canadian FM: We’re entering this new world in a position of strength",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_123",
+      "headline": "What voters in Madrid say they want from Spain’s election",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_130",
+      "headline": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_146",
+      "headline": "War of words: Israel’s ‘Jewish terrorism’ debate",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_148",
+      "headline": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_151",
+      "headline": "Is AIPAC losing power in the US?",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_004",
+      "headline": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_006",
+      "headline": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_008",
+      "headline": "EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_011",
+      "headline": "Cyberattack on SAT administrator College Board exposed user data, organization says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_014",
+      "headline": "Bondi Beach attack hero receives Australia's highest bravery award - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_015",
+      "headline": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_016",
+      "headline": "Honduras bus crash kills at least 9 and injures 28 more - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_018",
+      "headline": "Watch: Flight aborts landing at LAX due to earthquake",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_019",
+      "headline": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_021",
+      "headline": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_022",
+      "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_023",
+      "headline": "Google halts 'illegal construction' of Belgian AI data centre",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_024",
+      "headline": "Samsung Electronics gears up for debut of its first humanoid robot - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_025",
+      "headline": "Somali American Uber driver who was assaulted in Minnesota dies from injuries - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_026",
+      "headline": "New Zealand PM Luxon holds 'constructive' coalition talks with Opportunity's Wong - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_029",
+      "headline": "400年來首位台南女市長 陳亭妃允實踐政見",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_030",
+      "headline": "台中彰化翻轉成綠地 何欣純、陳素月宣布勝選",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_031",
+      "headline": "穩住新北20年執政 李四川6萬多票險勝蘇巧慧",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_032",
+      "headline": "北市投票率達72.14% 蔣萬安78萬票成功連任",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_033",
+      "headline": "雲林縣長選舉劉建國173票險勝 張嘉郡宣布聲請驗票",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_034",
+      "headline": "Philippines challenges Chinese vessel over 'illegal' survey off northern province - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_036",
+      "headline": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_039",
+      "headline": "九合一選舉落幕 外媒聚焦藍營保雙北綠營獲台中",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_040",
+      "headline": "民進黨台東3席縣議員全壘打 首度跨黨團組成門檻",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_041",
+      "headline": "賴瑞隆展開3日謝票車掃 允加速推動高雄建設",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_042",
+      "headline": "李四川新北拿下逾112萬票勝選 強調接棒侯友宜繼續市政",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_043",
+      "headline": "兌現選前承諾蔣萬安染髮謝票 擬捐出全數補助款設市民智庫",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_044",
+      "headline": "雲林法院查封選票 估20天內完成重新計票",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_047",
+      "headline": "廢除非核家園公投案通過 政院強調遵循三原則審慎作業",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_048",
+      "headline": "India says VW's claim rivals import car parts the same way is 'misleading' - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_051",
+      "headline": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_052",
+      "headline": "中國船隻現蹤　菲律賓指控「非法」從事研究",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_054",
+      "headline": "Pakistan deploys troops in Saudi Arabia, army says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_055",
+      "headline": "美國2年多來最大宗銀行倒閉案　聯合富達銀行遭接管",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_056",
+      "headline": "金正恩傳12月訪中　李在明：中朝峰會變數多但樂見",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_059",
+      "headline": "麥加共同防禦協定簽署後　巴基斯坦派兵進駐沙烏地",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_060",
+      "headline": "公民疑被拐去當俄軍　菲律賓政府稱正在尋人",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_065",
+      "headline": "一週大事／九合一大選結果出爐 黃仁勳復職輝達執行長（2026.11.23-11.29）",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_067",
+      "headline": "沙烏地聯軍與青年運動互發警告　紅海港口恐成目標",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_070",
+      "headline": "台灣美術院13藝術家東京展出　延續台日跨世代交流情誼",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_072",
+      "headline": "藍綠地方版圖拉近  菲學者：2028年料聚焦兩岸政策",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_074",
+      "headline": "瑞士公投是否放寬武器出口　中立立場面臨考驗",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_075",
+      "headline": "從退休心境到女性自覺　台灣藝術家東京展現多元風貌",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_077",
+      "headline": "阿富汗採礦業者炸藥倉庫爆炸 波及鄰近國中釀10學生死亡",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_078",
+      "headline": "選後湧現返工潮 雙鐵、國道共計疏運135.3萬人",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_079",
+      "headline": "台灣青年立陶宛圓夢　汲取學術傳播與藝文經驗",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_080",
+      "headline": "選務先整票再唱票遭質疑疏失 高市選委會：有明確規範",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_081",
+      "headline": "選舉結果牽動民眾情緒低落 諮商師籲以傾訴重返生活步調",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_082",
+      "headline": "藍綠立委成功轉戰縣市長 就職後3個月內需完成補選",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_083",
+      "headline": "沈伯洋得票率達45.69% 創民進黨北市選戰次佳",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_085",
+      "headline": "雲林僅差173票張嘉郡聲請驗票 地院查封票匭擬20日內完成計票",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_086",
+      "headline": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_087",
+      "headline": "花蓮張峻質疑廢票過多聲請驗票 游淑貞：尊重個人的權益",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_088",
+      "headline": "交通部擬針對微電車修法 違規改裝最高罰1.2萬元",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_089",
+      "headline": "Swiss voters likely to accept looser rules on arms exports - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_090",
+      "headline": "何欣純翻轉台中展開謝票車掃 待上任後盤點財政提普發5萬",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_091",
+      "headline": "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_092",
+      "headline": "We’re really walking in the air with hi-tech reboot of The Snowman",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_093",
+      "headline": "約旦教堂遇襲事件增至10死　3嫌信奉伊斯蘭主義思想",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_094",
+      "headline": "Sweden's Artemis claim SailGP title in debut season triumph - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_095",
+      "headline": "身障失業人數創新高　德國研究：經濟疲軟阻礙就業平權",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_096",
+      "headline": "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_098",
+      "headline": "美中俄元首會晤  北京學者預料常態化",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_100",
+      "headline": "AI使陳情信愈寫愈長　德國官員憂行政機關超載",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_101",
+      "headline": "台灣小誌飄洋過海　插畫裝幀藝術驚豔大馬",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_104",
+      "headline": "台灣助印尼農民拓展超市通路　西爪哇設農企中心",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_105",
+      "headline": "Iran presses for border security as Iraqi security official visits Tehran - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_106",
+      "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_107",
+      "headline": "Emerging markets will overtake developed economies by 2034, report says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_108",
+      "headline": "西班牙國會大選開跑　4大黨領袖呼籲選民踴躍投票",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_109",
+      "headline": "馬斯克：Google有興趣向SpaceX租用更多算力",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_112",
+      "headline": "Eurostar services hit by widespread cancellations after incident on Lille-Brussels line - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_115",
+      "headline": "Swiss vote to ban noisy fireworks - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_116",
+      "headline": "SP Group letter calls for Tata Sons buyback to allow stake sale - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_120",
+      "headline": "Violence erupts in Albania on second day of anti-government protests - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_122",
+      "headline": "Russia says it struck a Philip Morris tobacco factory in Kharkiv - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_131",
+      "headline": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_132",
+      "headline": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_135",
+      "headline": "Israel to seek death penalty for Palestinian in first case under amended law - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_136",
+      "headline": "伊斯坦堡數千人示威　抗議貧窮、貪腐和當局打壓異己",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_137",
+      "headline": "Moldova's pro-Russian Gagauzia region elects new leader - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_138",
+      "headline": "France beat South Africa to win inaugural Nations Championship - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_152",
+      "headline": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_153",
+      "headline": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_154",
+      "headline": "Greece faces 'most difficult' migrant influx as hundreds rescued or arrive on Crete - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_155",
+      "headline": "Kremlin says Europe hindering Ukraine peace prospects - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_003",
+      "headline": "Matching Book Recommendations to Your Mood",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_045",
+      "headline": "TV tonight: the unsolved disappearance of teenager Amy Fitzpatrick",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_046",
+      "headline": "Watching Pretty Woman and Terminator 2 for the first time | The Close Up Culture Swap",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_050",
+      "headline": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_064",
+      "headline": "How Shakespeare’s ‘Much Ado’ Birthed the ‘Enemies-to-Lovers’ Genre",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_073",
+      "headline": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_084",
+      "headline": "Are we in the middle of a crisis of relational intelligence?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_099",
+      "headline": "Adriana Mater – a keening cry for hope and redemption amid the brutalities of war",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_110",
+      "headline": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_113",
+      "headline": "Why is India’s main opposition party protesting against Meta?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_117",
+      "headline": "Israeli settlers assault Spanish journalist as troops stand by",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_121",
+      "headline": "Why the families of Mexico’s disappeared search its prisons for answers",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_124",
+      "headline": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_126",
+      "headline": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_128",
+      "headline": "How Michael McDowell’s “Blackwater” Brought Alabama to France. Sort of.",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_129",
+      "headline": "Myanmar air raids kill at least 70 civilians, including children",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_133",
+      "headline": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_134",
+      "headline": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_139",
+      "headline": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_144",
+      "headline": "Vote counting underway after polls close across Spain",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_145",
+      "headline": "Over 1,000 migrants rescued off Greek coast",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_147",
+      "headline": "Where things stand after Eisenkot-Netanyahu coalition talks",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_149",
+      "headline": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_150",
+      "headline": "Theodore Zeldin, Historian Who Dazzled the French, Dies at 93",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_156",
+      "headline": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_001",
+      "headline": "Elastic Architects designs \"theatrical\" penthouse suites for Delano Miami Beach",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_007",
+      "headline": "Private Villa Ten KUMANO / Horibe Associates",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_037",
+      "headline": "Electric Studio by Sony Music / Ewa Latoszek Architecture",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_038",
+      "headline": "Studio Roam expands modest cottage home to accommodate \"the rituals of coastal living\"",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_049",
+      "headline": "Palace of the Parliament in Bucharest: The Contested Authorship of the World's Heaviest Building",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_061",
+      "headline": "Mühle Flagship Store / Atelier ST",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_062",
+      "headline": "Six interiors with tartan accents that usher in an air of festivity",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_071",
+      "headline": "Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_068",
+      "headline": "The Beach Boys co-founder Mike Love dies aged 85",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261130_evt_076",
+      "headline": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+      "selection_score": -37,
+      "drop_reason": "beat_limit_reached"
+    }
+  ]
+}
