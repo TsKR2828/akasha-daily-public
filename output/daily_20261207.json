@@ -1,0 +1,2029 @@
+{
+  "reportId": "daily_20261207",
+  "date": "2026-12-07",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-07T05:20:47.268230+08:00",
+  "status": "ok",
+  "warnings": [],
+  "sections": [
+    {
+      "beat": "INTL",
+      "title": "國際大事",
+      "emoji": "🌍",
+      "items": [
+        {
+          "event_id": "daily_20261207_evt_144",
+          "headline": "舒默宣布不尋求連任",
+          "context": "美國參議院民主黨領袖舒默（Chuck Schumer）宣布，不會在2028年尋求連任。舒默即將成為參議院新一任多數黨領袖，他說自己1974年就首次當選公職，如今是「交棒」的時候了。",
+          "beat": "INTL",
+          "thread_text": "舒默宣布不尋求連任\n\n美國參議院民主黨領袖舒默（Chuck Schumer）宣布，不會在2028年尋求連任。舒默即將成為參議院新一任多數黨領袖，他說自己1974年就首次當選公職，如今是「交棒」的時候了。\n\n—— 本則來自 BBC 與 Reuters，2026 年 12 月 7 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "美國參議院民主黨領袖舒默（Chuck Schumer）宣布，不會在2028年尋求連任。舒默即將成為參議院新一任多數黨領袖，他說自己1974年就首次當選公職，如今是「交棒」的時候了。\n\n本則整理自 BBC 與 Reuters 於 2026 年 12 月 7 日發佈的報導。",
+          "voice_text": "舒默宣布，不會在2028年尋求連任。他即將成為參議院新一任多數黨領袖。舒默說，自己1974年就首次當選公職，現在是交棒的時候了。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "舒默宣布不尋求連任\n\n美國參議院民主黨領袖舒默（Chuck Schumer）宣布，不會在2028年尋求連任。舒默即將成為參議院新一任多數黨領袖，他說自己1974年就首次當選公職，如今是「交棒」的時候了。\n\n—— 本則來自 BBC 與 Reuters，2026 年 12 月 7 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美國參議院民主黨領袖舒默（Chuck Schumer）宣布，不會在2028年尋求連任。舒默即將成為參議院新一任多數黨領袖，他說自己1974年就首次當選公職，如今是「交棒」的時候了。\n\n本則整理自 BBC 與 Reuters 於 2026 年 12 月 7 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "舒默宣布，不會在2028年尋求連任。他即將成為參議院新一任多數黨領袖。舒默說，自己1974年就首次當選公職，現在是交棒的時候了。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+              "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+              "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-07T02:02:44+08:00"
+            },
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "US Senate Democratic leader Chuck Schumer to retire in 2028 Reuters",
+              "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+              "published_at": "2026-12-07T04:01:33+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "舒默即將成為參議院多數黨領袖，他說自己1974年首次當選公職，現在是交棒的時候",
+              "source_id": "bbc_world",
+              "source_title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+              "source_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "舒默將在2028年退休，不再尋求連任",
+              "source_id": "reuters_world_google_news",
+              "source_title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 70,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; major_geopolitical_event"
+        },
+        {
+          "event_id": "daily_20261207_evt_157",
+          "headline": "艾森科特組閣取代內塔尼亞胡",
+          "context": "以色列反對派領袖艾森科特（Gadi Eisenkot）已取得足夠支持，組成新的緊急政府，讓現任總理內塔尼亞胡（Benjamin Netanyahu）下台。以色列總統在10月大選後委託他組建新政府，艾森科特可望成為以色列第15任總理，接下來還要經過國會（Knesset）投票確認。",
+          "beat": "INTL",
+          "thread_text": "艾森科特組閣取代內塔尼亞胡\n\n以色列反對派領袖艾森科特（Gadi Eisenkot）已取得足夠支持，組成新的緊急政府，讓現任總理內塔尼亞胡（Benjamin Netanyahu）下台。以色列總統在10月大選後委託他組建新政府，艾森科特可望成為以色列第15任總理，接下來還要經過國會（Knesset）投票確認。\n\n—— 本則來自 Al Jazeera 與 NPR，2026 年 12 月 7 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "以色列反對派領袖艾森科特（Gadi Eisenkot）已取得足夠支持，組成新的緊急政府，讓現任總理內塔尼亞胡（Benjamin Netanyahu）下台。以色列總統在10月大選後委託他組建新政府，艾森科特可望成為以色列第15任總理，接下來還要經過國會（Knesset）投票確認。\n\n本則整理自 Al Jazeera 與 NPR 於 2026 年 12 月 7 日發佈的報導。",
+          "voice_text": "以色列反對派領袖艾森科特，取得足夠支持組成新政府。這會讓現任總理內塔尼亞胡下台。以色列總統在10月大選後，委託艾森科特組建政府。他可望成為以色列第15任總理，但還要經過國會投票確認。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "艾森科特組閣取代內塔尼亞胡\n\n以色列反對派領袖艾森科特（Gadi Eisenkot）已取得足夠支持，組成新的緊急政府，讓現任總理內塔尼亞胡（Benjamin Netanyahu）下台。以色列總統在10月大選後委託他組建新政府，艾森科特可望成為以色列第15任總理，接下來還要經過國會（Knesset）投票確認。\n\n—— 本則來自 Al Jazeera 與 NPR，2026 年 12 月 7 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "以色列反對派領袖艾森科特（Gadi Eisenkot）已取得足夠支持，組成新的緊急政府，讓現任總理內塔尼亞胡（Benjamin Netanyahu）下台。以色列總統在10月大選後委託他組建新政府，艾森科特可望成為以色列第15任總理，接下來還要經過國會（Knesset）投票確認。\n\n本則整理自 Al Jazeera 與 NPR 於 2026 年 12 月 7 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "以色列反對派領袖艾森科特，取得足夠支持組成新政府。這會讓現任總理內塔尼亞胡下台。以色列總統在10月大選後，委託艾森科特組建政府。他可望成為以色列第15任總理，但還要經過國會投票確認。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after the election in October.",
+              "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+              "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+              "published_at": "2026-12-07T03:28:45+08:00"
+            },
+            {
+              "source_id": "npr_world",
+              "name": "NPR",
+              "publisher": "NPR",
+              "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+              "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+              "published_at": "2026-12-07T04:46:57+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "艾森科特取得足夠支持組成以色列緊急政府，讓內塔尼亞胡下台",
+              "source_id": "aljazeera_all",
+              "source_title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+              "source_url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "艾森科特可望成為以色列第15任總理，以色列總統在10月大選後委託他組建政府",
+              "source_id": "npr_world",
+              "source_title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+              "source_url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 63,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_2; major_geopolitical_event"
+        },
+        {
+          "event_id": "daily_20261207_evt_137",
+          "headline": "胡塞無人機擊中利雅德塔",
+          "context": "葉門胡塞武裝（Houthi）發射的無人機，擊中沙烏地阿拉伯首都利雅德的費薩利耶塔（Faisaliah Tower）。這是胡塞武裝近期對利雅德發動的最新一次攻擊，發生在聯軍打擊葉門首都沙那（Sanaa）之後。",
+          "beat": "INTL",
+          "thread_text": "胡塞無人機擊中利雅德塔\n\n葉門胡塞武裝（Houthi）發射的無人機，擊中沙烏地阿拉伯首都利雅德的費薩利耶塔（Faisaliah Tower）。這是胡塞武裝近期對利雅德發動的最新一次攻擊，發生在聯軍打擊葉門首都沙那（Sanaa）之後。\n\n—— 本則來自 Reuters 與 Al Jazeera，2026 年 12 月 7 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "葉門胡塞武裝（Houthi）發射的無人機，擊中沙烏地阿拉伯首都利雅德的費薩利耶塔（Faisaliah Tower）。這是胡塞武裝近期對利雅德發動的最新一次攻擊，發生在聯軍打擊葉門首都沙那（Sanaa）之後。\n\n本則整理自 Reuters 與 Al Jazeera 於 2026 年 12 月 7 日發佈的報導。",
+          "voice_text": "胡塞武裝的無人機，擊中了利雅德的費薩利耶塔。這是利雅德最近一次遭到胡塞攻擊。這次攻擊，發生在聯軍打擊葉門首都沙那之後。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "胡塞無人機擊中利雅德塔\n\n葉門胡塞武裝（Houthi）發射的無人機，擊中沙烏地阿拉伯首都利雅德的費薩利耶塔（Faisaliah Tower）。這是胡塞武裝近期對利雅德發動的最新一次攻擊，發生在聯軍打擊葉門首都沙那（Sanaa）之後。\n\n—— 本則來自 Reuters 與 Al Jazeera，2026 年 12 月 7 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "葉門胡塞武裝（Houthi）發射的無人機，擊中沙烏地阿拉伯首都利雅德的費薩利耶塔（Faisaliah Tower）。這是胡塞武裝近期對利雅德發動的最新一次攻擊，發生在聯軍打擊葉門首都沙那（Sanaa）之後。\n\n本則整理自 Reuters 與 Al Jazeera 於 2026 年 12 月 7 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "胡塞武裝的無人機，擊中了利雅德的費薩利耶塔。這是利雅德最近一次遭到胡塞攻擊。這次攻擊，發生在聯軍打擊葉門首都沙那之後。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Riyadh's Faisaliah Tower struck by drone in Houthi attack Reuters",
+              "title": "Riyadh's Faisaliah Tower struck by drone in Houthi attack - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+              "published_at": "2026-12-07T00:50:36+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "The latest Houthi attack on the Saudi capital comes after coalition struck Sanaa.",
+              "title": "Houthi drone strikes iconic Riyadh tower",
+              "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+              "published_at": "2026-12-07T04:24:16+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "利雅德的費薩利耶塔遭胡塞無人機攻擊擊中",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Riyadh's Faisaliah Tower struck by drone in Houthi attack - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "這是胡塞武裝近期對利雅德發動的最新一次攻擊，發生在聯軍打擊沙那之後",
+              "source_id": "aljazeera_all",
+              "source_title": "Houthi drone strikes iconic Riyadh tower",
+              "source_url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261207_evt_092",
+          "headline": "哈瑪斯軍事頭目遭以軍擊斃",
+          "context": "以色列國防軍（IDF）在加薩的夜間空襲中，擊斃哈瑪斯軍事派系的最高指揮官納費茲·薩比赫（Nafez Sabih）。以軍表示，這是為了「清除他帶來的威脅」。這次襲擊發生在美國川普政府推動哈瑪斯解除武裝、以色列部隊撤出加薩計畫之際。",
+          "beat": "INTL",
+          "thread_text": "哈瑪斯軍事頭目遭以軍擊斃\n\n以色列國防軍（IDF）在加薩的夜間空襲中，擊斃哈瑪斯軍事派系的最高指揮官納費茲·薩比赫（Nafez Sabih）。以軍表示，這是為了「清除他帶來的威脅」。這次襲擊發生在美國川普政府推動哈瑪斯解除武裝、以色列部隊撤出加薩計畫之際。\n\n—— 本則來自 BBC、NPR 與 Reuters，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "以色列國防軍（IDF）在加薩的夜間空襲中，擊斃哈瑪斯軍事派系的最高指揮官納費茲·薩比赫（Nafez Sabih）。以軍表示，這是為了「清除他帶來的威脅」。這次襲擊發生在美國川普政府推動哈瑪斯解除武裝、以色列部隊撤出加薩計畫之際。\n\n本則整理自 BBC、NPR 與 Reuters 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "哈瑪斯軍事頭目，在加薩空襲中被以軍擊斃。死者是納費茲·薩比赫，哈瑪斯軍事派系的最高指揮官。以軍說，這是為了清除他帶來的威脅。這次襲擊發生在美國推動哈瑪斯解除武裝、以色列部隊撤出加薩的計畫期間。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "哈瑪斯軍事頭目遭以軍擊斃\n\n以色列國防軍（IDF）在加薩的夜間空襲中，擊斃哈瑪斯軍事派系的最高指揮官納費茲·薩比赫（Nafez Sabih）。以軍表示，這是為了「清除他帶來的威脅」。這次襲擊發生在美國川普政府推動哈瑪斯解除武裝、以色列部隊撤出加薩計畫之際。\n\n—— 本則來自 BBC、NPR 與 Reuters，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "以色列國防軍（IDF）在加薩的夜間空襲中，擊斃哈瑪斯軍事派系的最高指揮官納費茲·薩比赫（Nafez Sabih）。以軍表示，這是為了「清除他帶來的威脅」。這次襲擊發生在美國川普政府推動哈瑪斯解除武裝、以色列部隊撤出加薩計畫之際。\n\n本則整理自 BBC、NPR 與 Reuters 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "哈瑪斯軍事頭目，在加薩空襲中被以軍擊斃。死者是納費茲·薩比赫，哈瑪斯軍事派系的最高指揮官。以軍說，這是為了清除他帶來的威脅。這次襲擊發生在美國推動哈瑪斯解除武裝、以色列部隊撤出加薩的計畫期間。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+              "title": "Hamas military chief killed in overnight Gaza strike",
+              "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-06T20:17:02+08:00"
+            },
+            {
+              "source_id": "npr_world",
+              "name": "NPR",
+              "publisher": "NPR",
+              "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+              "title": "Israeli strike kills Hamas military chief in Gaza",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+              "published_at": "2026-12-06T22:55:35+08:00"
+            },
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Israeli military kills chief of Hamas' armed wing in Gaza strike Reuters",
+              "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+              "published_at": "2026-12-06T23:07:29+08:00"
+            }
+          ],
+          "source_count": 3,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "以色列國防軍擊斃哈瑪斯軍事派系最高指揮官納費茲·薩比赫，以軍說是為了清除他帶來的威脅",
+              "source_id": "bbc_world",
+              "source_title": "Hamas military chief killed in overnight Gaza strike",
+              "source_url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "這次襲擊發生在川普政府的和平委員會推動哈瑪斯解除武裝、以色列撤軍計畫之際",
+              "source_id": "npr_world",
+              "source_title": "Israeli strike kills Hamas military chief in Gaza",
+              "source_url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+              "support_type": "direct"
+            },
+            {
+              "claim": "以色列軍方在加薩空襲中擊斃哈瑪斯武裝派系的頭目",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261207_evt_150",
+          "headline": "巴國礦場遭汽車炸彈襲擊",
+          "context": "巴基斯坦官員表示，近日那起銅金礦礦區的攻擊事件，是用裝滿數公噸炸藥的汽車炸彈發動的。一名地方部長也證實，這次襲擊規模相當龐大。",
+          "beat": "INTL",
+          "thread_text": "巴國礦場遭汽車炸彈襲擊\n\n巴基斯坦官員表示，近日那起銅金礦礦區的攻擊事件，是用裝滿數公噸炸藥的汽車炸彈發動的。一名地方部長也證實，這次襲擊規模相當龐大。\n\n—— 本則來自 Reuters 與 Al Jazeera，2026 年 12 月 7 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "巴基斯坦官員表示，近日那起銅金礦礦區的攻擊事件，是用裝滿數公噸炸藥的汽車炸彈發動的。一名地方部長也證實，這次襲擊規模相當龐大。\n\n本則整理自 Reuters 與 Al Jazeera 於 2026 年 12 月 7 日發佈的報導。",
+          "voice_text": "巴基斯坦一座銅金礦礦區，遭到汽車炸彈襲擊。官員說，炸彈裡裝了數公噸炸藥，規模相當龐大。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "巴國礦場遭汽車炸彈襲擊\n\n巴基斯坦官員表示，近日那起銅金礦礦區的攻擊事件，是用裝滿數公噸炸藥的汽車炸彈發動的。一名地方部長也證實，這次襲擊規模相當龐大。\n\n—— 本則來自 Reuters 與 Al Jazeera，2026 年 12 月 7 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "巴基斯坦官員表示，近日那起銅金礦礦區的攻擊事件，是用裝滿數公噸炸藥的汽車炸彈發動的。一名地方部長也證實，這次襲擊規模相當龐大。\n\n本則整理自 Reuters 與 Al Jazeera 於 2026 年 12 月 7 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "巴基斯坦一座銅金礦礦區，遭到汽車炸彈襲擊。官員說，炸彈裡裝了數公噸炸藥，規模相當龐大。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Huge car bomb was used in Pakistan gold mine attack, regional minister says Reuters",
+              "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+              "published_at": "2026-12-07T02:35:20+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
+              "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+              "published_at": "2026-12-07T03:50:15+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "巴基斯坦礦場遭攻擊事件使用了裝載數公噸炸藥的汽車炸彈，一名地方部長這麼說",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "巴基斯坦官員表示銅金礦攻擊事件是用裝滿數公噸炸藥的汽車發動的",
+              "source_id": "aljazeera_all",
+              "source_title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        }
+      ]
+    },
+    {
+      "beat": "ARTS",
+      "title": "八大藝術",
+      "emoji": "🎭",
+      "items": [
+        {
+          "event_id": "daily_20261207_evt_064",
+          "headline": "FBI探員憶訊問薩達姆",
+          "context": "FBI前探員喬治·皮羅（George Piro）出版新書《The Interrogation of Saddam Hussein》，回顧2004年那六個月，在巴格達美軍基地「克羅帕營」（Camp Cropper）訊問海珊（Saddam Hussein）的經過。皮羅形容整個過程像一場漫長的棋局，他說自己「贏了」這場一路拉鋸到最後的硬仗。",
+          "beat": "ARTS",
+          "thread_text": "FBI探員憶訊問薩達姆\n\nFBI前探員喬治·皮羅（George Piro）出版新書《The Interrogation of Saddam Hussein》，回顧2004年那六個月，在巴格達美軍基地「克羅帕營」（Camp Cropper）訊問海珊（Saddam Hussein）的經過。皮羅形容整個過程像一場漫長的棋局，他說自己「贏了」這場一路拉鋸到最後的硬仗——他能勝任這份工作，部分原因是他會說阿拉伯語，這是他童年在黎巴嫩成長、12歲移居美國加州留下的語言能力。\n\n—— 本則來自 The Guardian 與 The New York Times，2026 年 12 月 6 日至 7 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "FBI前探員喬治·皮羅（George Piro）出版新書《The Interrogation of Saddam Hussein》，回顧2004年那六個月，在巴格達美軍基地「克羅帕營」（Camp Cropper）訊問海珊（Saddam Hussein）的經過。皮羅形容整個過程像一場漫長的棋局，他說自己「贏了」這場一路拉鋸到最後的硬仗——他能勝任這份工作，部分原因是他會說阿拉伯語，這是他童年在黎巴嫩成長、12歲移居美國加州留下的語言能力。\n\n本則整理自 The Guardian 與 The New York Times 於 2026 年 12 月 6 日至 7 日發佈的報導。",
+          "voice_text": "FBI探員皮羅，出書回憶自己訊問海珊的經過。他在2004年，花了六個月，在巴格達的美軍基地訊問海珊。皮羅說，整個過程像一場漫長的棋局，他形容自己贏了這場拉鋸到最後的硬仗。他會說阿拉伯語，這是童年在黎巴嫩成長、12歲移居加州留下的語言能力。這也是他能勝任這份工作的原因之一。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "FBI探員憶訊問薩達姆\n\nFBI前探員喬治·皮羅（George Piro）出版新書《The Interrogation of Saddam Hussein》，回顧2004年那六個月，在巴格達美軍基地「克羅帕營」（Camp Cropper）訊問海珊（Saddam Hussein）的經過。皮羅形容整個過程像一場漫長的棋局，他說自己「贏了」這場一路拉鋸到最後的硬仗——他能勝任這份工作，部分原因是他會說阿拉伯語，這是他童年在黎巴嫩成長、12歲移居美國加州留下的語言能力。",
+                "—— 本則來自 The Guardian 與 The New York Times，2026 年 12 月 6 日至 7 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "FBI前探員喬治·皮羅（George Piro）出版新書《The Interrogation of Saddam Hussein》，回顧2004年那六個月，在巴格達美軍基地「克羅帕營」（Camp Cropper）訊問海珊（Saddam Hussein）的經過。皮羅形容整個過程像一場漫長的棋局，他說自己「贏了」這場一路拉鋸到最後的硬仗——他能勝任這份工作，部分原因是他會說阿拉伯語，這是他童年在黎巴嫩成長、12歲移居美國加州留下的語言能力。\n\n本則整理自 The Guardian 與 The New York Times 於 2026 年 12 月 6 日至 7 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "FBI探員皮羅，出書回憶自己訊問海珊的經過。他在2004年，花了六個月，在巴格達的美軍基地訊問海珊。皮羅說，整個過程像一場漫長的棋局，他形容自己贏了這場拉鋸到最後的硬仗。他會說阿拉伯語，這是童年在黎巴嫩成長、12歲移居加州留下的語言能力。這也是他能勝任這份工作的原因之一。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_culture",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "In new book The Interrogation of Saddam Hussein, lead interrogator George Piro reveals the often surprising details of his time with a dictator George Piro “won a very tough game, a very close game all the way to the end.” He’s not talking about a case from a 23-year FBI career that included investigating 9/11 hijackers and leading the Miami field office , or about success as an MMA fighter . He’s talking about the six months in 2004 he spent at Camp Cropper, a US base in Baghdad, interrogating Saddam Hussein. “I feel like I won for a couple of reasons,” Piro said, of what he presents as a long game of chess with the deposed Iraqi dictator. One which Piro qualified for simply by being a rare FBI agent who spoke Arabic, by way of a childhood in Lebanon and journey to California at 12. Continue reading...",
+              "title": "‘Violent, absolutely. But a madman?’: the man who spent six months interrogating Saddam Hussein",
+              "url": "https://www.theguardian.com/books/2026/dec/06/interrogation-of-saddam-hussein-book-george-piro",
+              "published_at": "2026-12-06T18:00:53+08:00"
+            },
+            {
+              "source_id": "nyt_books",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "In “The Interrogation of Saddam Hussein,” George Piro recalls the six months he spent in close quarters with the fallen dictator of Iraq.",
+              "title": "Book Review: ‘The Interrogation of Saddam Hussein,’ by George Piro",
+              "url": "https://www.nytimes.com/2026/11/30/books/review/the-interrogation-of-saddam-hussein-george-piro.html",
+              "published_at": "2026-12-07T04:48:23+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "喬治·皮羅2004年花六個月在巴格達的克羅帕營訊問海珊，他會說阿拉伯語，童年在黎巴嫩成長、12歲移居加州",
+              "source_id": "guardian_culture",
+              "source_title": "‘Violent, absolutely. But a madman?’: the man who spent six months interrogating Saddam Hussein",
+              "source_url": "https://www.theguardian.com/books/2026/dec/06/interrogation-of-saddam-hussein-book-george-piro",
+              "support_type": "direct"
+            },
+            {
+              "claim": "新書回憶皮羅跟已垮台的伊拉克獨裁者海珊近距離相處的六個月",
+              "source_id": "nyt_books",
+              "source_title": "Book Review: ‘The Interrogation of Saddam Hussein,’ by George Piro",
+              "source_url": "https://www.nytimes.com/2026/11/30/books/review/the-interrogation-of-saddam-hussein-george-piro.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 38,
+          "sub_beat": "文學",
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261207_evt_063",
+          "headline": "倫敦政治驚悚新劇評論",
+          "context": "倫敦布什劇院（Bush theatre）上演政治驚悚新劇《Global Majority》，由克里斯·方（Chris Fung）編寫。劇情描述一名年輕英國東亞裔角色布萊恩（由Jeremy Ang Jones飾演），參選一場領導層選舉，過程中得先接受一群白人組成的面試小組，忍受對方隨口而出的種族歧視言論。劇評形容這部作品風格大膽又詭異，像一道解不開的謎題。",
+          "beat": "ARTS",
+          "thread_text": "倫敦政治驚悚新劇評論\n\n倫敦布什劇院（Bush theatre）上演政治驚悚新劇《Global Majority》，由克里斯·方（Chris Fung）編寫。劇情描述一名年輕英國東亞裔角色布萊恩（由Jeremy Ang Jones飾演），參選一場領導層選舉，過程中得先接受一群白人組成的面試小組，忍受對方隨口而出的種族歧視言論。劇評形容這部作品風格大膽又詭異，像一道解不開的謎題。\n\n—— 本則來自 The Guardian，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "倫敦布什劇院（Bush theatre）上演政治驚悚新劇《Global Majority》，由克里斯·方（Chris Fung）編寫。劇情描述一名年輕英國東亞裔角色布萊恩（由Jeremy Ang Jones飾演），參選一場領導層選舉，過程中得先接受一群白人組成的面試小組，忍受對方隨口而出的種族歧視言論。劇評形容這部作品風格大膽又詭異，像一道解不開的謎題。\n\n本則整理自 The Guardian 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "倫敦布什劇院，上演一部新的政治驚悚劇。劇名是《Global Majority》。劇情講一名年輕英國東亞裔角色布萊恩，參選一場領導層選舉。他得先接受一群白人組成的面試小組，忍受對方隨口而出的種族歧視言論。劇評說，這部作品風格大膽又詭異，像一道解不開的謎題。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "倫敦政治驚悚新劇評論\n\n倫敦布什劇院（Bush theatre）上演政治驚悚新劇《Global Majority》，由克里斯·方（Chris Fung）編寫。劇情描述一名年輕英國東亞裔角色布萊恩（由Jeremy Ang Jones飾演），參選一場領導層選舉，過程中得先接受一群白人組成的面試小組，忍受對方隨口而出的種族歧視言論。劇評形容這部作品風格大膽又詭異，像一道解不開的謎題。\n\n—— 本則來自 The Guardian，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "倫敦布什劇院（Bush theatre）上演政治驚悚新劇《Global Majority》，由克里斯·方（Chris Fung）編寫。劇情描述一名年輕英國東亞裔角色布萊恩（由Jeremy Ang Jones飾演），參選一場領導層選舉，過程中得先接受一群白人組成的面試小組，忍受對方隨口而出的種族歧視言論。劇評形容這部作品風格大膽又詭異，像一道解不開的謎題。\n\n本則整理自 The Guardian 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "倫敦布什劇院，上演一部新的政治驚悚劇。劇名是《Global Majority》。劇情講一名年輕英國東亞裔角色布萊恩，參選一場領導層選舉。他得先接受一群白人組成的面試小組，忍受對方隨口而出的種族歧視言論。劇評說，這部作品風格大膽又詭異，像一道解不開的謎題。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_stage",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Bush theatre, London An interrogation delivers some sparky dialogue and intriguing debate along with Tarantinoesque gore. But where’s the bigger picture? Watching Chris Fung’s wild and ambitious play is like grappling with an unsolvable puzzle. Its title suggests subject matter dealing with race, inequality and white privilege but Global Majority plays out more like a power-pumped political thriller with added Tarantinoesque gore. Brian (Jeremy Ang Jones), a young British east Asian, is entering a leadership contest but must first run the gauntlet of interrogations by a panel of white people who drop casually racist remarks. Continue reading...",
+              "title": "Political thriller Global Majority is wild, weird and leaves you well and truly foxed",
+              "url": "https://www.theguardian.com/stage/2026/dec/06/global-majority-bush-theatre-london",
+              "published_at": "2026-12-06T18:00:53+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "Global Majority劇情講布萊恩參選領導層選舉並接受白人面試小組帶種族歧視言論的詢問，劇評形容風格詭異難解",
+              "source_id": "guardian_stage",
+              "source_title": "Political thriller Global Majority is wild, weird and leaves you well and truly foxed",
+              "source_url": "https://www.theguardian.com/stage/2026/dec/06/global-majority-bush-theatre-london",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "sub_beat": "戲劇",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261207_evt_004",
+          "headline": "村上隆雪梨辦最大個展",
+          "context": "日本藝術家村上隆（Takashi Murakami，64歲）在雪梨新南威爾斯美術館（Art Gallery of New South Wales）開幕了他生涯最大規模的個展《When the Mountain Is High, the Moon Rises Higher》。這場展覽由策展人梅蘭妮·伊斯特本（Melanie Eastburn）籌備七年才完成。村上隆認為自己為流行明星、精品品牌做的作品，跟在美術館展出的作品之間沒有界線。",
+          "beat": "ARTS",
+          "thread_text": "村上隆雪梨辦最大個展\n\n日本藝術家村上隆（Takashi Murakami，64歲）在雪梨新南威爾斯美術館（Art Gallery of New South Wales）開幕了他生涯最大規模的個展《When the Mountain Is High, the Moon Rises Higher》。這場展覽由策展人梅蘭妮·伊斯特本（Melanie Eastburn）籌備七年才完成。村上隆認為自己為流行明星、精品品牌做的作品，跟在美術館展出的作品之間沒有界線。\n\n—— 本則來自 The Guardian，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "日本藝術家村上隆（Takashi Murakami，64歲）在雪梨新南威爾斯美術館（Art Gallery of New South Wales）開幕了他生涯最大規模的個展《When the Mountain Is High, the Moon Rises Higher》。這場展覽由策展人梅蘭妮·伊斯特本（Melanie Eastburn）籌備七年才完成。村上隆認為自己為流行明星、精品品牌做的作品，跟在美術館展出的作品之間沒有界線。\n\n本則整理自 The Guardian 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "日本藝術家村上隆，在雪梨辦了他生涯最大規模的個展。這場展覽的策展人，花了七年時間籌備。村上隆64歲。他認為自己幫流行明星、精品品牌做的作品，跟美術館裡展出的作品，沒有什麼界線。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "村上隆雪梨辦最大個展\n\n日本藝術家村上隆（Takashi Murakami，64歲）在雪梨新南威爾斯美術館（Art Gallery of New South Wales）開幕了他生涯最大規模的個展《When the Mountain Is High, the Moon Rises Higher》。這場展覽由策展人梅蘭妮·伊斯特本（Melanie Eastburn）籌備七年才完成。村上隆認為自己為流行明星、精品品牌做的作品，跟在美術館展出的作品之間沒有界線。",
+                "—— 本則來自 The Guardian，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "日本藝術家村上隆（Takashi Murakami，64歲）在雪梨新南威爾斯美術館（Art Gallery of New South Wales）開幕了他生涯最大規模的個展《When the Mountain Is High, the Moon Rises Higher》。這場展覽由策展人梅蘭妮·伊斯特本（Melanie Eastburn）籌備七年才完成。村上隆認為自己為流行明星、精品品牌做的作品，跟在美術館展出的作品之間沒有界線。\n\n本則整理自 The Guardian 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "日本藝術家村上隆，在雪梨辦了他生涯最大規模的個展。這場展覽的策展人，花了七年時間籌備。村上隆64歲。他認為自己幫流行明星、精品品牌做的作品，跟美術館裡展出的作品，沒有什麼界線。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_art_design",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "The kaleidoscopic Japanese artist, as known for his work with designers and Billie Eilish as for his art, has taken over the Art Gallery of New South Wales with a ‘painstakingly’ detailed show Ask anyone how they came to know Takashi Murakami’s art and they’re as likely to mention his work with pop stars and luxury brand collaborations as they are his vast, detailed screenprints drawing on ancient Japanese techniques. But the 64-year-old Japanese artist sees no boundary between art he’s made for celebrities, fashion designers or US baseball teams, and pieces commissioned for a gallery or museum. “And why should there be?” says Melanie Eastburn, the Art Gallery of New South Wales’ senior curator of Asian art, who has spent seven years curating what is the largest Murakami exhibition ever staged: When the Mountain Is High, the Moon Rises Higher. Continue reading...",
+              "title": "Beautiful, ugly, happy, sad: Takashi Murakami’s biggest exhibition ever opens in Sydney",
+              "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/06/takashi-murakami-exhibition-agnsw-sydney-biggest-show-gallery",
+              "published_at": "2026-12-06T03:00:34+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "村上隆64歲，在雪梨新南威爾斯美術館開幕生涯最大個展，策展人花七年籌備",
+              "source_id": "guardian_art_design",
+              "source_title": "Beautiful, ugly, happy, sad: Takashi Murakami’s biggest exhibition ever opens in Sydney",
+              "source_url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/06/takashi-murakami-exhibition-agnsw-sydney-biggest-show-gallery",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "sub_beat": "視覺藝術",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261207_evt_062",
+          "headline": "新一代電影配樂作曲家",
+          "context": "《衛報》報導，電影配樂近年迎來一波新浪潮，由一群勇於嘗試的圈外作曲家帶動。報導以東尼·吉爾洛伊（Tony Gilroy）的新作《Behemoth!》為例，男主角佩德羅·帕斯卡（Pedro Pascal）在劇中飾演樂團大提琴手。",
+          "beat": "ARTS",
+          "thread_text": "新一代電影配樂作曲家\n\n《衛報》報導，電影配樂近年迎來一波新浪潮，由一群勇於嘗試的圈外作曲家帶動。報導以東尼·吉爾洛伊（Tony Gilroy）的新作《Behemoth!》為例，男主角佩德羅·帕斯卡（Pedro Pascal）在劇中飾演樂團大提琴手。\n\n—— 本則來自 The Guardian，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "《衛報》報導，電影配樂近年迎來一波新浪潮，由一群勇於嘗試的圈外作曲家帶動。報導以東尼·吉爾洛伊（Tony Gilroy）的新作《Behemoth!》為例，男主角佩德羅·帕斯卡（Pedro Pascal）在劇中飾演樂團大提琴手。\n\n本則整理自 The Guardian 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "電影配樂這幾年有新浪潮。一群敢嘗試的圈外作曲家，讓電影配樂變得更大器。報導點名東尼·吉爾洛伊的新作《Behemoth!》，男主角佩德羅·帕斯卡，在裡面飾演樂團大提琴手。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "新一代電影配樂作曲家\n\n《衛報》報導，電影配樂近年迎來一波新浪潮，由一群勇於嘗試的圈外作曲家帶動。報導以東尼·吉爾洛伊（Tony Gilroy）的新作《Behemoth!》為例，男主角佩德羅·帕斯卡（Pedro Pascal）在劇中飾演樂團大提琴手。\n\n—— 本則來自 The Guardian，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "《衛報》報導，電影配樂近年迎來一波新浪潮，由一群勇於嘗試的圈外作曲家帶動。報導以東尼·吉爾洛伊（Tony Gilroy）的新作《Behemoth!》為例，男主角佩德羅·帕斯卡（Pedro Pascal）在劇中飾演樂團大提琴手。\n\n本則整理自 The Guardian 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "電影配樂這幾年有新浪潮。一群敢嘗試的圈外作曲家，讓電影配樂變得更大器。報導點名東尼·吉爾洛伊的新作《Behemoth!》，男主角佩德羅·帕斯卡，在裡面飾演樂團大提琴手。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_music",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "New drama Behemoth! sees Pedro Pascal play a cellist working at the sharp end of film soundtracks. But, in reality, the scene is having a cultural moment, thanks to a wave of adventurous outsiders In the opening beats of Tony Gilroy’s film Behemoth!, it’s clear that Alex Serian has been up to no good. A dashing, emotionally avoidant rank-and-file orchestral cellist (Pedro Pascal), Serian has been having an affair with the wife of a millionaire orchestra donor (Carol Spedding, played by Olivia Wilde). After a symphony concert in Chicago, she makes a beeline for him. Anticipating a tricky conversation, Serian walks calmly in the other direction. Cello slung over shoulder, Serian looks for an exit. The concert hall’s backstage area is a labyrinth of corridors leading to dead ends, but he’s not concerned; still in his concert attire, he occasionally threatens a jog. Eventually, a well-placed service door allows Serian to escape into the wintery Chicago night. He trudges through the snow, as Carol slowly catches up to him. It’s surely 2026’s lowest-energy action sequence. Continue reading...",
+              "title": "Key players: from Behemoth! to Wicker, the new wave of composers making films sound bigger and better than ever",
+              "url": "https://www.theguardian.com/culture/2026/dec/06/behemoth-movie-soundtracks-hans-zimmer-anna-meredith-mark-jenkin",
+              "published_at": "2026-12-06T18:00:52+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "電影配樂迎來新浪潮，報導以東尼·吉爾洛伊的Behemoth!為例，佩德羅·帕斯卡飾演大提琴手",
+              "source_id": "guardian_music",
+              "source_title": "Key players: from Behemoth! to Wicker, the new wave of composers making films sound bigger and better than ever",
+              "source_url": "https://www.theguardian.com/culture/2026/dec/06/behemoth-movie-soundtracks-hans-zimmer-anna-meredith-mark-jenkin",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "sub_beat": "音樂",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "AI",
+      "title": "AI 新知",
+      "emoji": "🤖",
+      "items": [
+        {
+          "event_id": "daily_20261207_evt_009",
+          "headline": "兩大AI公司談密碼漏洞",
+          "context": "OpenAI與Anthropic發布聯合聲明，討論近期一項新發現的密碼學漏洞研究。雙方表示，這項漏洞「不是立即的威脅」，但該研究似乎已經讓美國聯邦安全機構提高警覺。",
+          "beat": "AI",
+          "thread_text": "兩大AI公司談密碼漏洞\n\nOpenAI與Anthropic發布聯合聲明，討論近期一項新發現的密碼學漏洞研究。雙方表示，這項漏洞「不是立即的威脅」，但該研究似乎已經讓美國聯邦安全機構提高警覺。\n\n—— 本則來自 TechCrunch，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "OpenAI與Anthropic發布聯合聲明，討論近期一項新發現的密碼學漏洞研究。雙方表示，這項漏洞「不是立即的威脅」，但該研究似乎已經讓美國聯邦安全機構提高警覺。\n\n本則整理自 TechCrunch 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "OpenAI跟Anthropic，發布了一份聯合聲明。聲明在談一項新發現的密碼學漏洞研究。他們說，這個漏洞不是立即的威脅。不過這項研究，似乎已經讓美國聯邦安全機構提高警覺。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "兩大AI公司談密碼漏洞\n\nOpenAI與Anthropic發布聯合聲明，討論近期一項新發現的密碼學漏洞研究。雙方表示，這項漏洞「不是立即的威脅」，但該研究似乎已經讓美國聯邦安全機構提高警覺。\n\n—— 本則來自 TechCrunch，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "OpenAI與Anthropic發布聯合聲明，討論近期一項新發現的密碼學漏洞研究。雙方表示，這項漏洞「不是立即的威脅」，但該研究似乎已經讓美國聯邦安全機構提高警覺。\n\n本則整理自 TechCrunch 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "OpenAI跟Anthropic，發布了一份聯合聲明。聲明在談一項新發現的密碼學漏洞研究。他們說，這個漏洞不是立即的威脅。不過這項研究，似乎已經讓美國聯邦安全機構提高警覺。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+              "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+              "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+              "published_at": "2026-12-06T04:22:40+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "OpenAI與Anthropic發聯合聲明談密碼學漏洞研究，說不是立即威脅，研究似乎讓聯邦安全機構提高警覺",
+              "source_id": "techcrunch_ai",
+              "source_title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+              "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        },
+        {
+          "event_id": "daily_20261207_evt_002",
+          "headline": "YouTube砍AI歌曲分潤",
+          "context": "YouTube宣布，將把「完全由AI生成」的音樂作品，排除在訂閱分潤之外。不過YouTube並未把這些AI歌曲下架，也沒有完全取消其分潤資格。",
+          "beat": "AI",
+          "thread_text": "YouTube砍AI歌曲分潤\n\nYouTube宣布，將把「完全由AI生成」的音樂作品，排除在訂閱分潤之外。不過YouTube並未把這些AI歌曲下架，也沒有完全取消其分潤資格。\n\n—— 本則來自 TechCrunch，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "YouTube宣布，將把「完全由AI生成」的音樂作品，排除在訂閱分潤之外。不過YouTube並未把這些AI歌曲下架，也沒有完全取消其分潤資格。\n\n本則整理自 TechCrunch 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "YouTube宣布，要把AI生成的歌曲，排除在訂閱分潤之外。不過YouTube沒有把這些歌曲下架，也沒有完全取消它們的分潤資格。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "YouTube砍AI歌曲分潤\n\nYouTube宣布，將把「完全由AI生成」的音樂作品，排除在訂閱分潤之外。不過YouTube並未把這些AI歌曲下架，也沒有完全取消其分潤資格。\n\n—— 本則來自 TechCrunch，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "YouTube宣布，將把「完全由AI生成」的音樂作品，排除在訂閱分潤之外。不過YouTube並未把這些AI歌曲下架，也沒有完全取消其分潤資格。\n\n本則整理自 TechCrunch 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "YouTube宣布，要把AI生成的歌曲，排除在訂閱分潤之外。不過YouTube沒有把這些歌曲下架，也沒有完全取消它們的分潤資格。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+              "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+              "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+              "published_at": "2026-12-06T02:51:03+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "YouTube把完全AI生成的音樂排除在訂閱分潤外，但沒有下架或完全取消分潤資格",
+              "source_id": "techcrunch_ai",
+              "source_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+              "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        },
+        {
+          "event_id": "daily_20261207_evt_087",
+          "headline": "Tidal全面清除AI歌曲",
+          "context": "串流平台Tidal宣布，即將從平台上清除2900萬首AI生成歌曲，並禁止未來上傳AI歌曲。這是Tidal為了安撫音樂人與聽眾而採取的做法。",
+          "beat": "AI",
+          "thread_text": "Tidal全面清除AI歌曲\n\n串流平台Tidal宣布，即將從平台上清除2900萬首AI生成歌曲，並禁止未來上傳AI歌曲。這是Tidal為了安撫音樂人與聽眾而採取的做法。\n\n—— 本則來自 Wired，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "串流平台Tidal宣布，即將從平台上清除2900萬首AI生成歌曲，並禁止未來上傳AI歌曲。這是Tidal為了安撫音樂人與聽眾而採取的做法。\n\n本則整理自 Wired 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "串流平台Tidal宣布，要清除平台上2900萬首AI生成的歌曲。Tidal也會禁止以後再上傳AI歌曲。公司說，這是為了讓音樂人跟聽眾安心。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "Tidal全面清除AI歌曲\n\n串流平台Tidal宣布，即將從平台上清除2900萬首AI生成歌曲，並禁止未來上傳AI歌曲。這是Tidal為了安撫音樂人與聽眾而採取的做法。\n\n—— 本則來自 Wired，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "串流平台Tidal宣布，即將從平台上清除2900萬首AI生成歌曲，並禁止未來上傳AI歌曲。這是Tidal為了安撫音樂人與聽眾而採取的做法。\n\n本則整理自 Wired 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "串流平台Tidal宣布，要清除平台上2900萬首AI生成的歌曲。Tidal也會禁止以後再上傳AI歌曲。公司說，這是為了讓音樂人跟聽眾安心。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "wired_ai",
+              "name": "Wired",
+              "publisher": "Wired",
+              "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+              "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+              "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+              "published_at": "2026-12-06T20:00:00+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "Tidal即將清除平台上2900萬首AI生成歌曲並禁止未來上傳，目的是安撫音樂人與聽眾",
+              "source_id": "wired_ai",
+              "source_title": "Tidal Is Building a Safe Haven From AI Music Slop",
+              "source_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        },
+        {
+          "event_id": "daily_20261207_evt_129",
+          "headline": "AI偵測工具非萬無一失",
+          "context": "AI偵測公司Pangram的執行長馬克斯·史培羅（Max Spero）表示，不該把自家AI偵測工具當成「萬無一失」。史培羅認為，把這套工具視為絕對可靠是一種錯誤。",
+          "beat": "AI",
+          "thread_text": "AI偵測工具非萬無一失\n\nAI偵測公司Pangram的執行長馬克斯·史培羅（Max Spero）表示，不該把自家AI偵測工具當成「萬無一失」。史培羅認為，把這套工具視為絕對可靠是一種錯誤。\n\n—— 本則來自 TechCrunch，2026 年 12 月 7 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "AI偵測公司Pangram的執行長馬克斯·史培羅（Max Spero）表示，不該把自家AI偵測工具當成「萬無一失」。史培羅認為，把這套工具視為絕對可靠是一種錯誤。\n\n本則整理自 TechCrunch 於 2026 年 12 月 7 日發佈的報導。",
+          "voice_text": "AI偵測工具，不該被當成萬無一失。這是AI偵測公司Pangram執行長馬克斯·史培羅說的。他認為，把這套工具當成絕對可靠，是一種錯誤。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "AI偵測工具非萬無一失\n\nAI偵測公司Pangram的執行長馬克斯·史培羅（Max Spero）表示，不該把自家AI偵測工具當成「萬無一失」。史培羅認為，把這套工具視為絕對可靠是一種錯誤。\n\n—— 本則來自 TechCrunch，2026 年 12 月 7 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "AI偵測公司Pangram的執行長馬克斯·史培羅（Max Spero）表示，不該把自家AI偵測工具當成「萬無一失」。史培羅認為，把這套工具視為絕對可靠是一種錯誤。\n\n本則整理自 TechCrunch 於 2026 年 12 月 7 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "AI偵測工具，不該被當成萬無一失。這是AI偵測公司Pangram執行長馬克斯·史培羅說的。他認為，把這套工具當成絕對可靠，是一種錯誤。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+              "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+              "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+              "published_at": "2026-12-07T00:32:36+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "Pangram執行長馬克斯·史培羅說不該把自家AI偵測工具當成萬無一失",
+              "source_id": "techcrunch_ai",
+              "source_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+              "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        }
+      ]
+    },
+    {
+      "beat": "ECON",
+      "title": "全球經濟趨勢",
+      "emoji": "📊",
+      "items": [
+        {
+          "event_id": "daily_20261207_evt_038",
+          "headline": "歐洲車廠大舉收縮產能",
+          "context": "《衛報》報導，福特（Ford）宣布結束在德國長達100年的生產，緊接在福斯汽車（Volkswagen）宣布裁減10萬個工作機會之後。報導指出，中國車廠加快腳步、甚至直接在歐洲設廠規避關稅，讓歐洲汽車產業陷入深層的生存危機。",
+          "beat": "ECON",
+          "thread_text": "歐洲車廠大舉收縮產能\n\n《衛報》報導，福特（Ford）宣布結束在德國長達100年的生產，緊接在福斯汽車（Volkswagen）宣布裁減10萬個工作機會之後。報導指出，中國車廠加快腳步、甚至直接在歐洲設廠規避關稅，讓歐洲汽車產業陷入深層的生存危機。\n\n—— 本則來自 The Guardian，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "《衛報》報導，福特（Ford）宣布結束在德國長達100年的生產，緊接在福斯汽車（Volkswagen）宣布裁減10萬個工作機會之後。報導指出，中國車廠加快腳步、甚至直接在歐洲設廠規避關稅，讓歐洲汽車產業陷入深層的生存危機。\n\n本則整理自 The Guardian 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "福特汽車，宣布結束在德國長達100年的生產。這緊接在福斯汽車宣布裁減10萬個工作機會之後。報導說，中國車廠加快腳步，甚至直接在歐洲設廠規避關稅。歐洲汽車產業，正陷入深層的生存危機。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "歐洲車廠大舉收縮產能\n\n《衛報》報導，福特（Ford）宣布結束在德國長達100年的生產，緊接在福斯汽車（Volkswagen）宣布裁減10萬個工作機會之後。報導指出，中國車廠加快腳步、甚至直接在歐洲設廠規避關稅，讓歐洲汽車產業陷入深層的生存危機。\n\n—— 本則來自 The Guardian，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "《衛報》報導，福特（Ford）宣布結束在德國長達100年的生產，緊接在福斯汽車（Volkswagen）宣布裁減10萬個工作機會之後。報導指出，中國車廠加快腳步、甚至直接在歐洲設廠規避關稅，讓歐洲汽車產業陷入深層的生存危機。\n\n本則整理自 The Guardian 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "福特汽車，宣布結束在德國長達100年的生產。這緊接在福斯汽車宣布裁減10萬個工作機會之後。報導說，中國車廠加快腳步，甚至直接在歐洲設廠規避關稅。歐洲汽車產業，正陷入深層的生存危機。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_business",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "As Chinese rivals gather pace and begin manufacturing in Europe to beat tariffs the sector is in a deep existential crisis Little, it seems, is going the German car industry’s way. Ford announced this week that it was ending production in Germany after 100 years in the face of intense competition from China’s carmakers, following Volkswagen’s plan to cut 100,000 jobs . Continue reading...",
+              "title": "Why are Europe’s carmakers scrambling to scale back their operations?",
+              "url": "https://www.theguardian.com/business/2026/dec/06/why-are-europes-carmakers-scrambling-to-scale-back-their-operations",
+              "published_at": "2026-12-06T13:00:46+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "福特結束在德國100年的生產，緊接在福斯宣布裁減10萬個工作機會之後，中國車廠在歐洲設廠規避關稅",
+              "source_id": "guardian_business",
+              "source_title": "Why are Europe’s carmakers scrambling to scale back their operations?",
+              "source_url": "https://www.theguardian.com/business/2026/dec/06/why-are-europes-carmakers-scrambling-to-scale-back-their-operations",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261207_evt_018",
+          "headline": "英國家用燃油價格飆漲",
+          "context": "英國消費者委員會最新數據顯示，500公升家用燃油這週要價485.36英鎊。有民眾形容這個價格「糟糕透頂」，不少人因此只能挨凍、不開暖氣。",
+          "beat": "ECON",
+          "thread_text": "英國家用燃油價格飆漲\n\n英國消費者委員會最新數據顯示，500公升家用燃油這週要價485.36英鎊。有民眾形容這個價格「糟糕透頂」，不少人因此只能挨凍、不開暖氣。\n\n—— 本則來自 BBC，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "英國消費者委員會最新數據顯示，500公升家用燃油這週要價485.36英鎊。有民眾形容這個價格「糟糕透頂」，不少人因此只能挨凍、不開暖氣。\n\n本則整理自 BBC 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "英國500公升的家用燃油，這週要價485.36英鎊。有民眾說，這個價錢糟糕透頂。不少家庭因此只能挨凍，不敢開暖氣。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國家用燃油價格飆漲\n\n英國消費者委員會最新數據顯示，500公升家用燃油這週要價485.36英鎊。有民眾形容這個價格「糟糕透頂」，不少人因此只能挨凍、不開暖氣。\n\n—— 本則來自 BBC，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國消費者委員會最新數據顯示，500公升家用燃油這週要價485.36英鎊。有民眾形容這個價格「糟糕透頂」，不少人因此只能挨凍、不開暖氣。\n\n本則整理自 BBC 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "英國500公升的家用燃油，這週要價485.36英鎊。有民眾說，這個價錢糟糕透頂。不少家庭因此只能挨凍，不敢開暖氣。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_business",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+              "title": "People going without heating due to 'diabolical' price of oil",
+              "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-06T08:04:01+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "英國消費者委員會數據顯示500公升家用燃油這週要價485.36英鎊，民眾形容價格糟糕透頂因此挨凍",
+              "source_id": "bbc_business",
+              "source_title": "People going without heating due to 'diabolical' price of oil",
+              "source_url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261207_evt_010",
+          "headline": "沙烏地經濟受戰火衝擊",
+          "context": "沙烏地阿拉伯今年初原本樂觀看待強勁成長、推動經濟多元化的進展，如今卻因為兩場戰爭，陷入經濟萎縮與不確定。胡塞武裝持續攻擊沙國的石油與金融目標，讓情況更加嚴峻。",
+          "beat": "ECON",
+          "thread_text": "沙烏地經濟受戰火衝擊\n\n沙烏地阿拉伯今年初原本樂觀看待強勁成長、推動經濟多元化的進展，如今卻因為兩場戰爭，陷入經濟萎縮與不確定。胡塞武裝持續攻擊沙國的石油與金融目標，讓情況更加嚴峻。\n\n—— 本則來自 The New York Times，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "沙烏地阿拉伯今年初原本樂觀看待強勁成長、推動經濟多元化的進展，如今卻因為兩場戰爭，陷入經濟萎縮與不確定。胡塞武裝持續攻擊沙國的石油與金融目標，讓情況更加嚴峻。\n\n本則整理自 The New York Times 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "沙烏地阿拉伯今年初，原本樂觀看待強勁的經濟成長。沒想到兩場戰爭，讓沙國經濟反而萎縮，充滿不確定。胡塞武裝持續攻擊沙國的石油跟金融目標，讓情況更加嚴峻。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "沙烏地經濟受戰火衝擊\n\n沙烏地阿拉伯今年初原本樂觀看待強勁成長、推動經濟多元化的進展，如今卻因為兩場戰爭，陷入經濟萎縮與不確定。胡塞武裝持續攻擊沙國的石油與金融目標，讓情況更加嚴峻。\n\n—— 本則來自 The New York Times，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "沙烏地阿拉伯今年初原本樂觀看待強勁成長、推動經濟多元化的進展，如今卻因為兩場戰爭，陷入經濟萎縮與不確定。胡塞武裝持續攻擊沙國的石油與金融目標，讓情況更加嚴峻。\n\n本則整理自 The New York Times 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "沙烏地阿拉伯今年初，原本樂觀看待強勁的經濟成長。沒想到兩場戰爭，讓沙國經濟反而萎縮，充滿不確定。胡塞武裝持續攻擊沙國的石油跟金融目標，讓情況更加嚴峻。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "nyt_business",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
+              "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+              "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+              "published_at": "2026-12-06T04:35:27+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "沙烏地今年初樂觀看待成長與多元化，卻因兩場戰爭陷入經濟萎縮，胡塞攻擊沙國石油與金融目標",
+              "source_id": "nyt_business",
+              "source_title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+              "source_url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        }
+      ]
+    },
+    {
+      "beat": "PTS_LOCAL",
+      "title": "公視在地新聞",
+      "emoji": "🇹🇼",
+      "items": [
+        {
+          "event_id": "daily_20261207_evt_024",
+          "headline": "台鐵清潔員摔落軌道",
+          "context": "台鐵台北車站12月5日晚間發生意外，一名清潔人員推著垃圾車在月台作業時，疑似沒注意到月台邊緣，連人帶車摔落軌道區。幸好當時沒有列車進站，站務人員迅速協助他脫困、送醫治療，沒有影響到列車班次。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "台鐵清潔員摔落軌道\n\n台鐵台北車站12月5日晚間發生意外，一名清潔人員推著垃圾車在月台作業時，疑似沒注意到月台邊緣，連人帶車摔落軌道區。幸好當時沒有列車進站，站務人員迅速協助他脫困、送醫治療，沒有影響到列車班次。\n\n—— 本則來自 公視，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "台鐵台北車站12月5日晚間發生意外，一名清潔人員推著垃圾車在月台作業時，疑似沒注意到月台邊緣，連人帶車摔落軌道區。幸好當時沒有列車進站，站務人員迅速協助他脫困、送醫治療，沒有影響到列車班次。\n\n本則整理自 公視 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "台北車站一名清潔員，推著垃圾車在月台工作時，連人帶車摔落軌道。這件事發生在12月5日晚間。幸好當時沒有列車進站，站務人員立刻把人救出來，送醫治療。列車班次沒有受到影響。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "台鐵清潔員摔落軌道\n\n台鐵台北車站12月5日晚間發生意外，一名清潔人員推著垃圾車在月台作業時，疑似沒注意到月台邊緣，連人帶車摔落軌道區。幸好當時沒有列車進站，站務人員迅速協助他脫困、送醫治療，沒有影響到列車班次。\n\n—— 本則來自 公視，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "台鐵台北車站12月5日晚間發生意外，一名清潔人員推著垃圾車在月台作業時，疑似沒注意到月台邊緣，連人帶車摔落軌道區。幸好當時沒有列車進站，站務人員迅速協助他脫困、送醫治療，沒有影響到列車班次。\n\n本則整理自 公視 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "台北車站一名清潔員，推著垃圾車在月台工作時，連人帶車摔落軌道。這件事發生在12月5日晚間。幸好當時沒有列車進站，站務人員立刻把人救出來，送醫治療。列車班次沒有受到影響。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "台鐵台北車站昨（5）日晚間發生意外，一名清潔人員推著垃圾車在月台作業時，疑似沒注意到月台邊緣，連人帶車摔落軌道區，好在當時沒有列車進站，站務人員也趕緊協助他脫困並且送醫治療，沒有影響到列車班次。",
+              "title": "台鐵清潔員掉落軌道送醫 未影響列車班次",
+              "url": "https://news.pts.org.tw/article/838804",
+              "published_at": "2026-12-06T11:11:03+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "台鐵台北車站12月5日晚間清潔人員推垃圾車連人帶車摔落軌道，沒有列車進站，送醫沒有影響班次",
+              "source_id": "pts_news",
+              "source_title": "台鐵清潔員掉落軌道送醫 未影響列車班次",
+              "source_url": "https://news.pts.org.tw/article/838804",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261207_evt_030",
+          "headline": "兒童文學獎金獎揭曉",
+          "context": "一場NGO團體舉辦的兒童文學獎評選結果出爐，以「一起」為主題。今年金獎繪本的內容，描述一名過動兒（ADHD）陪伴一名自閉症兒童的故事，透過孩子們互助、陪伴不同特質的朋友，呈現「一起」帶來的溫暖力量。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "兒童文學獎金獎揭曉\n\n一場NGO團體舉辦的兒童文學獎評選結果出爐，以「一起」為主題。今年金獎繪本的內容，描述一名過動兒（ADHD）陪伴一名自閉症兒童的故事，透過孩子們互助、陪伴不同特質的朋友，呈現「一起」帶來的溫暖力量。\n\n—— 本則來自 公視，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "一場NGO團體舉辦的兒童文學獎評選結果出爐，以「一起」為主題。今年金獎繪本的內容，描述一名過動兒（ADHD）陪伴一名自閉症兒童的故事，透過孩子們互助、陪伴不同特質的朋友，呈現「一起」帶來的溫暖力量。\n\n本則整理自 公視 於 2026 年 12 月 6 日發佈的報導。",
+          "voice_text": "一場NGO團體舉辦的兒童文學獎，評選結果出爐。這次的主題是一起。今年金獎繪本，描述一名過動兒陪伴一名自閉症兒童的故事。得獎作品透過孩子們互助、陪伴不同特質的朋友，呈現一起帶來的溫暖力量。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "兒童文學獎金獎揭曉\n\n一場NGO團體舉辦的兒童文學獎評選結果出爐，以「一起」為主題。今年金獎繪本的內容，描述一名過動兒（ADHD）陪伴一名自閉症兒童的故事，透過孩子們互助、陪伴不同特質的朋友，呈現「一起」帶來的溫暖力量。\n\n—— 本則來自 公視，2026 年 12 月 6 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "一場NGO團體舉辦的兒童文學獎評選結果出爐，以「一起」為主題。今年金獎繪本的內容，描述一名過動兒（ADHD）陪伴一名自閉症兒童的故事，透過孩子們互助、陪伴不同特質的朋友，呈現「一起」帶來的溫暖力量。\n\n本則整理自 公視 於 2026 年 12 月 6 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "一場NGO團體舉辦的兒童文學獎，評選結果出爐。這次的主題是一起。今年金獎繪本，描述一名過動兒陪伴一名自閉症兒童的故事。得獎作品透過孩子們互助、陪伴不同特質的朋友，呈現一起帶來的溫暖力量。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "引領孩子學習同理、陪伴的精神，一場由NGO團體舉行的兒童文學獎，以「一起」做為主題，得獎作品展現孩子們經歷挑戰、互助，並且透過陪伴不同特質的朋友，讓大家看見「一起」所帶來的溫暖力量。",
+              "title": "NGO兒童文學獎作品評選揭曉 金獎繪本描述過動兒陪伴自閉兒",
+              "url": "https://news.pts.org.tw/article/838814",
+              "published_at": "2026-12-06T12:56:35+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "NGO團體舉辦的兒童文學獎以一起為主題，金獎繪本描述過動兒陪伴自閉兒的故事",
+              "source_id": "pts_news",
+              "source_title": "NGO兒童文學獎作品評選揭曉 金獎繪本描述過動兒陪伴自閉兒",
+              "source_url": "https://news.pts.org.tw/article/838814",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_feeds_checked": 27,
+    "total_feeds_failed": 0,
+    "total_feeds_failed_remote_blocked": 0,
+    "total_articles_fetched": 235,
+    "total_articles_after_filter": 224,
+    "total_events_merged": 169,
+    "total_events_selected": 18,
+    "tw_highlights_count": 2
+  },
+  "dropped_events": [
+    {
+      "event_id": "daily_20261207_evt_003",
+      "headline": "Hezbollah says it is launching political campaign to defend its existence",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261207_evt_011",
+      "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261207_evt_104",
+      "headline": "Incumbent Barrow seeks third term as Gambia votes for president - Reuters",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261207_evt_067",
+      "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "selection_score": 45,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_020",
+      "headline": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_022",
+      "headline": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_045",
+      "headline": "North Korea says China summit concludes most significant year in bilateral ties - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_111",
+      "headline": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_153",
+      "headline": "Gambian president wins third term in tight election",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_154",
+      "headline": "Thousands flood Mexico streets in protest over election rules - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_107",
+      "headline": "Le Pen to meet Meloni: Can Europe’s far right unite?",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_125",
+      "headline": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_140",
+      "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_005",
+      "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_008",
+      "headline": "Greece tax site temporarily taken offline over cyber-attack",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_014",
+      "headline": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_017",
+      "headline": "The Pakistani dramas winning fans in India – despite the divide",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_019",
+      "headline": "Brazil ex-president Bolsonaro released from hospital - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_021",
+      "headline": "New Zealand's Labour wins second recount in setback for National - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_023",
+      "headline": "Surfer killed in shark attack in Australia's New South Wales - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_025",
+      "headline": "China fires water cannon at Philippine vessel in South China Sea - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_026",
+      "headline": "New Zealand acting Prime Minister Luxon to be acting finance minister - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_029",
+      "headline": "動漫《尼古喵喵》出現菸品疑慮 國健署擬提自律公約",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_031",
+      "headline": "頭城大溪漁港擬新舊港合併 攤商憂遷移後卸漁獲不便",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_032",
+      "headline": "火焰山崖壁年退縮達2.6公尺  林保署監測地質、設警示牌",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_033",
+      "headline": "西非甘比亞總統大選 採彈珠投票替代紙本",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_034",
+      "headline": "中科院與美商合作研製 勁蜂四型無人機完成首次試飛",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_035",
+      "headline": "擬調降毒品唾液快篩檢測閾值 增列彩虹菸項目預計2027年上路",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_036",
+      "headline": "桃園2酒醉男子遭小黃拒載 持電擊棒追逐、恐嚇司機",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_037",
+      "headline": "高雄本土登革熱累計27例 防疫員執勤遭叮咬感染",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_042",
+      "headline": "Search for missing MH370 plane resumes, families say - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_047",
+      "headline": "India's SpiceJet auditors flag 'significant doubt' over airline's survival - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_049",
+      "headline": "'Cutting contact with my family was devastating, but I found peace'",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_052",
+      "headline": "一週大事／普發2萬元政院不副署 黃仁勳出席聽證會2026.11.30-12.06）",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_053",
+      "headline": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_054",
+      "headline": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_055",
+      "headline": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_066",
+      "headline": "Ukrainian drones strike factory in Russia's Tver region - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_068",
+      "headline": "台商耶誕前深入菲律賓山區　送暖近500戶原住民家庭",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_071",
+      "headline": "澳洲邦代海灘槍擊案週年　數以千人齊聚悼念",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_073",
+      "headline": "高雄嘉興國小百年雨豆樹 成岡山區唯一「受保護樹木」",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_074",
+      "headline": "林保署與花縣合作優化棲地 盼提升一級保育類狐蝠數量",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_075",
+      "headline": "疑煙火威力過猛震碎3民宅玻璃 雲林參天宮允全額賠償",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_076",
+      "headline": "國道拖吊費30年首調漲 2027年元旦起漲10%至20%",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_077",
+      "headline": "AI恐加速生化武器研發 英情報首長點名中國網攻示警",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_078",
+      "headline": "冒充客運、美妝業者發簡訊詐財 至少40人報案受害",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_079",
+      "headline": "台灣人壽、新光人壽爆資安異常 金管會要求檢討身分驗證機制",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_080",
+      "headline": "選後立委補選是否藍白合成焦點 綠委內閣改組將隨情勢討論中",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_081",
+      "headline": "12月氣溫多處飆破30度如盛夏 屏東三地門34度全台最高",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_082",
+      "headline": "WHO's Tedros says two workers killed carrying Congo relief supplies - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_083",
+      "headline": "教宗籲援助加薩水患災民　重申實現烏克蘭和平",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_084",
+      "headline": "Pope Leo condemns attacks on Ukrainian civilians, urges Gaza flood relief - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_085",
+      "headline": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_086",
+      "headline": "Windows XP藍天綠地經典桌布拍攝者癌逝　享壽84歲",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_088",
+      "headline": "立陶宛傳統賽跑慶佳節　數千名耶誕老人參賽添歡樂",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_089",
+      "headline": "South Africa's Transnet declares force majeure after cybersecurity incident - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_090",
+      "headline": "Chicago Med star Marlyne Barrett dies aged 48",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_091",
+      "headline": "Spanish police seize 98 smuggled elephant ivory figurines - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_093",
+      "headline": "共同社：日銀告知政府下週決策會議擬升息1碼",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_094",
+      "headline": "Death toll from attacks in central Nigeria rises to 80, local official says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_095",
+      "headline": "德國賓士勞資達初步協議　員工每週增工時不加薪解關廠危機",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_098",
+      "headline": "中國海警船發射水砲阻撓執法　菲律賓提出外交抗議",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_099",
+      "headline": "美參院民主黨領袖舒默不競選連任　稱交棒時刻到了",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_101",
+      "headline": "Saudi-Houthi hostilities weigh on most Gulf markets - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_103",
+      "headline": "Surfer dies in shark attack in eastern Australia",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_105",
+      "headline": "The execution of Nidal Hasan: a Reuters eyewitness account - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_106",
+      "headline": "法國青少年提議政府修法　年滿16歲享有投票權",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_108",
+      "headline": "傳獄方預演黎智英身亡處置　英國會議員致函李家超要求探視",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_110",
+      "headline": "CNN：中企名列美國黑名單　疑仍靠輝達晶片訓練AI模型",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_115",
+      "headline": "Hospital hit during heavy fighting in southern Somali city of Baidoa - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_118",
+      "headline": "伊朗首度准許女性考機車駕照　但上路仍得戴頭巾",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_121",
+      "headline": "美司法部長：無證據顯示輝達或黃仁勳涉及犯罪",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_122",
+      "headline": "Majority of Brazil's top court backs law that could reduce ex-president Bolsonaro's prison term - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_126",
+      "headline": "Tom Gauld on poetic vision – cartoon",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_133",
+      "headline": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_134",
+      "headline": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_138",
+      "headline": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_139",
+      "headline": "利雅德地標摩天大樓遭無人機襲擊　初步未傳人員受傷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_141",
+      "headline": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_142",
+      "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_145",
+      "headline": "法國瑪琳．雷朋會晤梅洛尼　盼攜手義大利、西班牙重塑歐洲",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_146",
+      "headline": "Meloni and Le Pen meet to mend ties as Europe's right seeks gains - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_148",
+      "headline": "IMF reaches staff-level agreement with Ukraine - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_149",
+      "headline": "飛航追蹤資料：美國註冊政府專機降落莫斯科　未公布訪問行程",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_155",
+      "headline": "甘比亞選委會：現任總統巴羅贏得第3任期",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_156",
+      "headline": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_159",
+      "headline": "Free-market Lisnard gains in French presidential race, Le Pen still ahead, poll shows - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_160",
+      "headline": "Gambia's Barrow holds off six challengers to win third term as president - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_161",
+      "headline": "Runner hurt in Colombia crash improving, say team",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_163",
+      "headline": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_167",
+      "headline": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_169",
+      "headline": "以色列政局重大轉折　艾森科特成功組閣尋求信任投票取代尼坦雅胡",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_006",
+      "headline": "After Months of Delay, Smithsonian Submits Board Replacements to Congress",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_007",
+      "headline": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_015",
+      "headline": "Young Nigerians going off campus and getting online as social media industry booms",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_028",
+      "headline": "Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_041",
+      "headline": "TV tonight: a dangerous, cultish new mystery for Cormoran Strike",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_044",
+      "headline": "Netflix’s Pride and Prejudice v the Colin Firth one: which is better? | The Close Up",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_046",
+      "headline": "Mozart: The Complete Wind Concertos album review – recordings that ooze authenticity and fizz with bonhomie",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_048",
+      "headline": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_051",
+      "headline": "‘I Believe in a Thing Called Love paid for my house and two cars’: Justin Hawkins’ honest playlist",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_056",
+      "headline": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_059",
+      "headline": "Julianne Moore, Paul Giamatti and Jesse Eisenberg on ‘The Debut’ and Theater Tyrants",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_060",
+      "headline": "John Legend and Lynn Nottage’s ‘Rescue Mission’: ‘Imitation of Life’",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_061",
+      "headline": "Book Review: ‘The Letters I Never Sent,’ by Davide De Pierro",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_065",
+      "headline": "Michael Giles Is Dead. He Provided The Beat For Prog Rock",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_096",
+      "headline": "Puppets Bring Magic to ‘A Midsummer Night’s Dream’",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_102",
+      "headline": "Mariella Frostrup denies racism claims after I’m a Celebrity row",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_109",
+      "headline": "Former envoy to Yemen says US should be more involved",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_112",
+      "headline": "UK protesters demand more AI oversight",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_113",
+      "headline": "On ‘S.N.L.’: Bowen Yang, Kate McKinnon Return, Joining Amanda Seyfried",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_114",
+      "headline": "Which teams have qualified for the FIFA Women’s World Cup 2027?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_116",
+      "headline": "Fighting flares in battle for control of Somalia’s southern city of Baidoa",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_120",
+      "headline": "Mugabe’s Secret Genocide | True Crime Reports",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_123",
+      "headline": "Australians honour Bondi victims one year since mass shooting",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_124",
+      "headline": "Zelenskyy attends Ukraine’s Army Day in Kyiv",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_128",
+      "headline": "One killed, 28 wounded in Somalia clashes",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_130",
+      "headline": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_131",
+      "headline": "Iran’s ski resort where you can hit the slopes before work",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_132",
+      "headline": "Commission says Manchester City officials misled inquiry into club finances",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_135",
+      "headline": "La Monte Young, Musical Minimalism’s Visionary Guru, Dies at 91",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_143",
+      "headline": "Iran grants women motorcycle licences, requires hijab",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_147",
+      "headline": "Why are right-wing parties winning more votes in Europe?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_151",
+      "headline": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_152",
+      "headline": "Flash floods tear through villages in Indonesia’s Aceh",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_164",
+      "headline": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_165",
+      "headline": "How Myanmar was finally held accountable for genocide",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_166",
+      "headline": "Maira Kalman Brings High Art to the Gift Shop",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_168",
+      "headline": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_027",
+      "headline": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_013",
+      "headline": "US military executes Fort Hood attacker by firing squad",
+      "selection_score": 5,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_136",
+      "headline": "US Senator Chuck Schumer announces his retirement after 2028 election",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_001",
+      "headline": "Ian Schrager opens \"anti-design\" Public West Hollywood hotel",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_012",
+      "headline": "Community Pavilion / studio sādrśya",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_039",
+      "headline": "Serie Architects arranges Singapore science park around lofty glulam-enclosed plaza",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_040",
+      "headline": "Tiny House R / KMD Architekten AG",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_043",
+      "headline": "Designing for Maintenance: The Long Life of Buildings After Completion",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_057",
+      "headline": "Cabanon / bardo",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_058",
+      "headline": "Six inside-out buildings that lay bare their bones",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_069",
+      "headline": "Architecture for London introduces double-height living space into renovated London terrace",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_070",
+      "headline": "Fysika — Within the Earth / Alexandre Pavlidis Architect",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_100",
+      "headline": "Rancho 106 / Granatti Studio",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_016",
+      "headline": "Watch: What we know about attack on Pakistan mine",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_050",
+      "headline": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_117",
+      "headline": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_119",
+      "headline": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_162",
+      "headline": "Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_097",
+      "headline": "Some of the Best Audiobooks of the Year",
+      "selection_score": -32,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_127",
+      "headline": "Jerusalem Daily: Eisenkot poised to announce government",
+      "selection_score": -37,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_158",
+      "headline": "Schumer’s victory: The Establishment Strikes Back",
+      "selection_score": -37,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261207_evt_072",
+      "headline": "Universities are part of the bedrock of UK plc but theyare being left to sink or swim | Heather Stewart",
+      "selection_score": -30,
+      "drop_reason": "total_limit_reached"
+    }
+  ]
+}
