@@ -1,0 +1,2874 @@
+{
+  "reportId": "daily_20261216",
+  "date": "2026-12-16",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-16T05:21:32.622971+08:00",
+  "status": "ok",
+  "warnings": [],
+  "sections": [
+    {
+      "beat": "INTL",
+      "title": "國際大事",
+      "emoji": "🌍",
+      "items": [
+        {
+          "event_id": "daily_20261216_evt_237",
+          "headline": "俄烏最大規模換俘",
+          "context": "俄羅斯與烏克蘭昨（15）日在白俄羅斯展開這場戰爭開打以來規模最大的換俘，雙方各交換500名戰俘。這次協議是上個月在阿布達比的會談中談成的，整個過程由美國與阿拉伯聯合大公國居中協調。",
+          "beat": "INTL",
+          "thread_text": "俄羅斯與烏克蘭昨（15）日在白俄羅斯展開這場戰爭開打以來規模最大的換俘，雙方各交換500名戰俘。換俘協議是上個月在阿布達比的會談中談成的，整個過程由美國與阿拉伯聯合大公國居中協調。\n\n—— 本則來自 Al Jazeera 與 BBC，2026 年 12 月 16 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "俄羅斯與烏克蘭昨（15）日在白俄羅斯展開換俘，這是這場戰爭開打以來規模最大的一次，雙方各交換500名戰俘。換俘協議是上個月在阿布達比的會談中談成的，整個過程由美國與阿拉伯聯合大公國居中協調。\n\n本則整理自 Al Jazeera 與 BBC 於 2026 年 12 月 16 日發佈的報導。",
+          "voice_text": "俄羅斯跟烏克蘭進行了一場大規模換俘。這是這場戰爭開打以來最大的一次。雙方各交換500名戰俘。地點在白俄羅斯，協議是上個月在阿布達比談成的。整個過程由美國跟阿拉伯聯合大公國居中協調。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "俄羅斯與烏克蘭昨（15）日在白俄羅斯展開這場戰爭開打以來規模最大的換俘，雙方各交換500名戰俘。換俘協議是上個月在阿布達比的會談中談成的，整個過程由美國與阿拉伯聯合大公國居中協調。\n\n—— 本則來自 Al Jazeera 與 BBC，2026 年 12 月 16 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "俄羅斯與烏克蘭昨（15）日在白俄羅斯展開換俘，這是這場戰爭開打以來規模最大的一次，雙方各交換500名戰俘。換俘協議是上個月在阿布達比的會談中談成的，整個過程由美國與阿拉伯聯合大公國居中協調。\n\n本則整理自 Al Jazeera 與 BBC 於 2026 年 12 月 16 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "俄羅斯跟烏克蘭進行了一場大規模換俘。這是這場戰爭開打以來最大的一次。雙方各交換500名戰俘。地點在白俄羅斯，協議是上個月在阿布達比談成的。整個過程由美國跟阿拉伯聯合大公國居中協調。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+              "title": "Russia and Ukraine conduct largest prisoner swap of war",
+              "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+              "published_at": "2026-12-16T00:18:17+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+              "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-16T01:38:11+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "俄烏在白俄羅斯展開最大規模換俘，雙方各交換500名戰俘",
+              "source_id": "aljazeera_all",
+              "source_title": "Russia and Ukraine conduct largest prisoner swap of war",
+              "source_url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "換俘協議於上個月在阿布達比的會談中談成",
+              "source_id": "bbc_world",
+              "source_title": "Russia and Ukraine begin largest prisoner exchange of the war",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 78,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2; major_geopolitical_event"
+        },
+        {
+          "event_id": "daily_20261216_evt_112",
+          "headline": "紐約甘迺迪機場兩機擦撞",
+          "context": "美國紐約甘迺迪國際機場（JFK）兩架飛機在地面滑行時機尾擦撞，造成至少3人受到輕傷，機場目前運作如常。",
+          "beat": "INTL",
+          "thread_text": "美國紐約甘迺迪國際機場（JFK）兩架飛機在地面滑行時機尾互相擦撞，造成至少3人受到輕傷。機場表示現場運作如常，沒有進一步影響航班調度。\n\n—— 本則來自 Reuters、BBC 與 Al Jazeera，2026 年 12 月 15 日至 16 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "美國紐約甘迺迪國際機場（JFK）兩架飛機在地面滑行時機尾互相擦撞，造成至少3人受到輕傷。機場方面表示，目前現場運作如常，沒有影響整體航班調度。\n\n本則整理自 Reuters、BBC 與 Al Jazeera 於 2026 年 12 月 15 日至 16 日發佈的報導。",
+          "voice_text": "紐約甘迺迪機場兩架飛機擦撞了。兩架飛機在地面滑行時機尾互相擦到。這起意外造成至少3人輕傷。機場說，目前運作如常。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "美國紐約甘迺迪國際機場（JFK）兩架飛機在地面滑行時機尾互相擦撞，造成至少3人受到輕傷。機場表示現場運作如常，沒有進一步影響航班調度。\n\n—— 本則來自 Reuters、BBC 與 Al Jazeera，2026 年 12 月 15 日至 16 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美國紐約甘迺迪國際機場（JFK）兩架飛機在地面滑行時機尾互相擦撞，造成至少3人受到輕傷。機場方面表示，目前現場運作如常，沒有影響整體航班調度。\n\n本則整理自 Reuters、BBC 與 Al Jazeera 於 2026 年 12 月 15 日至 16 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "紐約甘迺迪機場兩架飛機擦撞了。兩架飛機在地面滑行時機尾互相擦到。這起意外造成至少3人輕傷。機場說，目前運作如常。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Tails of two planes collide on ground at New York's JFK airport; three people slightly hurt Reuters",
+              "title": "Tails of two planes collide on ground at New York's JFK airport; three people slightly hurt - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5",
+              "published_at": "2026-12-15T16:25:10+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
+              "title": "Three people injured after planes clip tails at JFK airport in New York",
+              "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-15T20:51:18+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "At least three people were injured after the tails of two aircraft collided at the JFK International Airport.",
+              "title": "Planes collide at JFK Airport, injuring three",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+              "published_at": "2026-12-16T00:06:23+08:00"
+            }
+          ],
+          "source_count": 3,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "兩架飛機在紐約甘迺迪機場地面滑行時機尾擦撞，造成3人輕傷",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Tails of two planes collide on ground at New York's JFK airport; three people slightly hurt - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "機場表示3人受輕傷，機場運作如常",
+              "source_id": "bbc_world",
+              "source_title": "Three people injured after planes clip tails at JFK airport in New York",
+              "source_url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "至少3人在這起機尾擦撞意外中受傷",
+              "source_id": "aljazeera_all",
+              "source_title": "Planes collide at JFK Airport, injuring three",
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261216_evt_210",
+          "headline": "印度礦坑爆炸 尋獲4遺體",
+          "context": "印度東部一處煤礦13日晚間發生爆炸，當時至少50名礦工受困地下。由於坑內瀰漫有毒氣體，搜救人員行動受阻，目前已尋獲4具罹難礦工的遺體。",
+          "beat": "INTL",
+          "thread_text": "印度東部一處煤礦13日晚間發生爆炸，當時至少50名礦工受困地下。爆炸地點在阿桑索爾（Asansol）附近的庫爾蒂礦區，坑內瀰漫有毒氣體，讓搜救人員的行動受阻。搜救持續進行，目前已尋獲4具罹難礦工的遺體。\n\n—— 本則來自 NPR、Al Jazeera 與 Reuters，2026 年 12 月 15 日至 16 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "印度東部一處煤礦13日晚間發生爆炸，當時至少50名礦工受困地下。爆炸地點在阿桑索爾（Asansol）附近的庫爾蒂礦區，坑內瀰漫有毒氣體，讓搜救人員的行動受阻。搜救持續進行，目前已尋獲4具罹難礦工的遺體。\n\n本則整理自 NPR、Al Jazeera 與 Reuters 於 2026 年 12 月 15 日至 16 日發佈的報導。",
+          "voice_text": "印度一處煤礦爆炸，已經有礦工罹難。這起爆炸發生在13日晚間，當時至少50名礦工受困地下。礦坑裡瀰漫有毒氣體，搜救人員的行動因此受阻。目前已經找到4具罹難礦工的遺體。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "印度東部一處煤礦13日晚間發生爆炸，當時至少50名礦工受困地下。爆炸地點在阿桑索爾（Asansol）附近的庫爾蒂礦區，坑內瀰漫有毒氣體，讓搜救人員的行動受阻。搜救持續進行，目前已尋獲4具罹難礦工的遺體。\n\n—— 本則來自 NPR、Al Jazeera 與 Reuters，2026 年 12 月 15 日至 16 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "印度東部一處煤礦13日晚間發生爆炸，當時至少50名礦工受困地下。爆炸地點在阿桑索爾（Asansol）附近的庫爾蒂礦區，坑內瀰漫有毒氣體，讓搜救人員的行動受阻。搜救持續進行，目前已尋獲4具罹難礦工的遺體。\n\n本則整理自 NPR、Al Jazeera 與 Reuters 於 2026 年 12 月 15 日至 16 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "印度一處煤礦爆炸，已經有礦工罹難。這起爆炸發生在13日晚間，當時至少50名礦工受困地下。礦坑裡瀰漫有毒氣體，搜救人員的行動因此受阻。目前已經找到4具罹難礦工的遺體。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "npr_world",
+              "name": "NPR",
+              "publisher": "NPR",
+              "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+              "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+              "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+              "published_at": "2026-12-15T21:58:16+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Rescuers are struggling to reach at least 50 miners trapped underground in eastern India.",
+              "title": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
+              "published_at": "2026-12-16T01:10:22+08:00"
+            },
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Bodies of four miners found from at least 50 trapped in Indian coal mine Reuters",
+              "title": "Bodies of four miners found from at least 50 trapped in Indian coal mine - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+              "published_at": "2026-12-16T03:05:28+08:00"
+            }
+          ],
+          "source_count": 3,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "印度一處煤礦在13日晚間發生爆炸，地點在阿桑索爾附近的庫爾蒂地區",
+              "source_id": "npr_world",
+              "source_title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+              "source_url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+              "support_type": "direct"
+            },
+            {
+              "claim": "坑內瀰漫有毒氣體，影響至少50名受困礦工的搜救行動",
+              "source_id": "aljazeera_all",
+              "source_title": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "在超過50名受困礦工中，已尋獲4具遺體",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Bodies of four miners found from at least 50 trapped in Indian coal mine - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261216_evt_243",
+          "headline": "加拿大巴西啟動貿易談判",
+          "context": "加拿大與巴西宣布啟動雙邊自由貿易協定談判，加拿大、墨西哥與巴西同時也成立新的合作架構，這幾個區域大國希望藉此分散對美國的依賴。",
+          "beat": "INTL",
+          "thread_text": "加拿大與巴西宣布啟動雙邊自由貿易協定談判。加拿大、墨西哥與巴西同時也成立新的合作架構，這幾個區域大國希望藉此分散對美國的依賴。\n\n—— 本則來自 Al Jazeera 與 Reuters，2026 年 12 月 16 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "加拿大與巴西宣布啟動雙邊自由貿易協定談判，同時加拿大、墨西哥與巴西也成立新的合作架構。這幾個區域大國希望藉由加強彼此之間的經貿往來，分散對美國市場的依賴。\n\n本則整理自 Al Jazeera 與 Reuters 於 2026 年 12 月 16 日發佈的報導。",
+          "voice_text": "加拿大跟巴西要談自由貿易協定了。雙方宣布啟動雙邊貿易談判。同一時間，加拿大、墨西哥跟巴西也成立了新的合作架構。這幾個國家想藉此分散對美國的依賴。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "加拿大與巴西宣布啟動雙邊自由貿易協定談判。加拿大、墨西哥與巴西同時也成立新的合作架構，這幾個區域大國希望藉此分散對美國的依賴。\n\n—— 本則來自 Al Jazeera 與 Reuters，2026 年 12 月 16 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "加拿大與巴西宣布啟動雙邊自由貿易協定談判，同時加拿大、墨西哥與巴西也成立新的合作架構。這幾個區域大國希望藉由加強彼此之間的經貿往來，分散對美國市場的依賴。\n\n本則整理自 Al Jazeera 與 Reuters 於 2026 年 12 月 16 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "加拿大跟巴西要談自由貿易協定了。雙方宣布啟動雙邊貿易談判。同一時間，加拿大、墨西哥跟巴西也成立了新的合作架構。這幾個國家想藉此分散對美國的依賴。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Canada, Mexico and Brazil also launch new cooperation framework, as regional powers seek to diversify from US.",
+              "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+              "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+              "published_at": "2026-12-16T00:43:49+08:00"
+            },
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Brazil, Canada push ahead with bilateral trade deal talks Reuters",
+              "title": "Brazil, Canada push ahead with bilateral trade deal talks - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUhIcmxGVjBFT1duamgyU1VZeVdWVnpQNldCQ1NYcGMzMDNYVHo2LTJNMGlQX0JaYzYzZ2kyNTZPWEZDeVdhTUhLY05EbVJtZVdpU3htQUNCWGQzd2VqQmJvbGtiem9ablFJQmY3aUJ1aG5Sc0sybWVmMUk1SUVKWTRBV0NfSnlRck9UcmxMM1E4X1JNMjdfbU4tcF82Zm5tNWd1aGlUWkFhdUk?oc=5",
+              "published_at": "2026-12-16T01:05:43+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "加拿大與巴西宣布啟動雙邊自由貿易協定談判",
+              "source_id": "aljazeera_all",
+              "source_title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+              "source_url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "加拿大、墨西哥與巴西同時成立新的合作架構，希望分散對美國的依賴",
+              "source_id": "aljazeera_all",
+              "source_title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+              "source_url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "巴西與加拿大持續推進雙邊貿易談判",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Brazil, Canada push ahead with bilateral trade deal talks - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUhIcmxGVjBFT1duamgyU1VZeVdWVnpQNldCQ1NYcGMzMDNYVHo2LTJNMGlQX0JaYzYzZ2kyNTZPWEZDeVdhTUhLY05EbVJtZVdpU3htQUNCWGQzd2VqQmJvbGtiem9ablFJQmY3aUJ1aG5Sc0sybWVmMUk1SUVKWTRBV0NfSnlRck9UcmxMM1E4X1JNMjdfbU4tcF82Zm5tNWd1aGlUWkFhdUk?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261216_evt_008",
+          "headline": "亞馬遜守護者羅尼辭世",
+          "context": "巴西原住民酋長羅尼·梅圖克蒂雷（Raoni Metuktire）辭世，享耆壽94歲，生前因癌症過世。他數十年投入亞馬遜雨林與原住民權益的倡議，1980年代曾與歌手史汀（Sting）一起巡迴演出，把倡議帶向全世界，因此被稱為「亞馬遜守護者」。",
+          "beat": "INTL",
+          "thread_text": "巴西原住民酋長羅尼·梅圖克蒂雷（Raoni Metuktire）辭世，享耆壽94歲，生前因癌症過世。他數十年投入亞馬遜雨林與原住民權益的倡議，1980年代曾與歌手史汀（Sting）一起巡迴演出，把倡議帶向全世界，因此被稱為「亞馬遜守護者」。\n\n—— 本則來自 NPR、Reuters 與 BBC，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "巴西原住民酋長羅尼·梅圖克蒂雷（Raoni Metuktire）辭世，享耆壽94歲，生前因癌症過世。他數十年來投入保護亞馬遜雨林與原住民權益的倡議，是這項運動的全球象徵之一。1980年代，他曾與歌手史汀（Sting）一起巡迴演出，把倡議帶向全世界，因此被稱為「亞馬遜守護者」。\n\n本則整理自 NPR、Reuters 與 BBC 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "亞馬遜守護者羅尼辭世了。他是巴西原住民酋長羅尼·梅圖克蒂雷，享耆壽94歲，生前因癌症過世。他數十年來投入保護亞馬遜雨林與原住民權益。1980年代，他曾經跟歌手史汀一起巡迴演出，把倡議帶向全世界。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "巴西原住民酋長羅尼·梅圖克蒂雷（Raoni Metuktire）辭世，享耆壽94歲，生前因癌症過世。他數十年投入亞馬遜雨林與原住民權益的倡議，1980年代曾與歌手史汀（Sting）一起巡迴演出，把倡議帶向全世界，因此被稱為「亞馬遜守護者」。\n\n—— 本則來自 NPR、Reuters 與 BBC，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "巴西原住民酋長羅尼·梅圖克蒂雷（Raoni Metuktire）辭世，享耆壽94歲，生前因癌症過世。他數十年來投入保護亞馬遜雨林與原住民權益的倡議，是這項運動的全球象徵之一。1980年代，他曾與歌手史汀（Sting）一起巡迴演出，把倡議帶向全世界，因此被稱為「亞馬遜守護者」。\n\n本則整理自 NPR、Reuters 與 BBC 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "亞馬遜守護者羅尼辭世了。他是巴西原住民酋長羅尼·梅圖克蒂雷，享耆壽94歲，生前因癌症過世。他數十年來投入保護亞馬遜雨林與原住民權益。1980年代，他曾經跟歌手史汀一起巡迴演出，把倡議帶向全世界。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "npr_world",
+              "name": "NPR",
+              "publisher": "NPR",
+              "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
+              "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+              "published_at": "2026-12-15T03:04:49+08:00"
+            },
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Raoni, Amazon rainforest defender and Indigenous chief, dies after cancer battle Reuters",
+              "title": "Raoni, Amazon rainforest defender and Indigenous chief, dies after cancer battle - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0hIUkptRDJrOENXaEdHT05MOUlWX204ZTg1NGFjTXV1MlJMeTJER1AxeUE0VmlLbUhNdXVVbEJhM3Z5MG1INHhyTERMUkRLNkpYUkJiQjZzWFFZaDE4dlJoVEpRYjJlajZuNEpoMFhFYWdVbFpnZFRvdnozblRVS2xXT0xGU09jUEd1UkpMYXVMcDNwRG1YcldEdEJJY0dMQXJHV2sxV3FlUkxOTXljSGU4Unp5SjJVUGI4Yl9aMXhnOTA?oc=5",
+              "published_at": "2026-12-15T07:53:20+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+              "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+              "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-15T12:14:31+08:00"
+            }
+          ],
+          "source_count": 3,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "羅尼數十年來投入保護亞馬遜雨林與原住民權益的倡議，是全球象徵之一",
+              "source_id": "npr_world",
+              "source_title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+              "source_url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+              "support_type": "direct"
+            },
+            {
+              "claim": "羅尼辭世，享耆壽94歲，生前因癌症過世",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Raoni, Amazon rainforest defender and Indigenous chief, dies after cancer battle - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0hIUkptRDJrOENXaEdHT05MOUlWX204ZTg1NGFjTXV1MlJMeTJER1AxeUE0VmlLbUhNdXVVbEJhM3Z5MG1INHhyTERMUkRLNkpYUkJiQjZzWFFZaDE4dlJoVEpRYjJlajZuNEpoMFhFYWdVbFpnZFRvdnozblRVS2xXT0xGU09jUEd1UkpMYXVMcDNwRG1YcldEdEJJY0dMQXJHV2sxV3FlUkxOTXljSGU4Unp5SjJVUGI4Yl9aMXhnOTA?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "1980年代，羅尼曾與歌手史汀一起巡迴演出，把倡議帶向世界",
+              "source_id": "bbc_world",
+              "source_title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+              "source_url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        }
+      ]
+    },
+    {
+      "beat": "ARTS",
+      "title": "八大藝術",
+      "emoji": "🎭",
+      "items": [
+        {
+          "event_id": "daily_20261216_evt_116",
+          "headline": "歌手狄昂沃薇克退休",
+          "context": "美國歌手狄昂·沃薇克（Dionne Warwick）宣布退休，結束將近66年的演出生涯，她現年86歲。她以《Walk on By》、《I Say a Little Prayer》等歌曲聞名，在社群媒體上說自己的「雙腳有點累了」。",
+          "beat": "ARTS",
+          "thread_text": "美國歌手狄昂·沃薇克（Dionne Warwick）宣布退休，結束將近66年的演出生涯，她現年86歲。沃薇克以《Walk on By》、《I Say a Little Prayer》等歌曲聞名，她在社群媒體上寫道，自己的「雙腳有點累了」。\n\n—— 本則來自 The Guardian 與 BBC，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "美國歌手狄昂·沃薇克（Dionne Warwick）宣布退休，結束將近66年的演出生涯，她現年86歲。沃薇克以《Walk on By》、《I Say a Little Prayer》、《Do You Know the Way to San Jose》等歌曲聞名歌壇超過一甲子，她在社群媒體上寫道，自己的「雙腳有點累了」，向歌迷告別。\n\n本則整理自 The Guardian 與 BBC 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "美國歌手狄昂·沃薇克宣布退休了。她結束了將近66年的演出生涯，現年86歲。她以《Walk on By》等歌曲聞名歌壇。沃薇克在社群媒體上說，自己的雙腳有點累了。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "美國歌手狄昂·沃薇克（Dionne Warwick）宣布退休，結束將近66年的演出生涯，她現年86歲。沃薇克以《Walk on By》、《I Say a Little Prayer》等歌曲聞名，她在社群媒體上寫道，自己的「雙腳有點累了」。\n\n—— 本則來自 The Guardian 與 BBC，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美國歌手狄昂·沃薇克（Dionne Warwick）宣布退休，結束將近66年的演出生涯，她現年86歲。沃薇克以《Walk on By》、《I Say a Little Prayer》、《Do You Know the Way to San Jose》等歌曲聞名歌壇超過一甲子，她在社群媒體上寫道，自己的「雙腳有點累了」，向歌迷告別。\n\n本則整理自 The Guardian 與 BBC 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "美國歌手狄昂·沃薇克宣布退休了。她結束了將近66年的演出生涯，現年86歲。她以《Walk on By》等歌曲聞名歌壇。沃薇克在社群媒體上說，自己的雙腳有點累了。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_culture",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Singer behind hits including Walk on By and I Say a Little Prayer bids farewell to fans after more than six decades on stage Dionne Warwick has announced the end of an illustrious performing career that stretches back more than six decades. The singer, known for Walk on By, Do You Know the Way to San Jose and many more hits, posted a farewell message on social media. Continue reading...",
+              "title": "Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’",
+              "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+              "published_at": "2026-12-15T16:40:55+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+              "title": "US star Dionne Warwick, 86, announces retirement from performing",
+              "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-15T19:08:09+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "沃薇克宣布結束逾六十年的演出生涯，她以《Walk on By》等歌曲聞名",
+              "source_id": "guardian_culture",
+              "source_title": "Dionne Warwick, 86, announces retirement from performing: 'My feet are getting a little tired'",
+              "source_url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+              "support_type": "direct"
+            },
+            {
+              "claim": "沃薇克在社群媒體寫道，在近66年的演出生涯後，她的雙腳有點累了",
+              "source_id": "bbc_world",
+              "source_title": "US star Dionne Warwick, 86, announces retirement from performing",
+              "source_url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261216_evt_014",
+          "headline": "搖滾吉他手妻子跳窗逃生",
+          "context": "搖滾樂團Killers吉他手兼共同創辦人戴夫·庫寧（Dave Keuning）的妻子艾蜜莉·庫寧（Emilie Keuning），12月11日晚間在洛杉磯住家遭闖空門，她抱著3個月大的女兒從二樓窗戶跳下逃生，嬰兒並未受傷。",
+          "beat": "ARTS",
+          "thread_text": "搖滾樂團Killers吉他手兼共同創辦人戴夫·庫寧（Dave Keuning）的妻子艾蜜莉·庫寧（Emilie Keuning），12月11日晚間在洛杉磯住家遭闖空門，她抱著3個月大的女兒從二樓窗戶跳下逃生，嬰兒並未受傷。警方表示，當晚9點34分接獲通報，歹徒踹開大門闖入屋內。\n\n—— 本則來自 The Guardian 與 The New York Times，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "搖滾樂團Killers吉他手兼共同創辦人戴夫·庫寧（Dave Keuning）的妻子艾蜜莉·庫寧（Emilie Keuning），12月11日晚間在洛杉磯住家遭闖空門，她抱著3個月大的女兒從二樓窗戶跳下逃生，嬰兒並未受傷。洛杉磯警方表示，當晚9點34分接獲「闖空門」報案，歹徒踹開大門闖入屋內，地點在北泰格泰爾路（North Tigertail Road）600號街區。\n\n本則整理自 The Guardian 與 The New York Times 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "搖滾樂團Killers吉他手的妻子，抱著嬰兒跳窗逃生。她是艾蜜莉·庫寧，先生戴夫·庫寧是樂團吉他手兼共同創辦人。12月11日晚間，他們洛杉磯的家遭人闖空門。艾蜜莉抱著3個月大的女兒，從二樓窗戶跳下逃生。嬰兒並沒有受傷。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "搖滾樂團Killers吉他手兼共同創辦人戴夫·庫寧（Dave Keuning）的妻子艾蜜莉·庫寧（Emilie Keuning），12月11日晚間在洛杉磯住家遭闖空門，她抱著3個月大的女兒從二樓窗戶跳下逃生，嬰兒並未受傷。警方表示，當晚9點34分接獲通報，歹徒踹開大門闖入屋內。\n\n—— 本則來自 The Guardian 與 The New York Times，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "搖滾樂團Killers吉他手兼共同創辦人戴夫·庫寧（Dave Keuning）的妻子艾蜜莉·庫寧（Emilie Keuning），12月11日晚間在洛杉磯住家遭闖空門，她抱著3個月大的女兒從二樓窗戶跳下逃生，嬰兒並未受傷。洛杉磯警方表示，當晚9點34分接獲「闖空門」報案，歹徒踹開大門闖入屋內，地點在北泰格泰爾路（North Tigertail Road）600號街區。\n\n本則整理自 The Guardian 與 The New York Times 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "搖滾樂團Killers吉他手的妻子，抱著嬰兒跳窗逃生。她是艾蜜莉·庫寧，先生戴夫·庫寧是樂團吉他手兼共同創辦人。12月11日晚間，他們洛杉磯的家遭人闖空門。艾蜜莉抱著3個月大的女兒，從二樓窗戶跳下逃生。嬰兒並沒有受傷。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_culture",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Emilie Keuning and her infant daughter fled from second-story window in LA home after robbers kicked in door Emilie Keuning, the wife of the Killers’ guitarist and co-founder Dave Keuning, jumped out of a second-story window holding their baby when burglars entered their home in Los Angeles last Friday, she said on social media. At about 9.34pm last Friday, Los Angeles police responded to a “hot prowl burglary” radio call in the 600 block of North Tigertail Road, LAPD said. Continue reading...",
+              "title": "Wife of Killers’ guitarist jumps from window with baby to escape burglary",
+              "url": "https://www.theguardian.com/us-news/2026/dec/14/emilie-keuning-killers-wife-jumps-window-baby-robbery",
+              "published_at": "2026-12-15T04:55:16+08:00"
+            },
+            {
+              "source_id": "nyt_arts",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles.",
+              "title": "Wife of Killers’ Guitarist Said She Jumped From Window to Escape Burglars",
+              "url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
+              "published_at": "2026-12-15T06:24:03+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "艾蜜莉·庫寧抱著嬰兒從洛杉磯住家二樓窗戶跳下逃生，她是Killers吉他手戴夫·庫寧的妻子",
+              "source_id": "guardian_culture",
+              "source_title": "Wife of Killers' guitarist jumps from window with baby to escape burglary",
+              "source_url": "https://www.theguardian.com/us-news/2026/dec/14/emilie-keuning-killers-wife-jumps-window-baby-robbery",
+              "support_type": "direct"
+            },
+            {
+              "claim": "艾蜜莉當時抱著3個月大的女兒，嬰兒在摔落中並未受傷",
+              "source_id": "nyt_arts",
+              "source_title": "Wife of Killers' Guitarist Said She Jumped From Window to Escape Burglars",
+              "source_url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 38,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261216_evt_140",
+          "headline": "作詞人莎拉亞倫斯闖葛萊美",
+          "context": "美國作詞人莎拉·亞倫斯（Sarah Aarons）被稱為流行樂壇的「流行病醫生」，曾為葛蕾西·艾布蘭斯（Gracie Abrams）、Tame Impala等歌手操刀創作。她形容自己剛出道追求成功時，感覺像是在跟時間賽跑。",
+          "beat": "ARTS",
+          "thread_text": "美國作詞人莎拉·亞倫斯（Sarah Aarons）被稱為流行樂壇的「流行病醫生」，曾為葛蕾西·艾布蘭斯（Gracie Abrams）、Tame Impala等歌手操刀創作。她形容自己剛出道追求成功時，感覺像是在跟時間賽跑。\n\n—— 本則來自 The New York Times，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "美國作詞人莎拉·亞倫斯（Sarah Aarons）在樂壇被稱為「流行病醫生」，曾為葛蕾西·艾布蘭斯（Gracie Abrams）、Tame Impala等歌手操刀創作歌曲。她形容自己剛出道追求成功時，那種心情像是在跟時間賽跑。\n\n本則整理自 The New York Times 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "美國作詞人莎拉·亞倫斯，被稱為流行樂壇的流行病醫生。她曾經幫葛蕾西·艾布蘭斯跟Tame Impala寫歌。她形容剛出道追求成功時，那種心情像是在跟時間賽跑。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "美國作詞人莎拉·亞倫斯（Sarah Aarons）被稱為流行樂壇的「流行病醫生」，曾為葛蕾西·艾布蘭斯（Gracie Abrams）、Tame Impala等歌手操刀創作。她形容自己剛出道追求成功時，感覺像是在跟時間賽跑。\n\n—— 本則來自 The New York Times，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美國作詞人莎拉·亞倫斯（Sarah Aarons）在樂壇被稱為「流行病醫生」，曾為葛蕾西·艾布蘭斯（Gracie Abrams）、Tame Impala等歌手操刀創作歌曲。她形容自己剛出道追求成功時，那種心情像是在跟時間賽跑。\n\n本則整理自 The New York Times 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "美國作詞人莎拉·亞倫斯，被稱為流行樂壇的流行病醫生。她曾經幫葛蕾西·艾布蘭斯跟Tame Impala寫歌。她形容剛出道追求成功時，那種心情像是在跟時間賽跑。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "nyt_arts",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "Sarah Aarons has served as a “pop doctor” for artists including Gracie Abrams and Tame Impala. But when she first chased success, she saw it as a race against the clock.",
+              "title": "The Songwriter Who Hurried Her Way to the Grammys",
+              "url": "https://www.nytimes.com/2026/12/15/arts/music/sarah-aarons-songwriter-dracula-grammy-awards.html",
+              "published_at": "2026-12-15T18:00:06+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "莎拉·亞倫斯在樂壇被稱為流行病醫生，曾為葛蕾西·艾布蘭斯與Tame Impala等歌手創作",
+              "source_id": "nyt_arts",
+              "source_title": "The Songwriter Who Hurried Her Way to the Grammys",
+              "source_url": "https://www.nytimes.com/2026/12/15/arts/music/sarah-aarons-songwriter-dracula-grammy-awards.html",
+              "support_type": "direct"
+            },
+            {
+              "claim": "她形容自己剛出道追求成功時，感覺像是在跟時間賽跑",
+              "source_id": "nyt_arts",
+              "source_title": "The Songwriter Who Hurried Her Way to the Grammys",
+              "source_url": "https://www.nytimes.com/2026/12/15/arts/music/sarah-aarons-songwriter-dracula-grammy-awards.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 23,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2; arts_major_award_or_institution"
+        },
+        {
+          "event_id": "daily_20261216_evt_222",
+          "headline": "帕蒂爾作品美國首映",
+          "context": "以色列藝術家露絲·帕蒂爾（Ruth Patir）的錄像裝置作品《(M)otherland》，原本是為2024年威尼斯雙年展以色列館準備的，如今在猶太博物館（Jewish Museum）進行美國首映。作品探討的主題，是複雜的母職經驗。",
+          "beat": "ARTS",
+          "thread_text": "以色列藝術家露絲·帕蒂爾（Ruth Patir）的錄像裝置作品《(M)otherland》，原本是為2024年威尼斯雙年展以色列館準備的展出內容，如今改在猶太博物館（Jewish Museum）進行美國首映。作品探討的主題，是複雜的母職經驗。\n\n—— 本則來自 The New York Times，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "以色列藝術家露絲·帕蒂爾（Ruth Patir）的錄像裝置作品《(M)otherland》，原本是為2024年威尼斯雙年展以色列館準備的展出內容，如今改在猶太博物館（Jewish Museum）進行美國首映。這件作品探討的主題，是複雜的母職經驗。\n\n本則整理自 The New York Times 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "露絲·帕蒂爾的作品，在美國首映了。這是一件錄像裝置作品，叫《(M)otherland》。原本是要在2024年威尼斯雙年展的以色列館展出，如今改在猶太博物館亮相。作品探討的主題，是複雜的母職經驗。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "以色列藝術家露絲·帕蒂爾（Ruth Patir）的錄像裝置作品《(M)otherland》，原本是為2024年威尼斯雙年展以色列館準備的展出內容，如今改在猶太博物館（Jewish Museum）進行美國首映。作品探討的主題，是複雜的母職經驗。\n\n—— 本則來自 The New York Times，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "以色列藝術家露絲·帕蒂爾（Ruth Patir）的錄像裝置作品《(M)otherland》，原本是為2024年威尼斯雙年展以色列館準備的展出內容，如今改在猶太博物館（Jewish Museum）進行美國首映。這件作品探討的主題，是複雜的母職經驗。\n\n本則整理自 The New York Times 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "露絲·帕蒂爾的作品，在美國首映了。這是一件錄像裝置作品，叫《(M)otherland》。原本是要在2024年威尼斯雙年展的以色列館展出，如今改在猶太博物館亮相。作品探討的主題，是複雜的母職經驗。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "nyt_arts",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "The Jewish Museum is hosting the U.S. premiere of Ruth Patir’s “(M)otherland” video installations originally intended for the 2024 Israel pavilion at the Venice Biennale.",
+              "title": "Ruth Patir Navigates Complicated Motherhood",
+              "url": "https://www.nytimes.com/2026/12/15/arts/design/ruth-patir-motherland-jewish-museum-venice-biennale.html",
+              "published_at": "2026-12-15T23:15:46+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "露絲·帕蒂爾的錄像裝置作品《(M)otherland》在猶太博物館進行美國首映，原訂於2024年威尼斯雙年展以色列館展出",
+              "source_id": "nyt_arts",
+              "source_title": "Ruth Patir Navigates Complicated Motherhood",
+              "source_url": "https://www.nytimes.com/2026/12/15/arts/design/ruth-patir-motherland-jewish-museum-venice-biennale.html",
+              "support_type": "direct"
+            },
+            {
+              "claim": "作品探討複雜的母職經驗",
+              "source_id": "nyt_arts",
+              "source_title": "Ruth Patir Navigates Complicated Motherhood",
+              "source_url": "https://www.nytimes.com/2026/12/15/arts/design/ruth-patir-motherland-jewish-museum-venice-biennale.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 23,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2; arts_major_award_or_institution"
+        }
+      ]
+    },
+    {
+      "beat": "AI",
+      "title": "AI 新知",
+      "emoji": "🤖",
+      "items": [
+        {
+          "event_id": "daily_20261216_evt_173",
+          "headline": "Claude推出手機小工具",
+          "context": "Anthropic的AI聊天機器人Claude，近日新增iOS與Android小工具（widget）功能。官方表示，使用者只要用文字描述需求，Claude就能自動產生對應的小工具。",
+          "beat": "AI",
+          "thread_text": "Anthropic的AI聊天機器人Claude，近日新增iOS與Android小工具（widget）功能。官方表示，使用者只要用文字描述需求，Claude就能自動產生對應的小工具。\n\n—— 本則來自 TechCrunch，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "Anthropic的AI聊天機器人Claude，近日新增iOS與Android小工具（widget）功能。官方表示，使用者只要用文字描述自己想要的功能，Claude就能自動產生對應的小工具，放進手機主畫面。\n\n本則整理自 TechCrunch 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "Claude現在可以幫你做手機小工具了。這是Claude新增的功能，用在iOS跟Android手機上。你只要用文字講出想要什麼功能，Claude就會自動做一個小工具給你。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "Anthropic的AI聊天機器人Claude，近日新增iOS與Android小工具（widget）功能。官方表示，使用者只要用文字描述需求，Claude就能自動產生對應的小工具。\n\n—— 本則來自 TechCrunch，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "Anthropic的AI聊天機器人Claude，近日新增iOS與Android小工具（widget）功能。官方表示，使用者只要用文字描述自己想要的功能，Claude就能自動產生對應的小工具，放進手機主畫面。\n\n本則整理自 TechCrunch 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "Claude現在可以幫你做手機小工具了。這是Claude新增的功能，用在iOS跟Android手機上。你只要用文字講出想要什麼功能，Claude就會自動做一個小工具給你。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+              "title": "Claude now lets you create widgets on iOS and Android",
+              "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+              "published_at": "2026-12-15T20:24:20+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "Claude新增iOS與Android小工具功能，使用者描述需求後Claude就能自動產生",
+              "source_id": "techcrunch_ai",
+              "source_title": "Claude now lets you create widgets on iOS and Android",
+              "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 28,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2; ai_major_model_or_policy"
+        },
+        {
+          "event_id": "daily_20261216_evt_265",
+          "headline": "Anthropic：奇點已開始",
+          "context": "AI新創公司Anthropic共同創辦人傑克·克拉克（Jack Clark）表示，人類已經走到跟不上AI發展速度的階段。他稱這是長期以來各界預測的「奇點」（singularity），如今已經展開。",
+          "beat": "AI",
+          "thread_text": "AI新創公司Anthropic共同創辦人傑克·克拉克（Jack Clark）表示，人類已經走到跟不上AI發展速度的階段。他稱這是長期以來各界預測的「奇點」（singularity），如今已經展開。\n\n—— 本則來自 BBC，2026 年 12 月 16 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "AI新創公司Anthropic共同創辦人傑克·克拉克（Jack Clark）表示，人類已經走到跟不上AI發展速度的階段。他認為，這就是長期以來AI領域重要人物口中的「奇點」（singularity），如今已經展開。\n\n本則整理自 BBC 於 2026 年 12 月 16 日發佈的報導。",
+          "voice_text": "Anthropic的共同創辦人說，人類已經跟不上AI了。他是傑克·克拉克，他說人類已經走到跟不上AI發展速度的階段。他認為，這就是大家常說的奇點，而且已經開始了。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "AI新創公司Anthropic共同創辦人傑克·克拉克（Jack Clark）表示，人類已經走到跟不上AI發展速度的階段。他稱這是長期以來各界預測的「奇點」（singularity），如今已經展開。\n\n—— 本則來自 BBC，2026 年 12 月 16 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "AI新創公司Anthropic共同創辦人傑克·克拉克（Jack Clark）表示，人類已經走到跟不上AI發展速度的階段。他認為，這就是長期以來AI領域重要人物口中的「奇點」（singularity），如今已經展開。\n\n本則整理自 BBC 於 2026 年 12 月 16 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "Anthropic的共同創辦人說，人類已經跟不上AI了。他是傑克·克拉克，他說人類已經走到跟不上AI發展速度的階段。他認為，這就是大家常說的奇點，而且已經開始了。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_technology",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+              "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+              "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-16T02:02:43+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "Anthropic共同創辦人傑克·克拉克說，人類已經走到跟不上AI發展速度的階段，稱這就是長期被預測的奇點，如今已經展開",
+              "source_id": "bbc_technology",
+              "source_title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+              "source_url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261216_evt_206",
+          "headline": "英相警告AI事故恐將近",
+          "context": "英國首相安迪·伯納姆（Andy Burnham）警告，一場危險的AI事故可能在幾週內發生。他是在美國邁阿密出席G20峰會期間，與多家AI公司高層會面後做出這番表態。",
+          "beat": "AI",
+          "thread_text": "英國首相安迪·伯納姆（Andy Burnham）警告，一場危險的AI事故可能在幾週內發生。他是在美國邁阿密出席G20峰會期間，與多家AI公司高層會面後，做出這番表態。\n\n—— 本則來自 BBC，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "英國首相安迪·伯納姆（Andy Burnham）警告，一場危險的AI事故可能在幾週內發生。他是在美國邁阿密出席G20峰會期間，與多家AI公司高層會面後，做出這番表態。\n\n本則整理自 BBC 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "英國首相警告，危險的AI事故可能快發生了。他叫安迪·伯納姆，說這可能在幾週內發生。他是在邁阿密出席G20峰會，跟多家AI公司高層會面後，說出這段話的。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國首相安迪·伯納姆（Andy Burnham）警告，一場危險的AI事故可能在幾週內發生。他是在美國邁阿密出席G20峰會期間，與多家AI公司高層會面後，做出這番表態。\n\n—— 本則來自 BBC，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國首相安迪·伯納姆（Andy Burnham）警告，一場危險的AI事故可能在幾週內發生。他是在美國邁阿密出席G20峰會期間，與多家AI公司高層會面後，做出這番表態。\n\n本則整理自 BBC 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "英國首相警告，危險的AI事故可能快發生了。他叫安迪·伯納姆，說這可能在幾週內發生。他是在邁阿密出席G20峰會，跟多家AI公司高層會面後，說出這段話的。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_technology",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+              "title": "Dangerous AI incident could be weeks away, warns PM",
+              "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-15T21:21:46+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "英國首相安迪·伯納姆警告，危險的AI事故可能在幾週內發生，他是在G20峰會期間與AI公司高層會面後說的",
+              "source_id": "bbc_technology",
+              "source_title": "Dangerous AI incident could be weeks away, warns PM",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "ECON",
+      "title": "全球經濟趨勢",
+      "emoji": "📊",
+      "items": [
+        {
+          "event_id": "daily_20261216_evt_027",
+          "headline": "SK海力士傳赴日設廠",
+          "context": "據日本《日經新聞》報導，南韓記憶體大廠SK海力士計畫在日本興建半導體廠。",
+          "beat": "ECON",
+          "thread_text": "據日本《日經新聞》報導，南韓記憶體大廠SK海力士計畫在日本興建半導體廠。\n\n—— 本則來自 Reuters，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "據日本《日經新聞》報導，南韓記憶體大廠SK海力士計畫在日本興建半導體廠。\n\n本則整理自 Reuters 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "南韓記憶體大廠SK海力士，計畫到日本蓋半導體廠。這項消息目前是由日本媒體先報導出來的。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "據日本《日經新聞》報導，南韓記憶體大廠SK海力士計畫在日本興建半導體廠。\n\n—— 本則來自 Reuters，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "據日本《日經新聞》報導，南韓記憶體大廠SK海力士計畫在日本興建半導體廠。\n\n本則整理自 Reuters 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "南韓記憶體大廠SK海力士，計畫到日本蓋半導體廠。這項消息目前是由日本媒體先報導出來的。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "SK Hynix to build semiconductor facility in Japan, Nikkei reports Reuters",
+              "title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0JNaFdCaGxnMXRpbzBRbTd6Q1Fpc2ZXanNBNmZ2UTF0bTViYUllckRYWlpCSEZPSWx6WmxQaFRLNzE1NUpGVGwzbk55TER4dG0zdUloc2N6UzBNd2o2aG5fS2VLbVoyWFFfVURNY0NINFdKS3UyQnJPNHNlMUI3SFdzbGRvczlPWDBCZHdwRmVTQzBKTzBRS1RQdjMxeXptbUVEd1pramJKZHZ4SzFuc2tKbw?oc=5",
+              "published_at": "2026-12-15T07:47:59+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "南韓SK海力士計畫在日本興建半導體廠，消息來自日本《日經新聞》報導",
+              "source_id": "reuters_world_google_news",
+              "source_title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0JNaFdCaGxnMXRpbzBRbTd6Q1Fpc2ZXanNBNmZ2UTF0bTViYUllckRYWlpCSEZPSWx6WmxQaFRLNzE1NUpGVGwzbk55TER4dG0zdUloc2N6UzBNd2o2aG5fS2VLbVoyWFFfVURNY0NINFdKS3UyQnJPNHNlMUI3SFdzbGRvczlPWDBCZHdwRmVTQzBKTzBRS1RQdjMxeXptbUVEd1pramJKZHZ4SzFuc2tKbw?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261216_evt_096",
+          "headline": "南非通膨預期微升",
+          "context": "南非最新公布的第四季調查顯示，民眾對短期通膨的預期微幅上升。",
+          "beat": "ECON",
+          "thread_text": "南非最新公布的第四季調查顯示，民眾對短期通膨的預期微幅上升。\n\n—— 本則來自 Reuters，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "南非最新公布的第四季調查顯示，當地民眾對短期通膨的預期微幅上升。\n\n本則整理自 Reuters 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "南非的通膨預期，微幅上升了。這是根據南非最新公布的第四季調查。調查顯示，民眾對短期通膨的預期，比先前稍微高一點。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "南非最新公布的第四季調查顯示，民眾對短期通膨的預期微幅上升。\n\n—— 本則來自 Reuters，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "南非最新公布的第四季調查顯示，當地民眾對短期通膨的預期微幅上升。\n\n本則整理自 Reuters 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "南非的通膨預期，微幅上升了。這是根據南非最新公布的第四季調查。調查顯示，民眾對短期通膨的預期，比先前稍微高一點。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "South Africa's short-term inflation expectations edge up in fourth quarter survey Reuters",
+              "title": "South Africa's short-term inflation expectations edge up in fourth quarter survey - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeFZPSXQxMzdsZVBaQkdKVjhWOEF1VElyUWt6eTFQNGZ5RjVqUHpmd0JDMEx1OWkycnNNa3ZvTWVVRTdVVzVCdW9UM3VMbUtwMjU4S3NQYVB3Y2RNUkZQemNwRWhVYmU5SHNHaGhPMUw1N25MQmhLUTJYbVY2bkxJUjFSeFktU2pjcVVxd3F5cGwzMnVaenRkd2VBVTlfajRqOHdMRVlURGE2Njd3bkg4SHpKeWR1UV9ZcGRsdnRULVFTb21f?oc=5",
+              "published_at": "2026-12-15T15:34:50+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "南非第四季調查顯示，民眾對短期通膨的預期微幅上升",
+              "source_id": "reuters_world_google_news",
+              "source_title": "South Africa's short-term inflation expectations edge up in fourth quarter survey - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeFZPSXQxMzdsZVBaQkdKVjhWOEF1VElyUWt6eTFQNGZ5RjVqUHpmd0JDMEx1OWkycnNNa3ZvTWVVRTdVVzVCdW9UM3VMbUtwMjU4S3NQYVB3Y2RNUkZQemNwRWhVYmU5SHNHaGhPMUw1N25MQmhLUTJYbVY2bkxJUjFSeFktU2pjcVVxd3F5cGwzMnVaenRkd2VBVTlfajRqOHdMRVlURGE2Njd3bkg4SHpKeWR1UV9ZcGRsdnRULVFTb21f?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261216_evt_053",
+          "headline": "美與越南印度簽貿易協議",
+          "context": "美國在G20峰會期間，與越南及印度簽署貿易協議。美國總統川普表示，這些協議將降低美國出口商品的關稅，並有助於美國農業、國防與航太產業。",
+          "beat": "ECON",
+          "thread_text": "美國在G20峰會期間，與越南及印度簽署貿易協議。美國總統川普表示，這些協議將降低美國出口商品的關稅，並有助於美國農業、國防與航太產業。\n\n—— 本則來自 BBC，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "美國在G20峰會期間，與越南及印度簽署貿易協議。美國總統川普表示，這些協議將降低美國出口商品面對的關稅，並有助於美國農業、國防與航太產業的發展。\n\n本則整理自 BBC 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "美國跟越南、印度簽了貿易協議。這是在G20峰會期間簽署的。美國總統川普說，這些協議會降低美國出口商品的關稅。他說，這對美國的農業、國防跟航太產業都有幫助。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "美國在G20峰會期間，與越南及印度簽署貿易協議。美國總統川普表示，這些協議將降低美國出口商品的關稅，並有助於美國農業、國防與航太產業。\n\n—— 本則來自 BBC，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美國在G20峰會期間，與越南及印度簽署貿易協議。美國總統川普表示，這些協議將降低美國出口商品面對的關稅，並有助於美國農業、國防與航太產業的發展。\n\n本則整理自 BBC 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "美國跟越南、印度簽了貿易協議。這是在G20峰會期間簽署的。美國總統川普說，這些協議會降低美國出口商品的關稅。他說，這對美國的農業、國防跟航太產業都有幫助。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_business",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+              "title": "US signs trade deals with Vietnam and India at G20",
+              "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-15T12:05:57+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "美國在G20峰會期間與越南及印度簽署貿易協議，川普表示協議將降低美國出口關稅，有助農業、國防與航太產業",
+              "source_id": "bbc_business",
+              "source_title": "US signs trade deals with Vietnam and India at G20",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261216_evt_111",
+          "headline": "英國薪資停滯失業上升",
+          "context": "英國官方統計局（ONS）最新數據顯示，截至10月的三個月，總薪資成長率（含獎金）降到3.3%，低於截至9月三個月的3.6%，同時失業率上升。這份數據公布的這週，英格蘭銀行正被市場預期將升息。",
+          "beat": "ECON",
+          "thread_text": "英國官方統計局（ONS）最新數據顯示，截至10月的三個月，總薪資成長率（含獎金）降到3.3%，低於截至9月三個月的3.6%，同時失業率上升。這份數據公布的這週，英格蘭銀行正被市場預期將升息，對英國民眾來說，今年冬天的日子不好過。\n\n—— 本則來自 The Guardian，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "英國官方統計局（ONS）最新數據顯示，截至10月的三個月，總薪資成長率（含獎金）降到3.3%，低於截至9月三個月的3.6%，同時失業率上升。這份數據正好在英格蘭銀行被市場預期將升息抗通膨的這一週公布，顯示英國消費者即將面對一個艱難的冬天。\n\n本則整理自 The Guardian 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "英國的薪資成長，停滯下來了。根據官方統計，截至10月的三個月，總薪資成長率降到3.3%。這比前一個月的3.6%還要低，同時失業率也上升了。英格蘭銀行本週被市場預期會升息，對英國民眾來說，今年冬天不好過。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國官方統計局（ONS）最新數據顯示，截至10月的三個月，總薪資成長率（含獎金）降到3.3%，低於截至9月三個月的3.6%，同時失業率上升。這份數據公布的這週，英格蘭銀行正被市場預期將升息，對英國民眾來說，今年冬天的日子不好過。\n\n—— 本則來自 The Guardian，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國官方統計局（ONS）最新數據顯示，截至10月的三個月，總薪資成長率（含獎金）降到3.3%，低於截至9月三個月的3.6%，同時失業率上升。這份數據正好在英格蘭銀行被市場預期將升息抗通膨的這一週公布，顯示英國消費者即將面對一個艱難的冬天。\n\n本則整理自 The Guardian 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "英國的薪資成長，停滯下來了。根據官方統計，截至10月的三個月，總薪資成長率降到3.3%。這比前一個月的3.6%還要低，同時失業率也上升了。英格蘭銀行本週被市場預期會升息，對英國民眾來說，今年冬天不好過。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_business",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Data comes in week Bank of England is expected to raise interest rates to combat rising inflation Business live – latest updates Wage growth after inflation has ground to a halt and unemployment has risen, underlining the tough winter ahead for the UK’s consumers, according to the latest official snapshot of the jobs market. Figures from the Office for National Statistics (ONS) show average growth in total earnings, including bonuses, fell to 3.3% in the three months to October, down from 3.6% in the three months to September. Continue reading...",
+              "title": "UK wage growth grinds to halt and unemployment rises",
+              "url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+              "published_at": "2026-12-15T16:24:26+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "英國官方統計局（ONS）數據顯示，截至10月的三個月總薪資成長率降至3.3%，低於截至9月三個月的3.6%，同時失業率上升",
+              "source_id": "guardian_business",
+              "source_title": "UK wage growth grinds to halt and unemployment rises",
+              "source_url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+              "support_type": "direct"
+            },
+            {
+              "claim": "這份數據公布的這週，英格蘭銀行被市場預期將升息抗通膨，顯示英國消費者將面臨艱難的冬天",
+              "source_id": "guardian_business",
+              "source_title": "UK wage growth grinds to halt and unemployment rises",
+              "source_url": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "light_context",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        }
+      ]
+    },
+    {
+      "beat": "PTS_LOCAL",
+      "title": "公視在地新聞",
+      "emoji": "🇹🇼",
+      "items": [
+        {
+          "event_id": "daily_20261216_evt_175",
+          "headline": "校事會議改革進入最後階段",
+          "context": "台灣校園事件處理機制「校事會議」的改革方案，本週已進入最後研議階段，將保留檢舉案件受理認定、案件分流及必要調查機制，並研擬在重大案件中外聘調查小組成員。全國教師工會總聯合會（全教總）呼籲乾脆廢除校事會議，停止司法化、刑事偵查化的調查模式；家長團體則認為應廣納外部調查人員。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "台灣校園事件處理機制「校事會議」的改革方案，本週已進入最後研議階段，將保留檢舉案件受理認定、案件分流及必要調查機制，並研擬在重大案件中外聘調查小組成員。全國教師工會總聯合會（全教總）呼籲乾脆廢除校事會議，停止司法化、刑事偵查化的調查模式；家長團體則認為，應廣納外部調查人員。\n\n—— 本則來自 公視，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "台灣校園事件處理機制「校事會議」的改革方案，本週已進入最後研議階段。方案將保留檢舉案件受理認定、案件分流及必要調查機制，並研擬在重大案件中外聘調查小組成員。對此，全國教師工會總聯合會（全教總）呼籲乾脆廢除校事會議，不只是換個制度外殼，更要停止司法化、刑事偵查化的調查模式；家長團體則認為，應廣納外部調查人員參與。\n\n本則整理自 公視 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "校事會議的改革方案，進入最後階段了。校事會議是台灣校園處理事件的機制。這次改革會保留檢舉案件受理、案件分流，還有必要的調查機制。重大案件還會研擬外聘調查人員。全教總呼籲乾脆廢除校事會議，不要只是換個外殼，還要停止司法化的調查方式。家長團體則認為，應該多找外部人員來調查。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "台灣校園事件處理機制「校事會議」的改革方案，本週已進入最後研議階段，將保留檢舉案件受理認定、案件分流及必要調查機制，並研擬在重大案件中外聘調查小組成員。全國教師工會總聯合會（全教總）呼籲乾脆廢除校事會議，停止司法化、刑事偵查化的調查模式；家長團體則認為，應廣納外部調查人員。\n\n—— 本則來自 公視，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "台灣校園事件處理機制「校事會議」的改革方案，本週已進入最後研議階段。方案將保留檢舉案件受理認定、案件分流及必要調查機制，並研擬在重大案件中外聘調查小組成員。對此，全國教師工會總聯合會（全教總）呼籲乾脆廢除校事會議，不只是換個制度外殼，更要停止司法化、刑事偵查化的調查模式；家長團體則認為，應廣納外部調查人員參與。\n\n本則整理自 公視 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "校事會議的改革方案，進入最後階段了。校事會議是台灣校園處理事件的機制。這次改革會保留檢舉案件受理、案件分流，還有必要的調查機制。重大案件還會研擬外聘調查人員。全教總呼籲乾脆廢除校事會議，不要只是換個外殼，還要停止司法化的調查方式。家長團體則認為，應該多找外部人員來調查。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "校事會議改革方案本週已進入最後研議階段，將保留檢舉案件受理認定、案件分流及必要調查機制，也將研擬重大案件調查小組成員的外聘機制。對此全教總呼籲廢除校事會議，不能只換制度外殼，更要停止司法化、刑事偵查化的調查模式，而家長團體則認為，應廣納外部調查人員。",
+              "title": "校事會議改革進入最後研議階段 擬留檢舉等必要調查機制",
+              "url": "https://news.pts.org.tw/article/840186",
+              "published_at": "2026-12-15T20:26:11+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "校事會議改革方案本週進入最後研議階段，將保留檢舉案件受理認定、案件分流及必要調查機制，並研擬重大案件外聘調查小組成員",
+              "source_id": "pts_news",
+              "source_title": "校事會議改革進入最後研議階段 擬留檢舉等必要調查機制",
+              "source_url": "https://news.pts.org.tw/article/840186",
+              "support_type": "direct"
+            },
+            {
+              "claim": "全教總呼籲廢除校事會議並停止司法化偵查化的調查模式，家長團體認為應廣納外部調查人員",
+              "source_id": "pts_news",
+              "source_title": "校事會議改革進入最後研議階段 擬留檢舉等必要調查機制",
+              "source_url": "https://news.pts.org.tw/article/840186",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261216_evt_128",
+          "headline": "梁傑財案17歲嫌犯拒認罪",
+          "context": "紐約華裔廚師梁傑財搭地鐵時遭3名未成年人攻擊，傷重不治。3人中年紀最大、17歲的加迪斯特（Naizaya Gaddist），12月14日（週一）出庭時否認二級謀殺與過失殺人兩項指控。檢方當庭首次公開監視器畫面，指控加迪斯特是攻擊的主導者，法官裁定他須以成人身分受審。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "紐約華裔廚師梁傑財搭地鐵時遭3名未成年人攻擊，傷重不治。3人中年紀最大、17歲的加迪斯特（Naizaya Gaddist），12月14日（週一）出庭時否認二級謀殺與過失殺人兩項指控。檢方當庭首次公開監視器畫面，指控加迪斯特是這起攻擊的主導者，法官裁定他須以成人身分受審。\n\n—— 本則來自 公視，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "紐約華裔廚師梁傑財搭地鐵時遭3名未成年人攻擊，傷重不治。3人中年紀最大、17歲的加迪斯特（Naizaya Gaddist），12月14日（週一）出庭時，對二級謀殺與過失殺人兩項指控矢口否認。檢方當庭首次公開事發監視器畫面，指控加迪斯特是這起攻擊的主導者，承審法官裁定他須以成人身分受審。\n\n本則整理自 公視 於 2026 年 12 月 15 日發佈的報導。",
+          "voice_text": "紐約一起地鐵隨機攻擊案，嫌犯出庭了。被害人是華裔廚師梁傑財，搭地鐵時遭3名未成年人攻擊，傷重不治。3人中年紀最大的是加迪斯特，17歲。他12月14日出庭，否認二級謀殺跟過失殺人兩項指控。檢方當庭首次公開監視器畫面，指控他是攻擊的主導者。法官裁定，他必須以成人身分受審。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "紐約華裔廚師梁傑財搭地鐵時遭3名未成年人攻擊，傷重不治。3人中年紀最大、17歲的加迪斯特（Naizaya Gaddist），12月14日（週一）出庭時否認二級謀殺與過失殺人兩項指控。檢方當庭首次公開監視器畫面，指控加迪斯特是這起攻擊的主導者，法官裁定他須以成人身分受審。\n\n—— 本則來自 公視，2026 年 12 月 15 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "紐約華裔廚師梁傑財搭地鐵時遭3名未成年人攻擊，傷重不治。3人中年紀最大、17歲的加迪斯特（Naizaya Gaddist），12月14日（週一）出庭時，對二級謀殺與過失殺人兩項指控矢口否認。檢方當庭首次公開事發監視器畫面，指控加迪斯特是這起攻擊的主導者，承審法官裁定他須以成人身分受審。\n\n本則整理自 公視 於 2026 年 12 月 15 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "紐約一起地鐵隨機攻擊案，嫌犯出庭了。被害人是華裔廚師梁傑財，搭地鐵時遭3名未成年人攻擊，傷重不治。3人中年紀最大的是加迪斯特，17歲。他12月14日出庭，否認二級謀殺跟過失殺人兩項指控。檢方當庭首次公開監視器畫面，指控他是攻擊的主導者。法官裁定，他必須以成人身分受審。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "紐約華裔廚師梁傑財於搭地鐵時，遭3名未成年嫌犯攻擊導致傷重不治，3名兇嫌中年紀最大、17歲的加迪斯特（Naizaya Gaddist）週一出庭時，對二級謀殺與過失殺人兩項指控矢口否認，檢方則在庭上首次公開事發當時的監視器畫面，並指控加迪斯特是這起命案的主導者；承審法官則裁定，加迪斯特須以成人身分受審。",
+              "title": "梁傑財案17歲嫌犯拒認罪 檢方公開監視器畫面控「攻擊主導者」",
+              "url": "https://news.pts.org.tw/article/840144",
+              "published_at": "2026-12-15T17:22:26+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "華裔廚師梁傑財遭3名未成年人攻擊致死，年紀最大17歲的加迪斯特12月14日出庭否認二級謀殺與過失殺人指控",
+              "source_id": "pts_news",
+              "source_title": "梁傑財案17歲嫌犯拒認罪 檢方公開監視器畫面控「攻擊主導者」",
+              "source_url": "https://news.pts.org.tw/article/840144",
+              "support_type": "direct"
+            },
+            {
+              "claim": "檢方當庭公開監視器畫面指控加迪斯特是主導者，法官裁定以成人身分受審",
+              "source_id": "pts_news",
+              "source_title": "梁傑財案17歲嫌犯拒認罪 檢方公開監視器畫面控「攻擊主導者」",
+              "source_url": "https://news.pts.org.tw/article/840144",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_feeds_checked": 27,
+    "total_feeds_failed": 0,
+    "total_feeds_failed_remote_blocked": 0,
+    "total_articles_fetched": 469,
+    "total_articles_after_filter": 451,
+    "total_events_merged": 296,
+    "total_events_selected": 18,
+    "tw_highlights_count": 2
+  },
+  "dropped_events": [
+    {
+      "event_id": "daily_20261216_evt_073",
+      "headline": "Best films of 2026 in the UK: No 4 – You Can See Everything",
+      "selection_score": -17,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261216_evt_007",
+      "headline": "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? | Nils Pratley",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261216_evt_133",
+      "headline": "Two Indian seafarers missing after attack on ship off Oman coast - Reuters",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261216_evt_248",
+      "headline": "UN rights chief decries death toll of nearly 300 in Haiti anti-gang drive",
+      "selection_score": 53,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_269",
+      "headline": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "selection_score": 53,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_163",
+      "headline": "Top court asks for Air India crash report to be submitted confidentially",
+      "selection_score": 45,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_166",
+      "headline": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "selection_score": 45,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_017",
+      "headline": "Diplomacy and Trump branding collide at G20 summit",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_023",
+      "headline": "Saudi Arabia expected to host G20 summit in 2030, sources say - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_039",
+      "headline": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_041",
+      "headline": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_048",
+      "headline": "Trump, Vietnamese President Lam sign trade document at G20 summit - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_055",
+      "headline": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_062",
+      "headline": "Aid group criticizes G20 for ignoring conflict proliferation - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_147",
+      "headline": "Russia says it will observe Ukraine ceasefire for Western Christmas on December 24-25 - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_150",
+      "headline": "UK sanctions South Sudan individuals suspected of driving atrocities and instability - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_186",
+      "headline": "Lisnard blows open French presidential race with war on bureaucracy - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_280",
+      "headline": "World leaders chart independent course at Trump's G20 summit - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_120",
+      "headline": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
+      "selection_score": 35,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_152",
+      "headline": "OPEC+ to set output quotas when security issues resolved, Saudi Arabia says - Reuters",
+      "selection_score": 35,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_154",
+      "headline": "Indian state-run firms prepare $4 billion debt sales on fears of rising interest rates - Reuters",
+      "selection_score": 35,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_176",
+      "headline": "South African rand steady ahead of inflation data - Reuters",
+      "selection_score": 35,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_267",
+      "headline": "Fed's Williams says 'some further tightening' of US monetary policy likely - Reuters",
+      "selection_score": 35,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_279",
+      "headline": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
+      "selection_score": 35,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_288",
+      "headline": "Fed's Williams says 'flow of data' will drive future policy decisions - Reuters",
+      "selection_score": 35,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_149",
+      "headline": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_184",
+      "headline": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_249",
+      "headline": "Trump puts himself at the center of G20 in Miami",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_282",
+      "headline": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_009",
+      "headline": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+      "selection_score": 28,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_259",
+      "headline": "The U.S. Has the Chips but China Controls the Robots",
+      "selection_score": 28,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_239",
+      "headline": "Trees: In Six Parts review – Caroline Shaw’s striking soundtrack surges, circles and entwines Sam Green’s documentary",
+      "selection_score": 23,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_294",
+      "headline": "‘The Odyssey,’ Taylor Swift Make the Oscar Shortlists",
+      "selection_score": 23,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_003",
+      "headline": "Bondi remembrance and cathedral choristers: photos of the day – Monday",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_015",
+      "headline": "Explainer: Five questions US lawmakers are likely to ask Lutnick involving Nvidia - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_016",
+      "headline": "Morocco names first ambassador to Israel, Eisenkot hails move - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_018",
+      "headline": "Stylish people are hard to shop for – the 21 best gifts guaranteed to please",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_021",
+      "headline": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_022",
+      "headline": "Israeli military says it struck Hezbollah infrastructure in eastern Lebanon - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_024",
+      "headline": "Venezuela grants amnesty to more than 1,000 detainees - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_025",
+      "headline": "US states sue to block new federal rule governing prediction markets - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_026",
+      "headline": "EXCLUSIVE: Barclays reviewing return to office policy after staff backlash, memo shows - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_028",
+      "headline": "US Senate advances farm bill toward passage - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_029",
+      "headline": "King Charles will invite China's Li to Balmoral, says UK PM - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_030",
+      "headline": "India's biggest tax tussles involving foreign companies - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_032",
+      "headline": "US delivers parting shot to UN chief Guterres - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_033",
+      "headline": "US judge dismisses Trump DOJ's latest prosecution of ex-FBI chief Comey - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_035",
+      "headline": "How India became the world's 'protest capital'",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_044",
+      "headline": "Colombia cuts spending amid widening deficit, severs ties with Cuba and Nicaragua - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_047",
+      "headline": "In rare move, Australia's central bank pares gold reserves as others buy - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_049",
+      "headline": "斐濟小鎮百年首度11月無雨　聖嬰肆虐多處嚴重乾旱",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_050",
+      "headline": "China's economy limps towards year-end as trade risks mount - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_051",
+      "headline": "China's home prices slide again despite big-city gains - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_052",
+      "headline": "G20晚宴 川普親迎習近平、科技巨擘雲集",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_054",
+      "headline": "AI reality check shifts Asia 2027 IPO spotlight to safer bets - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_056",
+      "headline": "輝達晶片流向中國惹議　盧特尼克參院聽證會將面臨5大拷問",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_057",
+      "headline": "US Supreme Court leaves intact rulings allowing Ten Commandments in schools - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_058",
+      "headline": "Driverless taxi begins service in Seoul as South Korea chases US, China - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_059",
+      "headline": "路透：日本受預算壓力影響　將延後汰換4艘舊神盾艦",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_061",
+      "headline": "Homes surrounded a Serbian explosives plant for decades. Then disaster struck - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_063",
+      "headline": "South Korea considers new military command amid wartime control talks with US - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_064",
+      "headline": "黃循財出席G20  籲維持可預測環境避設貿易新壁壘",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_065",
+      "headline": "AI估值過高迫使市場轉向　亞洲2027年IPO聚焦穩健產業",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_067",
+      "headline": "India's trade push: major deals sealed under Modi - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_068",
+      "headline": "韓行政安全部長韓俊鎬陷爭議仍獲任命　坦言任重",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_069",
+      "headline": "Japan city appeals landmark ruling recognising overseas same-sex marriage - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_070",
+      "headline": "南韓考慮成立新聯合作戰司令部　韓美討論戰時指揮權移交",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_071",
+      "headline": "SoftBank-backed Indian hotel chain Oyo's $360 million IPO fully booked on final day - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_074",
+      "headline": "Malawi looks to rare earths exports to help ease dollar crunch - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_075",
+      "headline": "G20英相柏南首會習近平　首相府證實李強2027年1月訪英",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_076",
+      "headline": "Anthropic signs 15-year lease for another Australian data centre in $1.9 billion deal - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_077",
+      "headline": "Morning Bid: Nvidia's China pullback clouds Oracle's AI cheer - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_080",
+      "headline": "Zero AD: The Birth of Christ review – more life in a child’s nativity play than in this New Testament origins story",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_081",
+      "headline": "微軟IIS漏洞遭利用　NASA等近80美國政府機關遭入侵",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_082",
+      "headline": "傳輝達對中銷售策略急轉彎　多款合規AI晶片出貨喊卡",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_083",
+      "headline": "Australia's One Nation defends leader Pauline Hanson giving Guinness to reindeer - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_085",
+      "headline": "India's deadliest coal mine accidents - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_087",
+      "headline": "Embargo by Philip Delves Broughton – what can we learn from the 70s oil shock?",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_088",
+      "headline": "Northern uproar! Ian Macdonald’s dazzling images of daily life – in pictures",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_091",
+      "headline": "Western leaders denounce Putin over Ukraine at Trump's G20 - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_092",
+      "headline": "韓國首輛無人駕駛計程車上路 力拚追趕美中等對手",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_093",
+      "headline": "澳洲超市巨頭遭網攻　肉品蔬果牛奶供應中斷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_094",
+      "headline": "Shanghai vice mayor visits Taiwan for last remaining high-level dialogue - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_097",
+      "headline": "新加坡報告：明年經濟成長估3.8%　AI泡沫為風險",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_098",
+      "headline": "不服法院勒令受理海外同婚　日本尼崎市抗告",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_099",
+      "headline": "菲律賓副總統彈劾案表決在即　警方進入全面警戒狀態",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_100",
+      "headline": "傳川普旗下社群媒體公司股東批准核融合能源合併案",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_101",
+      "headline": "Demolition of divisive Tbilisi landmark proves as controversial as its construction",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_102",
+      "headline": "'Some of them I do not like': Trump on G20 leaders",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_103",
+      "headline": "烏克蘭冬季核事故風險升　挪威捐6.6億元護核電安全",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_104",
+      "headline": "Indian exporters rise on hopes of US trade deal boosting shipments - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_105",
+      "headline": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_106",
+      "headline": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_108",
+      "headline": "G20場邊簽臨時貿易協定　印度輸美關稅優於對手、保護農乳業",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_109",
+      "headline": "Italian opposition fail to agree on Ukraine, undermining challenge to Meloni - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_113",
+      "headline": "India's TVS Motor invests $54 million in Royal Challengers Bengaluru - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_114",
+      "headline": "泰王太后火葬典禮將舉行　15國王室政要赴曼谷致意哀悼",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_115",
+      "headline": "Berlin's economic reform drive stalls as pressure from far right rises - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_118",
+      "headline": "What's at stake as Trump and Xi meet for the fourth time this year?",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_119",
+      "headline": "新版歐元「河流與鳥類」主題獲選 歐洲央行總裁盼2030年問世",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_122",
+      "headline": "Afternoon Hours of a Hermit by Patrick Cottrell review – grief, gender and the search for self-knowledge",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_123",
+      "headline": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_124",
+      "headline": "Nigeria says 13,000 nomads expelled from Niger seek refuge - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_125",
+      "headline": "UK job market softens ahead of BoE decision, data worries resurface - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_127",
+      "headline": "取消美製品關稅、採購波音飛機 美國越南貿易協定重點一次看",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_130",
+      "headline": "Ousted PM Hasina's planned return deepens Bangladesh political divide - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_131",
+      "headline": "Sterling steady after mixed UK employment data - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_134",
+      "headline": "EU civil protection mechanism activated for Serbia, von der Leyen says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_136",
+      "headline": "東京都今年捕獲23頭熊創新高 學者：與人類生活圈逐漸重疊",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_142",
+      "headline": "Bah humbug! Why are there no great Christmas films any more?",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_148",
+      "headline": "Canadian home sales and prices fell in November, Canadian Real Estate Association says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_151",
+      "headline": "Chinese executive Shao resigns from Lettall days after US Nvidia-chip indictment - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_156",
+      "headline": "‘I wanted it to be timeless’: how All I Want for Christmas Is You became a holiday classic",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_157",
+      "headline": "Oklahoma town reels after police force quits following violent traffic stop",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_161",
+      "headline": "South Africa's poet laureate Wally Serote dies aged 82",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_162",
+      "headline": "Venezuela pardons more than 1,000 people detained over political protests",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_165",
+      "headline": "EU foreign policy chief visits Israel, sees a chance to improve relations - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_167",
+      "headline": "Indian shares end muted as investors assess US trade deal - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_168",
+      "headline": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_170",
+      "headline": "You will not stop laughing at Thick & Tight’s fab cabaret – until the climax silences the room",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_174",
+      "headline": "事後避孕藥擬採雙軌制 明年Q1試辦藥師指示用藥",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_177",
+      "headline": "中教大學生涉持刀恐嚇老師 中檢偵結起訴建請從重量刑",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_178",
+      "headline": "北市議員汪志冰疑涉詐領助理費 檢調搜索約談12人",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_179",
+      "headline": "林宸佑涉共諜案更裁70萬交保 檢方再提抗告",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_180",
+      "headline": "韓媒指警調查潛艦魚雷發射管 涉非法出口至台灣",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_181",
+      "headline": "雙城論壇明日登場 上海副市長盧山下午抵達台灣",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_182",
+      "headline": "G20聚焦關稅、AI風險 「川習四會」本週三登場",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_185",
+      "headline": "Pope Leo urges global action to avert AI warfare spiral - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_187",
+      "headline": "Czech PM Babis says not clear who was behind large-scale cyberattack - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_190",
+      "headline": "雙子座流星雨14日迎極大期 每小時最多達150顆",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_191",
+      "headline": "業者買賣高價象龜收錢後無下文 受害者集結促負責人處理",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_192",
+      "headline": "勞動部推「AI勞動指引」 提供決策、監督等使用原則",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_194",
+      "headline": "台積電等科技業員工免教召？ 國防部：軍需工業人員優先緩召",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_195",
+      "headline": "東南亞成科技企業資料中心重地 境外以遠端租賃取得高階AI算力",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_196",
+      "headline": "攔查70歲超速駕駛 美警多次電擊涉執法過當",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_197",
+      "headline": "北韓擬擴張核武計畫 將日本列「重要目標」",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_198",
+      "headline": "盧比歐：國際部隊打擊海地幫派 籲各國投入更多資金支持",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_201",
+      "headline": "網紅直播中遭槍殺身亡 墨西哥相關暴力事件增",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_202",
+      "headline": "日本業者引進「刷臉支付」 民眾憂臉部資料遭盜用",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_203",
+      "headline": "日本皇位僅限男性繼承 愛子公主支持者失望上街發聲",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_204",
+      "headline": "歐元紙鈔改版 鳥、河流取代橋梁與門窗",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_205",
+      "headline": "甘肅強震搜救工作結束 逾七千災民房屋倒塌暫安置",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_207",
+      "headline": "Maruti Suzuki India to raise prices by up to 30,000 rupees from January 2027 - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_208",
+      "headline": "LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_209",
+      "headline": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_212",
+      "headline": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_223",
+      "headline": "Spain sentences former interior minister to 12 years in corruption case - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_225",
+      "headline": "Ghana lawmakers revive bill criminalising LGBTQ 'promotion' - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_226",
+      "headline": "'Typing error' stalls production, sales at India's biggest power bank maker - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_227",
+      "headline": "Dollar near one-year high ahead of central bank meetings - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_229",
+      "headline": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_230",
+      "headline": "More than 140 prisoners released in Venezuela since pardon, rights group says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_232",
+      "headline": "Bulk carrier illegally boarded in waters off Yemen, UKMTO says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_235",
+      "headline": "Kremlin rejects Europe's criticism of Putin at G20 over Ukraine - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_238",
+      "headline": "India court pauses probe of Walmart's Myntra after potential $535 million penalty warning - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_241",
+      "headline": "Canada's Carney says he won't make 'bad deal' with US - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_244",
+      "headline": "Drone hits tanker near Iraq's Basra oil port, officials say - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_245",
+      "headline": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_246",
+      "headline": "Belgium confirms raids on houses linked to DR Congo president",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_250",
+      "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_251",
+      "headline": "UK described Trump as 'more 'angry bird' than 'lame duck'' in memo, the Times reports - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_254",
+      "headline": "Stocks mixed, but Oracle climbs after forecast; US 10-yr yield dips - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_258",
+      "headline": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_260",
+      "headline": "Trump says Turkey qualifies for F-35 jets after S-400 pledge - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_261",
+      "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_262",
+      "headline": "Bank of America, others to pay $408 million to US cities in municipal bonds case - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_266",
+      "headline": "L'Oreal, Essilux near stake deal valuing Armani at €5.3 billion, sources say - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_268",
+      "headline": "Swiss-based Terra Quantum pushes $3.5 billion listing into 2027 - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_270",
+      "headline": "Venezuela's Rodriguez asks EU to drop sanction discussion - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_274",
+      "headline": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_275",
+      "headline": "Germany's Merz urges Russia to engage in comprehensive Ukraine peace talks - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_281",
+      "headline": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_290",
+      "headline": "Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_292",
+      "headline": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_296",
+      "headline": "Trump administration claims lives would be put at risk without DC arch",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_004",
+      "headline": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_011",
+      "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_012",
+      "headline": "Erika Alexander Breaks the Pattern",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_013",
+      "headline": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_020",
+      "headline": "Best Songs of 2026",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_036",
+      "headline": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_037",
+      "headline": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_043",
+      "headline": "Tom Bunk Has Died. He Turned Zits, Snot and Pus Into … Eww! … Art.",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_045",
+      "headline": "Rosamund Pike Is Putting a Mother’s Worst Nightmare Onstage, 8 Times a Week",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_078",
+      "headline": "TV tonight: a thrilling, dizzying climb up the Eiffel Tower",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_089",
+      "headline": "‘I was like, “Oh my god, is this my Jude Law?”’: the women inspired to house swap by The Holiday",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_107",
+      "headline": "Sunshine Girls review – so banal it gives the entire YA genre a bad name",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_110",
+      "headline": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_126",
+      "headline": "Alexander Cooper Has Died. He Set the Template for Today’s Manhattan.",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_132",
+      "headline": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_135",
+      "headline": "The 50 best TV shows of 2026",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_137",
+      "headline": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_141",
+      "headline": "The Breakout Stars of 2026: Ella Langley, Inde Navarrette, Connor Storrie and More",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_143",
+      "headline": "‘Not Wham! again!’ Did oldies – or LadBaby – kill the Christmas No 1?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_145",
+      "headline": "Our Favorite Hidden Gem Books of 2026",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_146",
+      "headline": "Book Review: ‘Fabrications,’ by Zachary Mason",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_159",
+      "headline": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_169",
+      "headline": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_171",
+      "headline": "My happy place? A dark room full of strangers",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_172",
+      "headline": "The Christmas Music Playlist Never Seems to Change",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_188",
+      "headline": "With Schmaltz and Slapstick, a Panto Gets a Kosher Twist",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_189",
+      "headline": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_200",
+      "headline": "‘Buena Vista Social Club’ Hits Rare Broadway Milestone: Profitability",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_211",
+      "headline": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_215",
+      "headline": "Radio 4 names Clare Balding as new host of Desert Island Discs",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_217",
+      "headline": "In Florence, a Magnificent Reunion of Medici Treasures",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_219",
+      "headline": "Lesley Manville in ‘Les Liaisons Dangereuses,’ and More Theater to Stream",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_220",
+      "headline": "A ‘miserable’ shoot and ‘pathetic’ ending – yet John Cleese raises a goblet to Monty Python and the Holy Grail",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_221",
+      "headline": "Nvidia reportedly pauses AI chip shipments to China",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_224",
+      "headline": "Woman and child narrowly escape oncoming train in Australia",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_228",
+      "headline": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_231",
+      "headline": "More than 50 injured in explosion at concert in Colombia",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_233",
+      "headline": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_234",
+      "headline": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_236",
+      "headline": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_240",
+      "headline": "Stellantis cuts North American production amid vehicle backlog",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_242",
+      "headline": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_247",
+      "headline": "A Ravishing ‘Penelope’ Sings Her Way Into the Epic",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_252",
+      "headline": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_253",
+      "headline": "French MP decries inaction over babies dying from cold in Gaza",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_256",
+      "headline": "France proposes social media ban for children",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_257",
+      "headline": "Fernandes, Rashford ‘not good enough’ to be at Man United, says Rooney",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_264",
+      "headline": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_271",
+      "headline": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_272",
+      "headline": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_273",
+      "headline": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_277",
+      "headline": "Best Music of 2026",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_278",
+      "headline": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_283",
+      "headline": "Filming of ‘Beast Games’ at Colosseum in Rome Irks Italian Officials",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_284",
+      "headline": "US House Democrats lay out plan to renew Epstein investigation next year",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_285",
+      "headline": "AI agents are running into a busywork problem",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_286",
+      "headline": "How Pop Culture Turned El Niño into America’s Favorite Punchline",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_289",
+      "headline": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_291",
+      "headline": "Will a cuter robot get physical AI into homes faster?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_293",
+      "headline": "A new kind of cyberattack is targeting coding agents",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_295",
+      "headline": "CCTV footage of teen suspects on subway before fatal attack on Chinese immi",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_117",
+      "headline": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "selection_score": -10,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_129",
+      "headline": "South Africa's inflation quickens; economists divided on rate outlook - Reuters",
+      "selection_score": -10,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_276",
+      "headline": "Mexico leaves G20 without US trade deal as tariffs weigh on manufacturers - Reuters",
+      "selection_score": -10,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_287",
+      "headline": "Russia and Ukraine free 1,000 prisoners of war",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_001",
+      "headline": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_002",
+      "headline": "Woods + Dangaran embeds Moccasin Flats house into rugged desert site",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_005",
+      "headline": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_006",
+      "headline": "French Institute of Andean Studies / Roman Bauer Arquitectos + ESARQUITECTURA Atelier",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_031",
+      "headline": "Reef Shore Bookstore & Café by the Sea / B.L.U.E. Architecture Studio",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_034",
+      "headline": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_038",
+      "headline": "What Facades Can't Reach: The Roof as a Source of Daylight and Fresh Air",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_040",
+      "headline": "Giyo Commercial Building / Cho and Partners",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_042",
+      "headline": "Open Call for Projects Collaborator Program Participant at ArchDaily",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_046",
+      "headline": "Hokuriku Residence No.5 / Chidori Studio",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_060",
+      "headline": "Frankfurt RheinMain pioneers “democratic” design as World Design Capital",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_072",
+      "headline": "Mohammed VI Foundation for Science and Health University Hospital (HUIM6) / AIA Life Designers",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_079",
+      "headline": "Paul Clemence Captures Heatherwick Studio's West Bund Orbit Along Shanghai's Huangpu River",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_084",
+      "headline": "Can a Facade Pay You Back?",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_086",
+      "headline": "The Dream Library / The MAAK",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_095",
+      "headline": "Who Gets to Benefit from Climate-Responsive Architecture?",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_121",
+      "headline": "Heatherwick's Humanise campaign releases spoof \"Bland Bloc\" Christmas toy advert",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_138",
+      "headline": "The 10 weirdest and wildest gadgets of 2026",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_139",
+      "headline": "PETS & HUMAN - Positive House / Studio ruizvelazquez",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_153",
+      "headline": "Institutional European buildings star in first major redesign of Euro banknotes",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_155",
+      "headline": "\"There’s no end in sight for iPhone\" Apple CEO tells Dezeen in exclusive interview",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_158",
+      "headline": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_164",
+      "headline": "Dubai's oldest standing building reopens after \"almost invisible\" restoration",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_183",
+      "headline": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_199",
+      "headline": "H House / NEBR Arquitetura",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_218",
+      "headline": "Pelli Clarke & Partners gives contemporary take on old New York with terracotta-clad skyscraper",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_263",
+      "headline": "Architecture and design groups ask New York state to support AI transparency",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_019",
+      "headline": "US and India sign trade deal - Reuters",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_160",
+      "headline": "Massive search operation after mine explosion in West Bengal",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_193",
+      "headline": "India, US finalise interim trade deal: what's in it for both sides? - Reuters",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_213",
+      "headline": "India, US agree to trade deal, targeting $500 billion in trade by 2030 - Reuters",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_214",
+      "headline": "India and EU fail to conclude investment pact to coincide with trade deal - Reuters",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_216",
+      "headline": "Russia and Ukraine exchange 500 POWs each on Tuesday, Russian Defence Ministry says - Reuters",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_255",
+      "headline": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks - Reuters",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_010",
+      "headline": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "selection_score": -37,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_090",
+      "headline": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
+      "selection_score": -37,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_066",
+      "headline": "Marina Tabassum to Curate Uzbekistan's Pavilion on the Mountain Landscape of Zaamin at the 2027 Venice Biennale",
+      "selection_score": -42,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261216_evt_144",
+      "headline": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "selection_score": 15,
+      "drop_reason": "total_limit_reached"
+    }
+  ]
+}
