@@ -1,0 +1,2024 @@
+{
+  "reportId": "daily_20261221",
+  "date": "2026-12-21",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-21T05:22:22.089190+08:00",
+  "status": "ok",
+  "warnings": [],
+  "sections": [
+    {
+      "beat": "INTL",
+      "title": "國際大事",
+      "emoji": "🌍",
+      "items": [
+        {
+          "event_id": "daily_20261221_evt_111",
+          "headline": "德黑蘭近郊爆炸疑遭暗殺",
+          "context": "伊朗德黑蘭近郊12月20日發生汽車爆炸，造成一名「資深專家」與司機身亡。伊朗司法單位已下令展開調查，外界認為這起爆炸疑似是一起暗殺行動。",
+          "beat": "INTL",
+          "thread_text": "🧵 1/N\n📌 國際大事\n\n德黑蘭近郊爆炸疑遭暗殺\n\n伊朗德黑蘭近郊12月20日發生汽車爆炸，一名「資深專家」與司機當場身亡。伊朗司法單位已下令展開調查，外界認為這起爆炸疑似是一起暗殺行動。\n\n—— 本則綜合 Al Jazeera、Reuters 於 2026 年 12 月 20 日發佈的報導，讓圖書館員翻譯給你聽。",
+          "threads_text": "伊朗德黑蘭近郊12月20日發生汽車爆炸，一名「資深專家」與司機當場身亡。伊朗司法單位已下令展開調查，外界認為這起爆炸疑似是一起暗殺行動。\n\n本則整理自 Al Jazeera 與 Reuters 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "伊朗德黑蘭近郊發生爆炸，兩人死亡。12月20日，一輛汽車在當地爆炸，一名「資深專家」跟司機當場身亡。伊朗司法單位已經下令調查，外界認為這可能是一起暗殺行動。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 國際大事\n\n德黑蘭近郊爆炸疑遭暗殺\n\n伊朗德黑蘭近郊12月20日發生汽車爆炸，一名「資深專家」與司機當場身亡。伊朗司法單位已下令展開調查，外界認為這起爆炸疑似是一起暗殺行動。\n\n—— 本則綜合 Al Jazeera、Reuters 於 2026 年 12 月 20 日發佈的報導，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "伊朗德黑蘭近郊12月20日發生汽車爆炸，一名「資深專家」與司機當場身亡。伊朗司法單位已下令展開調查，外界認為這起爆炸疑似是一起暗殺行動。\n\n本則整理自 Al Jazeera 與 Reuters 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "伊朗德黑蘭近郊發生爆炸，兩人死亡。12月20日，一輛汽車在當地爆炸，一名「資深專家」跟司機當場身亡。伊朗司法單位已經下令調查，外界認為這可能是一起暗殺行動。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Iran's judiciary orders an inquiry into the blast that killed 'senior expert' and his driver.",
+              "title": "Explosion near Tehran kills two in suspected assassination",
+              "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+              "published_at": "2026-12-20T22:58:40+08:00"
+            },
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Two killed in vehicle explosion near Iran's capital Reuters",
+              "title": "Two killed in vehicle explosion near Iran's capital - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
+              "published_at": "2026-12-21T00:08:03+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "12月20日，德黑蘭近郊汽車爆炸造成一名資深專家與司機身亡，外界視為疑似暗殺",
+              "source_id": "aljazeera_all",
+              "source_title": "Explosion near Tehran kills two in suspected assassination",
+              "source_url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "路透報導同樣指出，爆炸造成兩人死亡",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Two killed in vehicle explosion near Iran's capital - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261221_evt_101",
+          "headline": "真主黨支持者齊聚貝魯特抗議",
+          "context": "黎巴嫩真主黨與現任政府的角力持續升溫。12月20日，數千名真主黨支持者走上貝魯特街頭，是近幾週規模最大的一次反政府示威。據報導，參與人數超過15萬人。",
+          "beat": "INTL",
+          "thread_text": "🧵 1/N\n📌 國際大事\n\n真主黨支持者齊聚貝魯特抗議\n\n黎巴嫩真主黨與現任政府的角力持續升溫。12月20日，數千名真主黨支持者走上貝魯特街頭，是近幾週規模最大的一次反政府示威。據報導，參與人數超過15萬人。\n\n—— 本則綜合 NPR、BBC 於 2026 年 12 月 20 日發佈的報導，讓圖書館員翻譯給你聽。",
+          "threads_text": "黎巴嫩真主黨與現任政府的角力持續升溫。12月20日，數千名真主黨支持者走上貝魯特街頭，是近幾週規模最大的一次反政府示威。據報導，參與人數超過15萬人。\n\n本則整理自 NPR 與 BBC 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "真主黨支持者又上街了，這次規模是近幾週最大的一次。12月20日，數千人走上貝魯特街頭，抗議現任政府。據報導，參與人數超過15萬人。黎巴嫩真主黨與政府的角力還在持續升溫。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 國際大事\n\n真主黨支持者齊聚貝魯特抗議\n\n黎巴嫩真主黨與現任政府的角力持續升溫。12月20日，數千名真主黨支持者走上貝魯特街頭，是近幾週規模最大的一次反政府示威。據報導，參與人數超過15萬人。\n\n—— 本則綜合 NPR、BBC 於 2026 年 12 月 20 日發佈的報導，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "黎巴嫩真主黨與現任政府的角力持續升溫。12月20日，數千名真主黨支持者走上貝魯特街頭，是近幾週規模最大的一次反政府示威。據報導，參與人數超過15萬人。\n\n本則整理自 NPR 與 BBC 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "真主黨支持者又上街了，這次規模是近幾週最大的一次。12月20日，數千人走上貝魯特街頭，抗議現任政府。據報導，參與人數超過15萬人。黎巴嫩真主黨與政府的角力還在持續升溫。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "npr_world",
+              "name": "NPR",
+              "publisher": "NPR",
+              "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+              "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+              "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+              "published_at": "2026-12-20T21:41:34+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+              "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+              "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-21T00:23:27+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "12月20日，數千名真主黨支持者在貝魯特舉行近幾週最大規模的反政府示威",
+              "source_id": "npr_world",
+              "source_title": "Hezbollah supporters stream into Beirut for anti-government protest",
+              "source_url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+              "support_type": "direct"
+            },
+            {
+              "claim": "據安全消息來源，參與人數超過15萬人",
+              "source_id": "bbc_world",
+              "source_title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+              "source_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261221_evt_071",
+          "headline": "以色列政府拒向抗議讓步",
+          "context": "台拉維夫這幾天抗議越演越烈，前總理納坦雅胡公開呼籲推翻現任政府。警方說，12月20日已有超過7千名抗議者堵住艾雅隆公路，部分衝突一度轉為激烈對峙。總理艾森科特則強硬回應，說政府不會讓步。",
+          "beat": "INTL",
+          "thread_text": "🧵 1/N\n📌 國際大事\n\n以色列政府拒向抗議讓步\n\n台拉維夫這幾天的反政府抗議越演越烈，前總理納坦雅胡公開呼籲推翻現任政府。警方說，12月20日已有超過7千名抗議者堵住艾雅隆公路，部分衝突一度轉為激烈對峙。總理艾森科特強硬回應，表示政府不會讓步。\n\n—— 本則綜合 BBC、Reuters、Al Jazeera 於 2026 年 12 月 20 日發佈的報導，讓圖書館員翻譯給你聽。",
+          "threads_text": "台拉維夫這幾天的反政府抗議越演越烈，前總理納坦雅胡公開呼籲推翻現任政府。警方說，12月20日已有超過7千名抗議者堵住艾雅隆公路，部分衝突一度轉為激烈對峙。總理艾森科特強硬回應，表示政府不會讓步。\n\n本則整理自 BBC、Reuters 與 Al Jazeera 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "以色列政府說，不會向抗議讓步。台拉維夫這幾天的反政府示威越演越烈，前總理納坦雅胡公開呼籲推翻現任政府。12月20日，超過7千人堵住了艾雅隆公路，部分衝突一度轉為激烈對峙。現任總理則強硬回應，說政府不會屈服。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 國際大事\n\n以色列政府拒向抗議讓步\n\n台拉維夫這幾天的反政府抗議越演越烈，前總理納坦雅胡公開呼籲推翻現任政府。警方說，12月20日已有超過7千名抗議者堵住艾雅隆公路，部分衝突一度轉為激烈對峙。總理艾森科特強硬回應，表示政府不會讓步。\n\n—— 本則綜合 BBC、Reuters、Al Jazeera 於 2026 年 12 月 20 日發佈的報導，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "台拉維夫這幾天的反政府抗議越演越烈，前總理納坦雅胡公開呼籲推翻現任政府。警方說，12月20日已有超過7千名抗議者堵住艾雅隆公路，部分衝突一度轉為激烈對峙。總理艾森科特強硬回應，表示政府不會讓步。\n\n本則整理自 BBC、Reuters 與 Al Jazeera 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "以色列政府說，不會向抗議讓步。台拉維夫這幾天的反政府示威越演越烈，前總理納坦雅胡公開呼籲推翻現任政府。12月20日，超過7千人堵住了艾雅隆公路，部分衝突一度轉為激烈對峙。現任總理則強硬回應，說政府不會屈服。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+              "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-20T19:14:22+08:00"
+            },
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
+              "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+              "published_at": "2026-12-21T00:56:44+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+              "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+              "published_at": "2026-12-21T02:25:29+08:00"
+            }
+          ],
+          "source_count": 3,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "以色列總理艾森科特說，政府不會向抗議讓步",
+              "source_id": "bbc_world",
+              "source_title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+              "source_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "前總理納坦雅胡公開呼籲推翻現任政府，台拉維夫抗議一度轉趨激烈",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "12月20日，超過7千名抗議者堵住台拉維夫艾雅隆公路",
+              "source_id": "aljazeera_all",
+              "source_title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+              "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261221_evt_021",
+          "headline": "約旦處決教堂槍擊案3人",
+          "context": "約旦國營電視台說，政府已經處決了造成教堂槍擊案的3名凶手。這3人連同其他6人一起被處決，是約旦近十年來規模最大的一次集體處決。",
+          "beat": "INTL",
+          "thread_text": "🧵 1/N\n📌 國際大事\n\n約旦處決教堂槍擊案3人\n\n約旦國營電視台說，政府已經處決了造成教堂槍擊案的3名凶手。這3人連同其他6人一起被處決，是約旦近十年來規模最大的一次集體處決。\n\n—— 本則綜合 Reuters、BBC 於 2026 年 12 月 20 日發佈的報導，讓圖書館員翻譯給你聽。",
+          "threads_text": "約旦國營電視台說，政府已經處決了造成教堂槍擊案的3名凶手。這3人連同其他6人一起被處決，是約旦近十年來規模最大的一次集體處決。\n\n本則整理自 Reuters 與 BBC 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "約旦處決了教堂槍擊案的3名凶手。官方電視台說，這3人跟另外6人一起被處決。這是約旦近十年來規模最大的一次集體處決。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 國際大事\n\n約旦處決教堂槍擊案3人\n\n約旦國營電視台說，政府已經處決了造成教堂槍擊案的3名凶手。這3人連同其他6人一起被處決，是約旦近十年來規模最大的一次集體處決。\n\n—— 本則綜合 Reuters、BBC 於 2026 年 12 月 20 日發佈的報導，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "約旦國營電視台說，政府已經處決了造成教堂槍擊案的3名凶手。這3人連同其他6人一起被處決，是約旦近十年來規模最大的一次集體處決。\n\n本則整理自 Reuters 與 BBC 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "約旦處決了教堂槍擊案的3名凶手。官方電視台說，這3人跟另外6人一起被處決。這是約旦近十年來規模最大的一次集體處決。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Jordan executes perpetrators of deadly church attack, state TV says Reuters",
+              "title": "Jordan executes perpetrators of deadly church attack, state TV says - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK?oc=5",
+              "published_at": "2026-12-20T11:06:51+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+              "title": "Jordan executes three men over deadly church shooting",
+              "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-20T19:32:25+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "約旦國營電視台說，政府已處決造成教堂槍擊案的3名凶手",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Jordan executes perpetrators of deadly church attack, state TV says - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "這3人與另外6人一起被處決，是約旦近十年最大規模的集體處決",
+              "source_id": "bbc_world",
+              "source_title": "Jordan executes three men over deadly church shooting",
+              "source_url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 45,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1"
+        },
+        {
+          "event_id": "daily_20261221_evt_090",
+          "headline": "范斯保守派大會遭嗆聲",
+          "context": "美國副總統范斯在一場保守派大會上遭群眾噓聲，台下還有抗議者高喊反對伊朗戰爭的口號。范斯回嗆這些人是「愛咬腳跟的小狗」。",
+          "beat": "INTL",
+          "thread_text": "🧵 1/N\n📌 國際大事\n\n范斯保守派大會遭嗆聲\n\n美國副總統范斯在一場保守派大會上遭群眾噓聲，台下還有抗議者高喊反對伊朗戰爭的口號。范斯回嗆這些人是「愛咬腳跟的小狗」。\n\n—— 本則綜合 Reuters、BBC 於 2026 年 12 月 20 日發佈的報導，讓圖書館員翻譯給你聽。",
+          "threads_text": "美國副總統范斯在一場保守派大會上遭群眾噓聲，台下還有抗議者高喊反對伊朗戰爭的口號。范斯回嗆這些人是「愛咬腳跟的小狗」。\n\n本則整理自 Reuters 與 BBC 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "美國副總統范斯在保守派大會上被噓了。台下有抗議者對著他高喊，反對伊朗戰爭。范斯回嗆，說這些人是「愛咬腳跟的小狗」。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 國際大事\n\n范斯保守派大會遭嗆聲\n\n美國副總統范斯在一場保守派大會上遭群眾噓聲，台下還有抗議者高喊反對伊朗戰爭的口號。范斯回嗆這些人是「愛咬腳跟的小狗」。\n\n—— 本則綜合 Reuters、BBC 於 2026 年 12 月 20 日發佈的報導，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美國副總統范斯在一場保守派大會上遭群眾噓聲，台下還有抗議者高喊反對伊朗戰爭的口號。范斯回嗆這些人是「愛咬腳跟的小狗」。\n\n本則整理自 Reuters 與 BBC 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "美國副總統范斯在保守派大會上被噓了。台下有抗議者對著他高喊，反對伊朗戰爭。范斯回嗆，說這些人是「愛咬腳跟的小狗」。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Vance calls out hecklers at key conservative event Reuters",
+              "title": "Vance calls out hecklers at key conservative event - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+              "published_at": "2026-12-20T20:29:36+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+              "title": "Vance calls out hecklers as he's booed at conservative conference",
+              "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-20T23:29:13+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "美國副總統范斯在保守派大會上遭群眾噓聲，抗議者高喊反對伊朗戰爭",
+              "source_id": "bbc_world",
+              "source_title": "Vance calls out hecklers as he's booed at conservative conference",
+              "source_url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "范斯回嗆抗議者是「愛咬腳跟的小狗」",
+              "source_id": "bbc_world",
+              "source_title": "Vance calls out hecklers as he's booed at conservative conference",
+              "source_url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "路透同樣報導，范斯在保守派重要場合遭遇群眾叫囂",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Vance calls out hecklers at key conservative event - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 45,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "ARTS",
+      "title": "八大藝術",
+      "emoji": "🎭",
+      "items": [
+        {
+          "event_id": "daily_20261221_evt_087",
+          "headline": "聖誕送禮改送書指南",
+          "context": "衛報整理了一份耶誕送禮指南，建議與其送圍巾、香氛蠟燭，不如送書。指南裡提到班·達克（Ben Dark）的新書《綠色王國：植物家族史》，往回追溯植物演化史長達4.6億年，特別適合送給愛好園藝的朋友。",
+          "beat": "ARTS",
+          "thread_text": "🧵 1/N\n📌 八大藝術\n\n聖誕送禮改送書指南\n\n衛報整理了一份耶誕送禮指南，建議與其送圍巾、香氛蠟燭，不如送書。指南裡提到班·達克（Ben Dark）的新書《綠色王國：植物家族史》，往回追溯植物演化史長達4.6億年，特別適合送給愛好園藝的朋友。\n\n—— 本則來自 The Guardian，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "衛報整理了一份耶誕送禮指南，建議與其送圍巾、香氛蠟燭，不如送書。指南裡提到班·達克（Ben Dark）的新書《綠色王國：植物家族史》，往回追溯植物演化史長達4.6億年，特別適合送給愛好園藝的朋友。\n\n本則整理自 The Guardian 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "耶誕節送禮，別再送圍巾跟香氛蠟燭了，不如送書。這份指南介紹了一本新書，書名是《綠色王國：植物家族史》。作者一路往回追溯植物演化史，長達4.6億年。特別適合送給愛好園藝的朋友。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 八大藝術\n\n聖誕送禮改送書指南\n\n衛報整理了一份耶誕送禮指南，建議與其送圍巾、香氛蠟燭，不如送書。指南裡提到班·達克（Ben Dark）的新書《綠色王國：植物家族史》，往回追溯植物演化史長達4.6億年，特別適合送給愛好園藝的朋友。\n\n—— 本則來自 The Guardian，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "衛報整理了一份耶誕送禮指南，建議與其送圍巾、香氛蠟燭，不如送書。指南裡提到班·達克（Ben Dark）的新書《綠色王國：植物家族史》，往回追溯植物演化史長達4.6億年，特別適合送給愛好園藝的朋友。\n\n本則整理自 The Guardian 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "耶誕節送禮，別再送圍巾跟香氛蠟燭了，不如送書。這份指南介紹了一本新書，書名是《綠色王國：植物家族史》。作者一路往回追溯植物演化史，長達4.6億年。特別適合送給愛好園藝的朋友。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_books",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "What to buy the spy fiction fan who’s finished the Slow Horses series, or the Booker‑inspired newcomer to weird fiction? A guide to literary stocking-fillers for everyone in your life Christmas is, I think we can all agree, a complete nightmare. It may be more blessed to give than to receive, but when it comes to scarves, biscuits in fancy boxes, soaps and scented candles, it is cursed both to give and to receive. So why not do your bit for the literacy crisis and give books instead? For less than the price of a scented candle, you can permanently and pleasurably rewire the brain of a loved one. Stuck with what to choose, though? We have you covered. Plan carefully with this selection of recent books to suit every taste, and you can be in and out of your local independent bookshop in less than half an hour. For the gardener in the family , try Ben Dark’s Green Kingdom: The Family History of Plants . Ever wondered how that delphinium got there? Dark goes back 464m years to tell you. The sort of book that would give Swamp Thing a misty twinkle in his eye, or stalk, or whatever it is he has. Ben Dark would probably know. Continue reading...",
+              "title": "Need a last-minute Christmas present? The best books to give every type of reader",
+              "url": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader",
+              "published_at": "2026-12-20T20:00:09+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "衛報整理耶誕送禮指南，建議送書取代圍巾、香氛蠟燭等禮物",
+              "source_id": "guardian_books",
+              "source_title": "Need a last-minute Christmas present? The best books to give every type of reader",
+              "source_url": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader",
+              "support_type": "direct"
+            },
+            {
+              "claim": "指南推薦班·達克新書《綠色王國：植物家族史》，追溯植物演化史達4.6億年",
+              "source_id": "guardian_books",
+              "source_title": "Need a last-minute Christmas present? The best books to give every type of reader",
+              "source_url": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 30,
+          "sub_beat": "文學",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; arts_major_award_or_institution"
+        },
+        {
+          "event_id": "daily_20261221_evt_149",
+          "headline": "影星珍妮芙·布約爾辭世",
+          "context": "加拿大女星珍妮芙·布約爾（Geneviève Bujold）過世，享耆壽84歲。她曾以《安妮的一千日》中安·博林一角入圍奧斯卡，也演過《紅心國王》跟柯能堡（David Cronenberg）執導的《雙生兄弟》。",
+          "beat": "ARTS",
+          "thread_text": "🧵 1/N\n📌 八大藝術\n\n影星珍妮芙·布約爾辭世\n\n加拿大女星珍妮芙·布約爾（Geneviève Bujold）過世，享耆壽84歲。她曾以《安妮的一千日》中安·博林一角入圍奧斯卡，也演過《紅心國王》跟柯能堡（David Cronenberg）執導的《雙生兄弟》。\n\n—— 本則來自 The New York Times，2026 年 12 月 21 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "加拿大女星珍妮芙·布約爾（Geneviève Bujold）過世，享耆壽84歲。她曾以《安妮的一千日》中安·博林一角入圍奧斯卡，也演過《紅心國王》跟柯能堡（David Cronenberg）執導的《雙生兄弟》。\n\n本則整理自 The New York Times 於 2026 年 12 月 21 日發佈的報導。",
+          "voice_text": "加拿大女星珍妮芙·布約爾過世了，享耆壽84歲。她以《安妮的一千日》裡演安·博林一角，入圍過奧斯卡。她也演過《紅心國王》，還有柯能堡執導的《雙生兄弟》。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 八大藝術\n\n影星珍妮芙·布約爾辭世\n\n加拿大女星珍妮芙·布約爾（Geneviève Bujold）過世，享耆壽84歲。她曾以《安妮的一千日》中安·博林一角入圍奧斯卡，也演過《紅心國王》跟柯能堡（David Cronenberg）執導的《雙生兄弟》。\n\n—— 本則來自 The New York Times，2026 年 12 月 21 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "加拿大女星珍妮芙·布約爾（Geneviève Bujold）過世，享耆壽84歲。她曾以《安妮的一千日》中安·博林一角入圍奧斯卡，也演過《紅心國王》跟柯能堡（David Cronenberg）執導的《雙生兄弟》。\n\n本則整理自 The New York Times 於 2026 年 12 月 21 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "加拿大女星珍妮芙·布約爾過世了，享耆壽84歲。她以《安妮的一千日》裡演安·博林一角，入圍過奧斯卡。她也演過《紅心國王》，還有柯能堡執導的《雙生兄弟》。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "nyt_arts",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”",
+              "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+              "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+              "published_at": "2026-12-21T02:45:50+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "加拿大女星珍妮芙·布約爾過世，享耆壽84歲",
+              "source_id": "nyt_arts",
+              "source_title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+              "source_url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+              "support_type": "direct"
+            },
+            {
+              "claim": "她曾以《安妮的一千日》中安·博林一角入圍奧斯卡，也演出《紅心國王》與柯能堡執導的《雙生兄弟》",
+              "source_id": "nyt_arts",
+              "source_title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+              "source_url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 23,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2; arts_major_award_or_institution"
+        },
+        {
+          "event_id": "daily_20261221_evt_036",
+          "headline": "哈利梅根耶誕卡掀議論",
+          "context": "英國薩塞克斯公爵夫婦哈利與梅根，這幾天發出年度耶誕卡，照片是夫妻倆跟兩個孩子站在一棟英式鄉村宅邸的窗邊。但英國媒體反應不太給面子——有報導注意到，他們把「Happy Holidays」這種「美式用語」換掉，6年來首度改用傳統英式問候語；也有專欄作家質疑，這整張卡是不是太刻意「演」了。",
+          "beat": "ARTS",
+          "thread_text": "🧵 1/N\n📌 八大藝術\n\n哈利梅根耶誕卡掀議論\n\n英國薩塞克斯公爵夫婦哈利與梅根，這幾天發出年度耶誕卡，照片是夫妻倆跟兩個孩子站在一棟英式鄉村宅邸的窗邊。《每日電訊報》注意到，他們把「Happy Holidays」這種「美式用語」換掉，6年來首度改用傳統英式問候語；《泰晤士報》一名專欄作家則質疑，這整張卡是不是太刻意「演」了。\n\n—— 本則來自 The Guardian，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "英國薩塞克斯公爵夫婦哈利與梅根，這幾天發出年度耶誕卡，照片是夫妻倆跟兩個孩子站在一棟英式鄉村宅邸的窗邊。《每日電訊報》注意到，他們把「Happy Holidays」這種「美式用語」換掉，6年來首度改用傳統英式問候語；《泰晤士報》一名專欄作家則質疑，這整張卡是不是太刻意「演」了。\n\n本則整理自 The Guardian 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "英國哈利王子跟梅根，發出了年度耶誕卡。照片是夫妻倆跟兩個孩子，站在一棟英式鄉村宅邸的窗邊。有媒體注意到，兩人把常用的美式耶誕問候語換掉了。這是6年來，兩人首度改用傳統英式問候語。也有專欄作家質疑，這張卡是不是刻意演出來的。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 八大藝術\n\n哈利梅根耶誕卡掀議論\n\n英國薩塞克斯公爵夫婦哈利與梅根，這幾天發出年度耶誕卡，照片是夫妻倆跟兩個孩子站在一棟英式鄉村宅邸的窗邊。《每日電訊報》注意到，他們把「Happy Holidays」這種「美式用語」換掉，6年來首度改用傳統英式問候語；《泰晤士報》一名專欄作家則質疑，這整張卡是不是太刻意「演」了。\n\n—— 本則來自 The Guardian，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國薩塞克斯公爵夫婦哈利與梅根，這幾天發出年度耶誕卡，照片是夫妻倆跟兩個孩子站在一棟英式鄉村宅邸的窗邊。《每日電訊報》注意到，他們把「Happy Holidays」這種「美式用語」換掉，6年來首度改用傳統英式問候語；《泰晤士報》一名專欄作家則質疑，這整張卡是不是太刻意「演」了。\n\n本則整理自 The Guardian 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "英國哈利王子跟梅根，發出了年度耶誕卡。照片是夫妻倆跟兩個孩子，站在一棟英式鄉村宅邸的窗邊。有媒體注意到，兩人把常用的美式耶誕問候語換掉了。這是6年來，兩人首度改用傳統英式問候語。也有專欄作家質疑，這張卡是不是刻意演出來的。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_art_design",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "From Henry Cole’s travails with temperance campaigners back in 1843 to Harry and Meghan in 2026, sending a Christmas card has long had its pitfalls So much for goodwill to all people. When the Duke and Duchess of Sussex released their annual Christmas card earlier this week, a photograph of the smiling couple and their two children at the window of what looks like an English country house, they might have expected their greeting to be met with a bit of seasonal good cheer. In Harry and Meghan’s world no detail goes unscrutinised, however, and much of the immediate response was either sniffy or sour. The Daily Telegraph noted that the couple, now living in the UK, had ditched the “American slang” of “Happy Holidays” and “returned to a traditional British greeting for the first time in six years”. A columnist in the Times wondered “if the whole thing is fake”, and if they had chosen to include a broken radiator panel to “seem more relatable”. Continue reading...",
+              "title": "Have yourself a carefully curated Christmas card: why high-profile mailouts are a festive minefield",
+              "url": "https://www.theguardian.com/news/2026/dec/20/christmas-cards-mailouts-festive",
+              "published_at": "2026-12-20T14:01:00+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "哈利與梅根發出年度耶誕卡，照片是夫妻倆與兩個孩子在英式鄉村宅邸窗邊",
+              "source_id": "guardian_art_design",
+              "source_title": "Have yourself a carefully curated Christmas card: why high-profile mailouts are a festive minefield",
+              "source_url": "https://www.theguardian.com/news/2026/dec/20/christmas-cards-mailouts-festive",
+              "support_type": "direct"
+            },
+            {
+              "claim": "《每日電訊報》指出，兩人6年來首度捨棄「Happy Holidays」改用傳統英式問候語",
+              "source_id": "guardian_art_design",
+              "source_title": "Have yourself a carefully curated Christmas card: why high-profile mailouts are a festive minefield",
+              "source_url": "https://www.theguardian.com/news/2026/dec/20/christmas-cards-mailouts-festive",
+              "support_type": "direct"
+            },
+            {
+              "claim": "《泰晤士報》一名專欄作家質疑耶誕卡是否刻意營造",
+              "source_id": "guardian_art_design",
+              "source_title": "Have yourself a carefully curated Christmas card: why high-profile mailouts are a festive minefield",
+              "source_url": "https://www.theguardian.com/news/2026/dec/20/christmas-cards-mailouts-festive",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "sub_beat": "視覺藝術",
+          "single_source_warning": true,
+          "opinion_level": "light_context",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261221_evt_051",
+          "headline": "聖誕金曲歌手聊私房歌單",
+          "context": "英國歌手夏金·史蒂文斯（Shakin' Stevens）就是那首耶誕金曲《Merry Christmas Everyone》的原唱。他在專訪裡聊起最愛的歌單，第一首愛上的歌是The Animals的《House of the Rising Sun》，不只是主唱Eric Burdon的嗓音，故事情節根本就像他父母的人生翻版，後來他還因此寫了一首叫《May》的歌，紀念母親。",
+          "beat": "ARTS",
+          "thread_text": "🧵 1/N\n📌 八大藝術\n\n聖誕金曲歌手聊私房歌單\n\n英國歌手夏金·史蒂文斯（Shakin' Stevens）就是耶誕金曲《Merry Christmas Everyone》的原唱。他接受專訪聊起私房歌單，第一首愛上的歌是The Animals的《House of the Rising Sun》，不只是主唱Eric Burdon的嗓音動人，歌詞故事更像他父母人生的翻版，後來他還寫了一首叫《May》的歌紀念母親。他在卡地夫一棟三房的房子裡，跟另外10個手足一起長大，家裡最常放的是貓王《Heartbreak Hotel》。\n\n—— 本則來自 The Guardian，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "英國歌手夏金·史蒂文斯（Shakin' Stevens）就是耶誕金曲《Merry Christmas Everyone》的原唱。他接受專訪聊起私房歌單，第一首愛上的歌是The Animals的《House of the Rising Sun》，不只是主唱Eric Burdon的嗓音動人，歌詞故事更像他父母人生的翻版，後來他還寫了一首叫《May》的歌紀念母親。他在卡地夫一棟三房的房子裡，跟另外10個手足一起長大，家裡最常放的是貓王《Heartbreak Hotel》。\n\n本則整理自 The Guardian 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "耶誕金曲原唱夏金·史蒂文斯，最近聊起了私房歌單。他說，第一首愛上的歌來自The Animals。那首歌叫《House of the Rising Sun》。不只是主唱嗓音動人，歌詞故事更像他父母人生的翻版。後來他寫了一首歌紀念母親，叫《May》。他在卡地夫一棟三房的房子長大，家裡還有10個兄弟姊妹。家裡最常放的歌，是貓王的《Heartbreak Hotel》。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 八大藝術\n\n聖誕金曲歌手聊私房歌單\n\n英國歌手夏金·史蒂文斯（Shakin' Stevens）就是耶誕金曲《Merry Christmas Everyone》的原唱。他接受專訪聊起私房歌單，第一首愛上的歌是The Animals的《House of the Rising Sun》，不只是主唱Eric Burdon的嗓音動人，歌詞故事更像他父母人生的翻版，後來他還寫了一首叫《May》的歌紀念母親。他在卡地夫一棟三房的房子裡，跟另外10個手足一起長大，家裡最常放的是貓王《Heartbreak Hotel》。",
+                "—— 本則來自 The Guardian，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國歌手夏金·史蒂文斯（Shakin' Stevens）就是耶誕金曲《Merry Christmas Everyone》的原唱。他接受專訪聊起私房歌單，第一首愛上的歌是The Animals的《House of the Rising Sun》，不只是主唱Eric Burdon的嗓音動人，歌詞故事更像他父母人生的翻版，後來他還寫了一首叫《May》的歌紀念母親。他在卡地夫一棟三房的房子裡，跟另外10個手足一起長大，家裡最常放的是貓王《Heartbreak Hotel》。\n\n本則整理自 The Guardian 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "耶誕金曲原唱夏金·史蒂文斯，最近聊起了私房歌單。他說，第一首愛上的歌來自The Animals。那首歌叫《House of the Rising Sun》。不只是主唱嗓音動人，歌詞故事更像他父母人生的翻版。後來他寫了一首歌紀念母親，叫《May》。他在卡地夫一棟三房的房子長大，家裡還有10個兄弟姊妹。家裡最常放的歌，是貓王的《Heartbreak Hotel》。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_music",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "The Merry Christmas Everyone hitmaker busts out the Stones at parties and is moved to tears by Tina Turner, but which folk song mirrors his parents’ lives? The first song I fell in love with House of the Rising Sun by the Animals. It wasn’t just Eric Burdon’s powerful vocals that got me – it was also the story, which I later realised was almost a mirror image of my parents’ lives together. Years later, that led me to write a song called May about my mother. The first single I bought I grew up in a modest three-bedroom house in Cardiff with 10 siblings. There was no room to call your own, and you couldn’t help being infected by each other’s musical tastes. There’s a 25-year gap between the eldest and the youngest – me – so nobody ever really knew who owned what. We all shared what I call a music co-operative. I remember Heartbreak Hotel by Elvis Presley being a family favourite. When I started buying my own singles, my go-to shop was Spillers, in Cardiff, the oldest record shop in the world. Continue reading...",
+              "title": "‘The song I want at my funeral? I’ll make my mind up on the day’: Shakin’ Stevens’ honest playlist",
+              "url": "https://www.theguardian.com/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan",
+              "published_at": "2026-12-20T17:00:01+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "夏金·史蒂文斯是耶誕金曲《Merry Christmas Everyone》原唱，他第一首愛上的歌是The Animals的《House of the Rising Sun》",
+              "source_id": "guardian_music",
+              "source_title": "‘The song I want at my funeral? I’ll make my mind up on the day’: Shakin’ Stevens’ honest playlist",
+              "source_url": "https://www.theguardian.com/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan",
+              "support_type": "direct"
+            },
+            {
+              "claim": "他後來寫了一首叫《May》的歌紀念母親",
+              "source_id": "guardian_music",
+              "source_title": "‘The song I want at my funeral? I’ll make my mind up on the day’: Shakin’ Stevens’ honest playlist",
+              "source_url": "https://www.theguardian.com/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan",
+              "support_type": "direct"
+            },
+            {
+              "claim": "他在卡地夫一棟三房房子長大，家裡還有10個兄弟姊妹，最愛放貓王的《Heartbreak Hotel》",
+              "source_id": "guardian_music",
+              "source_title": "‘The song I want at my funeral? I’ll make my mind up on the day’: Shakin’ Stevens’ honest playlist",
+              "source_url": "https://www.theguardian.com/music/2026/dec/20/shakin-stevens-honest-playlist-interview-ray-charles-rolling-stones-dylan",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "sub_beat": "音樂",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "AI",
+      "title": "AI 新知",
+      "emoji": "🤖",
+      "items": [
+        {
+          "event_id": "daily_20261221_evt_014",
+          "headline": "南韓補教師涉AI作弊後死亡",
+          "context": "南韓一名補教老師李鎮宇（Lee Jin-woo）去世，他傑出的考試成績曾經引發是否使用AI作弊的質疑。這起事件也讓外界重新關注，升學考試對南韓年輕人未來的影響有多大。",
+          "beat": "AI",
+          "thread_text": "🧵 1/N\n📌 AI 新知\n\n南韓補教師涉AI作弊後死亡\n\n南韓一名補教老師李鎮宇（Lee Jin-woo）去世，他傑出的考試成績曾經引發是否使用AI作弊的質疑。這起事件也讓外界重新關注，升學考試對南韓年輕人未來的影響有多大。\n\n—— 本則來自 BBC，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "南韓一名補教老師李鎮宇（Lee Jin-woo）去世，他傑出的考試成績曾經引發是否使用AI作弊的質疑。這起事件也讓外界重新關注，升學考試對南韓年輕人未來的影響有多大。\n\n本則整理自 BBC 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "南韓一名補教老師過世了，他叫李鎮宇。他的考試成績好到讓人懷疑是不是用AI作弊。這件事也讓外界重新關注，升學考試到底能決定南韓年輕人多少未來。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 AI 新知\n\n南韓補教師涉AI作弊後死亡\n\n南韓一名補教老師李鎮宇（Lee Jin-woo）去世，他傑出的考試成績曾經引發是否使用AI作弊的質疑。這起事件也讓外界重新關注，升學考試對南韓年輕人未來的影響有多大。\n\n—— 本則來自 BBC，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "南韓一名補教老師李鎮宇（Lee Jin-woo）去世，他傑出的考試成績曾經引發是否使用AI作弊的質疑。這起事件也讓外界重新關注，升學考試對南韓年輕人未來的影響有多大。\n\n本則整理自 BBC 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "南韓一名補教老師過世了，他叫李鎮宇。他的考試成績好到讓人懷疑是不是用AI作弊。這件事也讓外界重新關注，升學考試到底能決定南韓年輕人多少未來。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_technology",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+              "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+              "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-20T07:05:29+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "南韓補教老師李鎮宇去世，他的優異考試成績引發AI作弊疑慮",
+              "source_id": "bbc_technology",
+              "source_title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+              "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "這起事件讓外界重新關注，升學考試對南韓年輕人未來的影響有多大",
+              "source_id": "bbc_technology",
+              "source_title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+              "source_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+              "support_type": "background"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261221_evt_004",
+          "headline": "Anthropic限制研究掀爭議",
+          "context": "Anthropic對外表示，將限制部分AI研究的開放程度，理由是安全考量。但外界也有聲音質疑，這麼做究竟是為了安全，還是想藉機卡住競爭對手。Anthropic自己也坦言：「我們預期這個做法不會受歡迎。」",
+          "beat": "AI",
+          "thread_text": "🧵 1/N\n📌 AI 新知\n\nAnthropic限制研究掀爭議\n\nAnthropic表示，將限制部分AI研究的開放程度，理由是安全考量。但外界也有聲音質疑，這麼做究竟是為了安全，還是想藉機卡住競爭對手。Anthropic自己也坦言：「我們預期這個做法不會受歡迎。」\n\n—— 本則來自 TechCrunch，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "Anthropic表示，將限制部分AI研究的開放程度，理由是安全考量。但外界也有聲音質疑，這麼做究竟是為了安全，還是想藉機卡住競爭對手。Anthropic自己也坦言：「我們預期這個做法不會受歡迎。」\n\n本則整理自 TechCrunch 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "Anthropic打算限制部分AI研究的開放程度。理由是安全考量。但外界也有人質疑，這樣做到底是為了安全，還是想順便卡住競爭對手。公司自己也說，預期這個做法不會受歡迎。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 AI 新知\n\nAnthropic限制研究掀爭議\n\nAnthropic表示，將限制部分AI研究的開放程度，理由是安全考量。但外界也有聲音質疑，這麼做究竟是為了安全，還是想藉機卡住競爭對手。Anthropic自己也坦言：「我們預期這個做法不會受歡迎。」\n\n—— 本則來自 TechCrunch，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "Anthropic表示，將限制部分AI研究的開放程度，理由是安全考量。但外界也有聲音質疑，這麼做究竟是為了安全，還是想藉機卡住競爭對手。Anthropic自己也坦言：「我們預期這個做法不會受歡迎。」\n\n本則整理自 TechCrunch 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "Anthropic打算限制部分AI研究的開放程度。理由是安全考量。但外界也有人質疑，這樣做到底是為了安全，還是想順便卡住競爭對手。公司自己也說，預期這個做法不會受歡迎。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+              "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+              "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+              "published_at": "2026-12-20T04:05:57+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "Anthropic表示將限制部分AI研究的開放程度，理由是安全考量，並說「我們預期這個做法不會受歡迎」",
+              "source_id": "techcrunch_ai",
+              "source_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+              "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+              "support_type": "direct"
+            },
+            {
+              "claim": "外界質疑這個限制究竟是為了安全還是為了削弱競爭對手",
+              "source_id": "techcrunch_ai",
+              "source_title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+              "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+              "support_type": "indirect"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "light_context",
+          "selection_reason": "source_tier_2"
+        },
+        {
+          "event_id": "daily_20261221_evt_066",
+          "headline": "OpenAI新代理人Skydive試玩",
+          "context": "Wired記者試用了OpenAI的桌面代理人Skydive，直接放到自己的iPhone上跑。這套AI不只會玩Candy Crush、幫忙回TikTok私訊，還真的去殺價買了一雙馬汀靴，幫他省下20美元。記者形容，它的速度快到自己幾乎跟不上。",
+          "beat": "AI",
+          "thread_text": "🧵 1/N\n📌 AI 新知\n\nOpenAI新代理人Skydive試玩\n\nWired記者試用了OpenAI的桌面代理人Skydive，直接放到自己的iPhone上跑。這套AI不只會玩Candy Crush、幫忙回TikTok私訊，還真的去殺價買了一雙馬汀靴，幫他省下20美元。記者形容，它的速度快到自己幾乎跟不上。\n\n—— 本則來自 Wired，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "Wired記者試用了OpenAI的桌面代理人Skydive，直接放到自己的iPhone上跑。這套AI不只會玩Candy Crush、幫忙回TikTok私訊，還真的去殺價買了一雙馬汀靴，幫他省下20美元。記者形容，它的速度快到自己幾乎跟不上。\n\n本則整理自 Wired 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "OpenAI推出了一個叫Skydive的桌面代理人。有記者直接把它放到自己的iPhone上測試。這套AI不只會玩Candy Crush，還會幫忙回TikTok私訊。它甚至去殺價買了一雙馬汀靴，幫記者省下20美元。記者說，它的速度快到自己幾乎跟不上。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 AI 新知\n\nOpenAI新代理人Skydive試玩\n\nWired記者試用了OpenAI的桌面代理人Skydive，直接放到自己的iPhone上跑。這套AI不只會玩Candy Crush、幫忙回TikTok私訊，還真的去殺價買了一雙馬汀靴，幫他省下20美元。記者形容，它的速度快到自己幾乎跟不上。\n\n—— 本則來自 Wired，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "Wired記者試用了OpenAI的桌面代理人Skydive，直接放到自己的iPhone上跑。這套AI不只會玩Candy Crush、幫忙回TikTok私訊，還真的去殺價買了一雙馬汀靴，幫他省下20美元。記者形容，它的速度快到自己幾乎跟不上。\n\n本則整理自 Wired 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "OpenAI推出了一個叫Skydive的桌面代理人。有記者直接把它放到自己的iPhone上測試。這套AI不只會玩Candy Crush，還會幫忙回TikTok私訊。它甚至去殺價買了一雙馬汀靴，幫記者省下20美元。記者說，它的速度快到自己幾乎跟不上。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "wired_ai",
+              "name": "Wired",
+              "publisher": "Wired",
+              "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+              "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+              "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+              "published_at": "2026-12-20T18:30:00+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "Wired記者在iPhone上測試OpenAI的桌面代理人Skydive，它會玩Candy Crush、回TikTok私訊",
+              "source_id": "wired_ai",
+              "source_title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+              "source_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+              "support_type": "direct"
+            },
+            {
+              "claim": "Skydive替記者殺價買馬汀靴，省下20美元",
+              "source_id": "wired_ai",
+              "source_title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+              "source_url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        },
+        {
+          "event_id": "daily_20261221_evt_005",
+          "headline": "FAA內部爆料AI系統惹亂",
+          "context": "美國聯邦航空總署（FAA）一名空中管制員出面爆料，說一套叫SMART的AI系統上線太倉促，讓同事們「既困惑又沮喪」。",
+          "beat": "AI",
+          "thread_text": "🧵 1/N\n📌 AI 新知\n\nFAA內部爆料AI系統惹亂\n\n美國聯邦航空總署（FAA）一名空中管制員出面爆料，說一套叫SMART的AI系統上線太倉促，讓同事們「既困惑又沮喪」。\n\n—— 本則來自 TechCrunch，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "美國聯邦航空總署（FAA）一名空中管制員出面爆料，說一套叫SMART的AI系統上線太倉促，讓同事們「既困惑又沮喪」。\n\n本則整理自 TechCrunch 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "美國聯邦航空總署的一名管制員出面爆料了。他說，一套叫SMART的AI系統上線太倉促，讓同事們「既困惑又沮喪」。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 AI 新知\n\nFAA內部爆料AI系統惹亂\n\n美國聯邦航空總署（FAA）一名空中管制員出面爆料，說一套叫SMART的AI系統上線太倉促，讓同事們「既困惑又沮喪」。\n\n—— 本則來自 TechCrunch，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美國聯邦航空總署（FAA）一名空中管制員出面爆料，說一套叫SMART的AI系統上線太倉促，讓同事們「既困惑又沮喪」。\n\n本則整理自 TechCrunch 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "美國聯邦航空總署的一名管制員出面爆料了。他說，一套叫SMART的AI系統上線太倉促，讓同事們「既困惑又沮喪」。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+              "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+              "published_at": "2026-12-20T04:43:28+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "FAA一名空中管制員爆料，SMART系統的「倉促整合」讓同事們「既困惑又沮喪」",
+              "source_id": "techcrunch_ai",
+              "source_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+              "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        }
+      ]
+    },
+    {
+      "beat": "ECON",
+      "title": "全球經濟趨勢",
+      "emoji": "📊",
+      "items": [
+        {
+          "event_id": "daily_20261221_evt_048",
+          "headline": "伊朗國會通過新任石油部長",
+          "context": "伊朗國會投票通過，由哈米德·博瓦德（Hamid Bovard）出任新任石油部長。",
+          "beat": "ECON",
+          "thread_text": "🧵 1/N\n📌 全球經濟趨勢\n\n伊朗國會通過新任石油部長\n\n伊朗國會投票通過，由哈米德·博瓦德（Hamid Bovard）出任新任石油部長。\n\n—— 本則來自 Reuters，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "伊朗國會投票通過，由哈米德·博瓦德（Hamid Bovard）出任新任石油部長。\n\n本則整理自 Reuters 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "伊朗國會通過了新任石油部長人選，他是哈米德·博瓦德。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 全球經濟趨勢\n\n伊朗國會通過新任石油部長\n\n伊朗國會投票通過，由哈米德·博瓦德（Hamid Bovard）出任新任石油部長。\n\n—— 本則來自 Reuters，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "伊朗國會投票通過，由哈米德·博瓦德（Hamid Bovard）出任新任石油部長。\n\n本則整理自 Reuters 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "伊朗國會通過了新任石油部長人選，他是哈米德·博瓦德。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_business_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Iran's parliament approves Hamid Bovard as oil minister Reuters",
+              "title": "Iran's parliament approves Hamid Bovard as oil minister - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWxSTTZXWjJkcER5ajhqMl80eUhlcV9vWHNvUVNaM3gzeDRDMEVPZk1MZ0FVaVdENDZVMnVLaUNNNGd1LURCYmlkQ2J2aUIzRTBsb3NKdllzWlY5QkVEWGRjbk1TaXFJR2o5VzVzc1ZLd3djYUkwNkZCSWRPS2lMMTYwb1NKSEUxU1hEdVRDdERHeERzM2dDbmVzSHgtVjRoU3hnZzln?oc=5",
+              "published_at": "2026-12-20T16:41:44+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "伊朗國會通過哈米德·博瓦德出任石油部長",
+              "source_id": "reuters_business_google_news",
+              "source_title": "Iran's parliament approves Hamid Bovard as oil minister - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWxSTTZXWjJkcER5ajhqMl80eUhlcV9vWHNvUVNaM3gzeDRDMEVPZk1MZ0FVaVdENDZVMnVLaUNNNGd1LURCYmlkQ2J2aUIzRTBsb3NKdllzWlY5QkVEWGRjbk1TaXFJR2o5VzVzc1ZLd3djYUkwNkZCSWRPS2lMMTYwb1NKSEUxU1hEdVRDdERHeERzM2dDbmVzSHgtVjRoU3hnZzln?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261221_evt_112",
+          "headline": "巴斯拉港油輪遭無人機襲",
+          "context": "消息人士說，伊拉克巴斯拉港有兩艘油輪遭到無人機攻擊。",
+          "beat": "ECON",
+          "thread_text": "🧵 1/N\n📌 全球經濟趨勢\n\n巴斯拉港油輪遭無人機襲\n\n消息人士說，伊拉克巴斯拉港有兩艘油輪遭到無人機攻擊。\n\n—— 本則來自 Reuters，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "消息人士說，伊拉克巴斯拉港有兩艘油輪遭到無人機攻擊。\n\n本則整理自 Reuters 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "伊拉克巴斯拉港傳出兩艘油輪遭到無人機攻擊，消息來自知情人士。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 全球經濟趨勢\n\n巴斯拉港油輪遭無人機襲\n\n消息人士說，伊拉克巴斯拉港有兩艘油輪遭到無人機攻擊。\n\n—— 本則來自 Reuters，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "消息人士說，伊拉克巴斯拉港有兩艘油輪遭到無人機攻擊。\n\n本則整理自 Reuters 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "伊拉克巴斯拉港傳出兩艘油輪遭到無人機攻擊，消息來自知情人士。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Two oil tankers struck by drone at Iraq's Basra ports, say sources Reuters",
+              "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+              "published_at": "2026-12-20T23:02:52+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "知情人士說，伊拉克巴斯拉港兩艘油輪遭無人機攻擊",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261221_evt_157",
+          "headline": "川普委內瑞拉石油交易入袋",
+          "context": "美國總統川普跟一位委內瑞拉億萬富豪談成一筆不太尋常的交易，讓他離長期以來想掌控外國石油的目標，又近了一步。",
+          "beat": "ECON",
+          "thread_text": "🧵 1/N\n📌 全球經濟趨勢\n\n川普委內瑞拉石油交易入袋\n\n美國總統川普跟一位委內瑞拉億萬富豪談成一筆不太尋常的交易，讓他離長期以來想掌控外國石油的目標，又近了一步。\n\n—— 本則來自 The New York Times，2026 年 12 月 21 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "美國總統川普跟一位委內瑞拉億萬富豪談成一筆不太尋常的交易，讓他離長期以來想掌控外國石油的目標，又近了一步。\n\n本則整理自 The New York Times 於 2026 年 12 月 21 日發佈的報導。",
+          "voice_text": "委內瑞拉跟美國總統川普，談成了一筆不太尋常的石油交易。這筆交易讓川普往長期想掌控外國石油的目標，又近了一步。交易對象是一位委內瑞拉的億萬富豪。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 全球經濟趨勢\n\n川普委內瑞拉石油交易入袋\n\n美國總統川普跟一位委內瑞拉億萬富豪談成一筆不太尋常的交易，讓他離長期以來想掌控外國石油的目標，又近了一步。\n\n—— 本則來自 The New York Times，2026 年 12 月 21 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美國總統川普跟一位委內瑞拉億萬富豪談成一筆不太尋常的交易，讓他離長期以來想掌控外國石油的目標，又近了一步。\n\n本則整理自 The New York Times 於 2026 年 12 月 21 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "委內瑞拉跟美國總統川普，談成了一筆不太尋常的石油交易。這筆交易讓川普往長期想掌控外國石油的目標，又近了一步。交易對象是一位委內瑞拉的億萬富豪。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "nyt_business",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+              "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+              "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+              "published_at": "2026-12-21T04:59:44+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "川普與一位委內瑞拉億萬富豪談成不尋常的石油交易，讓他更接近掌控外國石油的目標",
+              "source_id": "nyt_business",
+              "source_title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+              "source_url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "light_context",
+          "selection_reason": "source_tier_2"
+        }
+      ]
+    },
+    {
+      "beat": "PTS_LOCAL",
+      "title": "公視在地新聞",
+      "emoji": "🇹🇼",
+      "items": [
+        {
+          "event_id": "daily_20261221_evt_025",
+          "headline": "台中2少年噴辣椒水惡整街友",
+          "context": "天氣冷，有些街友只能裹著棉被躲在涼亭取暖，卻被兩名少年拿來惡作劇。台中大里這兩名少年疑似為了衝網路流量，12月18日晚上拿了好幾罐辣椒水，朝街友的棉被跟衣物狂噴，還把過程拍成影片上傳。警方已經通知兩名少年跟拍攝者到案，依《社會秩序維護法》究辦。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "🧵 1/N\n📌 公視在地新聞\n\n台中2少年噴辣椒水惡整街友\n\n天氣冷，有些街友只能裹著棉被躲在涼亭取暖，卻被兩名少年拿來惡作劇。台中大里這兩名少年疑似為了衝網路流量，12月18日晚上拿了好幾罐辣椒水，朝街友的棉被跟衣物狂噴，還把過程拍成影片上傳。警方已經通知兩名少年跟拍攝者到案，依《社會秩序維護法》究辦。\n\n—— 本則來自 公視，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "天氣冷，有些街友只能裹著棉被躲在涼亭取暖，卻被兩名少年拿來惡作劇。台中大里這兩名少年疑似為了衝網路流量，12月18日晚上拿了好幾罐辣椒水，朝街友的棉被跟衣物狂噴，還把過程拍成影片上傳。警方已經通知兩名少年跟拍攝者到案，依《社會秩序維護法》究辦。\n\n本則整理自 公視 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "台中有兩名少年，拿辣椒水惡整街友，還被警方追查到案。天氣冷，有些街友只能裹著棉被躲在涼亭取暖。台中大里這兩名少年，疑似為了衝網路流量。12月18日晚上，他們拿了好幾罐辣椒水。朝街友的棉被跟衣物狂噴，還拍成影片上傳。警方已經通知兩名少年跟拍攝的人到案，依《社會秩序維護法》究辦。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 公視在地新聞\n\n台中2少年噴辣椒水惡整街友\n\n天氣冷，有些街友只能裹著棉被躲在涼亭取暖，卻被兩名少年拿來惡作劇。台中大里這兩名少年疑似為了衝網路流量，12月18日晚上拿了好幾罐辣椒水，朝街友的棉被跟衣物狂噴，還把過程拍成影片上傳。警方已經通知兩名少年跟拍攝者到案，依《社會秩序維護法》究辦。\n\n—— 本則來自 公視，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "天氣冷，有些街友只能裹著棉被躲在涼亭取暖，卻被兩名少年拿來惡作劇。台中大里這兩名少年疑似為了衝網路流量，12月18日晚上拿了好幾罐辣椒水，朝街友的棉被跟衣物狂噴，還把過程拍成影片上傳。警方已經通知兩名少年跟拍攝者到案，依《社會秩序維護法》究辦。\n\n本則整理自 公視 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "台中有兩名少年，拿辣椒水惡整街友，還被警方追查到案。天氣冷，有些街友只能裹著棉被躲在涼亭取暖。台中大里這兩名少年，疑似為了衝網路流量。12月18日晚上，他們拿了好幾罐辣椒水。朝街友的棉被跟衣物狂噴，還拍成影片上傳。警方已經通知兩名少年跟拍攝的人到案，依《社會秩序維護法》究辦。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "天氣冷颼颼，部分街友只能帶著棉被躲在涼亭避寒，沒想到卻成了少年惡作劇的對象。台中大里2名少年疑似為了博取網路流量，18日晚間持多罐辣椒水，朝街友棉被及衣物狂噴，甚至拍下影片PO網，警方火速通知少年及拍攝者到案，依《社維法》送辦。",
+              "title": "對街友棉被、衣物噴辣椒水 台中2少年遭警方追查到案",
+              "url": "https://news.pts.org.tw/article/840786",
+              "published_at": "2026-12-20T12:40:02+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "台中大里兩名少年疑似為衝流量，12月18日晚間以辣椒水噴灑街友棉被與衣物並拍片上傳",
+              "source_id": "pts_news",
+              "source_title": "對街友棉被、衣物噴辣椒水 台中2少年遭警方追查到案",
+              "source_url": "https://news.pts.org.tw/article/840786",
+              "support_type": "direct"
+            },
+            {
+              "claim": "警方已通知兩名少年與拍攝者到案，依《社會秩序維護法》究辦",
+              "source_id": "pts_news",
+              "source_title": "對街友棉被、衣物噴辣椒水 台中2少年遭警方追查到案",
+              "source_url": "https://news.pts.org.tw/article/840786",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261221_evt_023",
+          "headline": "公視節目入圍兒少優質評選",
+          "context": "台灣媒體觀察教育基金會連續舉辦26屆台灣兒童及少年優質節目評選，今年123件作品參賽，這次也新增學齡前獎。公視的《水果冰淇淋》等十多個節目這次都入圍了。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "🧵 1/N\n📌 公視在地新聞\n\n公視節目入圍兒少優質評選\n\n台灣媒體觀察教育基金會舉辦第26屆兒童及少年優質節目評選，今年有123件作品參賽，這次還新增學齡前獎。公視的《水果冰淇淋》等十多個節目，這次都入圍了。基金會說，不管傳播技術怎麼變，都要守住兒少的傳播權益。\n\n—— 本則來自 公視，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "台灣媒體觀察教育基金會舉辦第26屆兒童及少年優質節目評選，今年有123件作品參賽，這次還新增學齡前獎。公視的《水果冰淇淋》等十多個節目，這次都入圍了。基金會說，不管傳播技術怎麼變，都要守住兒少的傳播權益。\n\n本則整理自 公視 於 2026 年 12 月 20 日發佈的報導。",
+          "voice_text": "公視的節目，這次入圍了兒少優質節目評選。台灣媒體觀察教育基金會辦的這個評選，已經第26屆了。今年有123件作品參賽，還新增了學齡前獎。公視的《水果冰淇淋》等十多個節目，這次都入圍了。基金會說，不管傳播技術怎麼變，都要守住兒少的傳播權益。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🧵 1/N\n📌 公視在地新聞\n\n公視節目入圍兒少優質評選\n\n台灣媒體觀察教育基金會舉辦第26屆兒童及少年優質節目評選，今年有123件作品參賽，這次還新增學齡前獎。公視的《水果冰淇淋》等十多個節目，這次都入圍了。基金會說，不管傳播技術怎麼變，都要守住兒少的傳播權益。\n\n—— 本則來自 公視，2026 年 12 月 20 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "台灣媒體觀察教育基金會舉辦第26屆兒童及少年優質節目評選，今年有123件作品參賽，這次還新增學齡前獎。公視的《水果冰淇淋》等十多個節目，這次都入圍了。基金會說，不管傳播技術怎麼變，都要守住兒少的傳播權益。\n\n本則整理自 公視 於 2026 年 12 月 20 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "公視的節目，這次入圍了兒少優質節目評選。台灣媒體觀察教育基金會辦的這個評選，已經第26屆了。今年有123件作品參賽，還新增了學齡前獎。公視的《水果冰淇淋》等十多個節目，這次都入圍了。基金會說，不管傳播技術怎麼變，都要守住兒少的傳播權益。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "台灣媒體觀察教育基金會連續舉辦26屆台灣兒童及少年優質節目評選，今（2026）年123件作品參賽，這次也新增學齡前獎，持續邀請兒少參加，基金會希望不管傳播技術與環境如何演變，都要守護兒少傳播權益。",
+              "title": "第26屆兒少優質節目評選 公視水果冰淇淋等逾十節目入圍【涉己新聞】",
+              "url": "https://news.pts.org.tw/article/840762",
+              "published_at": "2026-12-20T11:28:24+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "台灣媒體觀察教育基金會舉辦第26屆兒童及少年優質節目評選，今年123件作品參賽，新增學齡前獎",
+              "source_id": "pts_news",
+              "source_title": "第26屆兒少優質節目評選 公視水果冰淇淋等逾十節目入圍【涉己新聞】",
+              "source_url": "https://news.pts.org.tw/article/840762",
+              "support_type": "direct"
+            },
+            {
+              "claim": "公視《水果冰淇淋》等十多個節目入圍這次評選",
+              "source_id": "pts_news",
+              "source_title": "第26屆兒少優質節目評選 公視水果冰淇淋等逾十節目入圍【涉己新聞】",
+              "source_url": "https://news.pts.org.tw/article/840762",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_feeds_checked": 27,
+    "total_feeds_failed": 0,
+    "total_feeds_failed_remote_blocked": 0,
+    "total_articles_fetched": 205,
+    "total_articles_after_filter": 198,
+    "total_events_merged": 157,
+    "total_events_selected": 18,
+    "tw_highlights_count": 2
+  },
+  "dropped_events": [
+    {
+      "event_id": "daily_20261221_evt_128",
+      "headline": "Booker Prize Winner M. John Harrison Isn’t Ready to Be Content",
+      "selection_score": -17,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261221_evt_013",
+      "headline": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files - Reuters",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261221_evt_072",
+      "headline": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush - Reuters",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261221_evt_133",
+      "headline": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261221_evt_106",
+      "headline": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says - Reuters",
+      "selection_score": 45,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_075",
+      "headline": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_091",
+      "headline": "Trump says report on election fraud, foreign interference submitted on time - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_011",
+      "headline": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_103",
+      "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_114",
+      "headline": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_130",
+      "headline": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_137",
+      "headline": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_154",
+      "headline": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_156",
+      "headline": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_003",
+      "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_007",
+      "headline": "Trump says he wants group probing alleged China interference to work longer - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_009",
+      "headline": "North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_010",
+      "headline": "Russian shelling kills two in Ukraine's Zaporizhzhia, governor says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_012",
+      "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_016",
+      "headline": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_017",
+      "headline": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_018",
+      "headline": "India coal mine disaster prompts review of private mining contract, safety audits - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_019",
+      "headline": "Australia’s Home Affairs hit by cyber attack on online services - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_020",
+      "headline": "Serbia seeks international help to investigate factory explosion",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_022",
+      "headline": "US strike on alleged drug boat in Caribbean kills four - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_024",
+      "headline": "法國7.3萬人上街抗議 巴黎多店家憂暴動重演提早打烊",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_026",
+      "headline": "納坦雅胡號召支持者反對新政府 以色列外長批公然煽風點火",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_027",
+      "headline": "板橋湳雅夜市周邊水管破裂 泥水不斷湧出、暫時交管",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_028",
+      "headline": "AI工具發展助長網路攻擊 政府網路服務網單月遭駭破億次",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_029",
+      "headline": "選前提花蓮縣民普發2萬 游淑貞：最快明年3月發放",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_030",
+      "headline": "美國會通過NASA授權法案 促擴大台美民用太空合作",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_031",
+      "headline": "民眾為觀賞大鵬灣煙火折樹枝 大鵬灣風管處：最高可罰3萬元",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_032",
+      "headline": "Three people survive strike on drug boat in Pacific, US military says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_033",
+      "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_039",
+      "headline": "日銀升息衝擊房貸族　民眾憂償還本金占比降",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_040",
+      "headline": "畢卡索展幾乎全假貨　跨國集團造假騙過主辦、比利時查扣逾5500件作品",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_043",
+      "headline": "台海安全攸關印度利益　陳牧民籲積極支持和平穩定",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_044",
+      "headline": "印尼市集展現耶誕歡樂氣氛　宗教自由仍面臨挑戰",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_046",
+      "headline": "Senate confirms Trump's CFPB choice Johnson and other nominees - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_047",
+      "headline": "一週大事／通過普發1萬先動支 央行升息半碼（2026.12.14-12.20）",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_049",
+      "headline": "自衛隊員慘死前曾被運進營區　醫務兵曾建議送醫",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_050",
+      "headline": "俄控烏克蘭展開新一波攻擊　克里米亞大橋交通再中斷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_052",
+      "headline": "英國推「準備好」強化社會韌性　官員坦言應做得更快更多",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_053",
+      "headline": "美軍證實在東太平洋打擊1艘販毒船　3名船員獲救",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_054",
+      "headline": "美國兵役登記新措施上路　役齡男性自動納入名冊",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_055",
+      "headline": "自衛隊員慘死案　日媒：暴露通報與危機管理缺失",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_065",
+      "headline": "India and Pakistan summon diplomats over border gunfire incident - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_067",
+      "headline": "陽明山設5條地下動物通道 鏡頭捕捉山羌低頭穿越畫面",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_068",
+      "headline": "Air India files police complaint against staff over theft of safety-critical plane parts - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_073",
+      "headline": "俠盜獵車手GTA 6遊戲內容涉暴力裸露與犯罪　伊朗禁發行販售",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_074",
+      "headline": "亞青射箭賽再傳捷報 複合弓U21男團逆轉印度奪金",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_076",
+      "headline": "入冬首波大陸冷氣團報到 合歡山松雪樓降雪",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_077",
+      "headline": "移工上街籲定期調薪、納勞基法 勞動部預計明年1月提修正案",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_078",
+      "headline": "北市試辦行人號誌輔助燈條 盼提升分段式穿越路口安全性",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_079",
+      "headline": "宜蘭頭城鷹架遭強風吹倒 壓毀10輛車、縣府裁罰勒令停工",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_080",
+      "headline": "彰化芳苑工業區火警 消防局出動21車、40人滅火",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_081",
+      "headline": "美副總統范斯出席青年活動 多次遭年輕保守派打斷演說",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_082",
+      "headline": "公務員下班、休假仍需處理公務 立院法制局建議修法保障離線權",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_083",
+      "headline": "北市公布第二波小內閣人事 延攬白營人士、盧市府班底",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_084",
+      "headline": "國泰世華證實遭外部攻擊 暫時關閉部分身分驗證功能",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_085",
+      "headline": "高雄增2例本土登革熱 曾在苓雅國民市場活動",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_088",
+      "headline": "Vandals daub paint on mural at Ukraine's Babyn Yar, site of mass Nazi killings - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_089",
+      "headline": "Cyberattack disrupts Libyan state websites - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_093",
+      "headline": "Families prepare for worst as India coal mine rescue enters final phase - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_097",
+      "headline": "教宗歡迎俄烏耶誕停火　籲實現持久和平",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_098",
+      "headline": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_099",
+      "headline": "Most Gulf stocks close higher, Saudi shares extend rebound - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_100",
+      "headline": "金融時報：OpenAI信用度面臨考驗　放款機構提更嚴苛條件",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_102",
+      "headline": "US Senate Republicans cap judge approvals race with Trump's appeals court nominee - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_104",
+      "headline": "美國防授權法案參院受阻　恐65年來首度無法過關",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_105",
+      "headline": "日媒：日方曾請求美國　安排高市早苗G20座位靠近習近平",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_107",
+      "headline": "川普稱選舉舞弊與外國介選報告準時提交　會適時解密",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_108",
+      "headline": "伊朗首都西部驚傳汽車爆炸　媒體形容為暗殺行動",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_109",
+      "headline": "路透：美保守派青年多支持再加強打擊移民　川普有後盾",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_110",
+      "headline": "One killed, three injured after Hezbollah rally in Beirut, security officials say - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_119",
+      "headline": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_120",
+      "headline": "Pakistan says four nationals killed in Iran - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_124",
+      "headline": "Tom Gauld on Scrooge – cartoon",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_132",
+      "headline": "Lula confirms Audo Faleiro as Brazil's next foreign minister - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_135",
+      "headline": "美參院通過晶片出口管制法案　眾院料於21日表決",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_136",
+      "headline": "Iraqi, Kurdish authorities strike international borders deal after tensions - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_138",
+      "headline": "US Senate sends college sports overhaul to Trump - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_143",
+      "headline": "Yemen's Houthis hit Saudi gas company with drone - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_144",
+      "headline": "German knives, English socks: 23 gifts beloved globally that Americans are missing out on",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_147",
+      "headline": "緩解天然氣短缺　伊朗宣布22日政府機關停擺一天",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_148",
+      "headline": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_152",
+      "headline": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_008",
+      "headline": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_037",
+      "headline": "TV tonight: Mary Bennet returns in a lovely Pride and Prejudice spin-off",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_045",
+      "headline": "Behind the scenes at Pinocchio panto in Edinburgh – in pictures",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_059",
+      "headline": "To Look Military Sharp, ‘A Few Good Men’ Called in Reinforcements",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_060",
+      "headline": "In These Comedian Documentaries, There’s a Price to Pay and It’s in Cash",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_061",
+      "headline": "Book Review: ‘The City Without Jews,’ by Douglas Smith",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_062",
+      "headline": "President Kennedy’s Crocodile Briefcase, a ‘Constant Companion,’ Is Back on the Auction Block",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_063",
+      "headline": "Two Sisters Built a Tap Dance Empire. Debbie Allen Showed Them The Way.",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_064",
+      "headline": "Paintings Almost Sold for $214 Are Said to Be Nazi-Looted Masterpieces",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_070",
+      "headline": "Warm, witty and wise … Lauren Laverne’s final Desert Island Discs was truly fitting",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_086",
+      "headline": "‘Olivia Colman had us round for Sunday lunch!’ Ella Bruccoleri on a breakout year and her world-conquering Jane Austen drama",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_092",
+      "headline": "The Riskiest TV Episode of the Year",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_094",
+      "headline": "SNL France gets off to tepid start with crying rappers, crepes and a cost of afterlife crisis",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_096",
+      "headline": "‘Fun’ to ‘abysmal’: viewers’ verdicts on the new Pride and Prejudice",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_113",
+      "headline": "Rohingya ‘held for ransom’ on uninhabited Thai island",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_116",
+      "headline": "Cuba warns against US invasion: Will Trump topple its communist government?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_117",
+      "headline": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_118",
+      "headline": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_121",
+      "headline": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_122",
+      "headline": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_123",
+      "headline": "Hidden In Plain Sight | True Crime Reports",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_125",
+      "headline": "Fourth baby dies from severe cold in Gaza",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_126",
+      "headline": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_129",
+      "headline": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_131",
+      "headline": "An Artful Portrait of the Bowery, Worth Every Dime",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_134",
+      "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_139",
+      "headline": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_140",
+      "headline": "SNL Recap: Timothée Chalamet Shares Candid Remarks About A.I. and Pete Davidson Cameos as Lutnick",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_141",
+      "headline": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_142",
+      "headline": "Chile suspends Anglo American copper mine after toxic river spill",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_145",
+      "headline": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_146",
+      "headline": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_150",
+      "headline": "Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_153",
+      "headline": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_155",
+      "headline": "Local New York governments sue Trump over Lake Ontario name change",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_001",
+      "headline": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_002",
+      "headline": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_006",
+      "headline": "Alkhalili Concrete house / Studio Hilal Zarzour",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_034",
+      "headline": "Batek Architekten adds carrot-pattern stucco and metallic cabinets in Berlin apartment renovation",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_035",
+      "headline": "AUGUST Bakery & Espresso Bar / anna podroužková architekti",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_038",
+      "headline": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_042",
+      "headline": "A Year of Climate Extremes: Designing for Resilience in 2026",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_056",
+      "headline": "Kreisler Frankfurt / Architektenkontor Faller + Krück works GmbH",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_057",
+      "headline": "The top 10 houses of 2026",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_069",
+      "headline": "IGArchitects stacks metal-clad boxes to create compact family home in Tokyo",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_095",
+      "headline": "Bossa Building / ARCHITECTS OFFICE",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_015",
+      "headline": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_058",
+      "headline": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_041",
+      "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "selection_score": -37,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_127",
+      "headline": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "selection_score": -37,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_151",
+      "headline": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "selection_score": -37,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261221_evt_115",
+      "headline": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "selection_score": -57,
+      "drop_reason": "beat_limit_reached"
+    }
+  ]
+}
