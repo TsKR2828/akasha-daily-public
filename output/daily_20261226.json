@@ -1,0 +1,1922 @@
+{
+  "reportId": "daily_20261226",
+  "date": "2026-12-26",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-26T05:24:27.500604+08:00",
+  "status": "ok",
+  "warnings": [],
+  "sections": [
+    {
+      "beat": "INTL",
+      "title": "國際大事",
+      "emoji": "🌍",
+      "items": [
+        {
+          "event_id": "daily_20261226_evt_046",
+          "headline": "南韓疑遭AI駭客外洩資料",
+          "context": "南韓傳出疑似由AI發動的駭客攻擊，外洩了86萬名入境旅客的資料，包括姓名、出生日期和護照資訊。當局目前正在調查這起大規模資料外洩事件。",
+          "beat": "INTL",
+          "thread_text": "南韓傳出疑似由AI發動的駭客攻擊，外洩了86萬名入境旅客的資料，包括姓名、出生日期和護照資訊。當局目前正在調查這起大規模資料外洩事件。\n\n—— 本則綜合 Reuters 與 Al Jazeera，2026 年 12 月 25 日、26 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "南韓傳出疑似由AI發動的駭客攻擊，外洩了86萬名入境旅客的資料，包括姓名、出生日期和護照資訊。當局目前正在調查這起大規模資料外洩事件。\n\n本則整理自 Reuters 與 Al Jazeera 於 2026 年 12 月 25 日、26 日發佈的報導。",
+          "voice_text": "南韓傳出疑似AI發動的駭客攻擊。這次外洩了86萬名入境旅客的資料。裡面包括姓名、出生日期和護照資訊。當局現在正在調查這起大規模外洩事件。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "南韓傳出疑似由AI發動的駭客攻擊，外洩了86萬名入境旅客的資料，包括姓名、出生日期和護照資訊。當局目前正在調查這起大規模資料外洩事件。\n\n—— 本則綜合 Reuters 與 Al Jazeera，2026 年 12 月 25 日、26 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "南韓傳出疑似由AI發動的駭客攻擊，外洩了86萬名入境旅客的資料，包括姓名、出生日期和護照資訊。當局目前正在調查這起大規模資料外洩事件。\n\n本則整理自 Reuters 與 Al Jazeera 於 2026 年 12 月 25 日、26 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "南韓傳出疑似AI發動的駭客攻擊。這次外洩了86萬名入境旅客的資料。裡面包括姓名、出生日期和護照資訊。當局現在正在調查這起大規模外洩事件。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "South Korea says suspected AI hack exposes data of 860,000 travellers Reuters",
+              "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+              "published_at": "2026-12-25T14:37:13+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
+              "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+              "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+              "published_at": "2026-12-26T00:09:27+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "南韓傳出疑似AI發動的駭客攻擊，外洩86萬名旅客資料",
+              "source_id": "reuters_world_google_news",
+              "source_title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "外洩資料包括旅客的姓名、出生日期和護照細節，當局正在調查",
+              "source_id": "aljazeera_all",
+              "source_title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+              "source_url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261226_evt_105",
+          "headline": "美國聖誕遇風暴交通大亂",
+          "context": "美國東北部遭冬季風暴侵襲，豪雨、降雪和強風打亂了聖誕假期行程。目前已有超過1800個航班延誤、360個航班取消，另外還有超過20萬戶家庭斷電。",
+          "beat": "INTL",
+          "thread_text": "美國東北部遭冬季風暴侵襲，豪雨、降雪和強風打亂了聖誕假期行程。目前已有超過1800個航班延誤、360個航班取消，另外還有超過20萬戶家庭斷電。\n\n—— 本則綜合 Al Jazeera 與 BBC，2026 年 12 月 25 日、26 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "美國東北部遭冬季風暴侵襲，豪雨、降雪和強風打亂了聖誕假期行程。目前已有超過1800個航班延誤、360個航班取消，另外還有超過20萬戶家庭斷電。\n\n本則整理自 Al Jazeera 與 BBC 於 2026 年 12 月 25 日、26 日發佈的報導。",
+          "voice_text": "美國東北部遇上冬季風暴，聖誕假期行程大亂。豪雨、降雪和強風一起來，目前已經有1800多個航班延誤。另外還有360個航班直接取消。超過20萬戶家庭，目前還在斷電中。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "美國東北部遭冬季風暴侵襲，豪雨、降雪和強風打亂了聖誕假期行程。目前已有超過1800個航班延誤、360個航班取消，另外還有超過20萬戶家庭斷電。\n\n—— 本則綜合 Al Jazeera 與 BBC，2026 年 12 月 25 日、26 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美國東北部遭冬季風暴侵襲，豪雨、降雪和強風打亂了聖誕假期行程。目前已有超過1800個航班延誤、360個航班取消，另外還有超過20萬戶家庭斷電。\n\n本則整理自 Al Jazeera 與 BBC 於 2026 年 12 月 25 日、26 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "美國東北部遇上冬季風暴，聖誕假期行程大亂。豪雨、降雪和強風一起來，目前已經有1800多個航班延誤。另外還有360個航班直接取消。超過20萬戶家庭，目前還在斷電中。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+              "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+              "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+              "published_at": "2026-12-25T20:38:55+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+              "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-26T01:30:13+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "冬季風暴帶來豪雨、降雪和強風，打亂美國聖誕假期行程，並造成航班延誤和道路淹水",
+              "source_id": "aljazeera_all",
+              "source_title": "Christmas travel disrupted as storms, floods hit US: What's the latest?",
+              "source_url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "美國東北部災情最重，超過1800個航班延誤、360個航班取消，逾20萬戶家庭斷電",
+              "source_id": "bbc_world",
+              "source_title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+              "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261226_evt_073",
+          "headline": "川普將簽署晶片禁令",
+          "context": "美國總統川普（Donald Trump）表示，他將簽署法案，限制中國取得先進運算晶片，不過法案保留了總統裁量權，由他決定哪些晶片可以賣給中國。北京則揚言會採取報復措施。",
+          "beat": "INTL",
+          "thread_text": "美國總統川普（Donald Trump）表示，他將簽署法案，限制中國取得先進運算晶片，不過法案保留了總統裁量權，由他決定哪些晶片可以賣給中國。北京則揚言會採取報復措施。\n\n—— 本則綜合 NPR 與 Reuters，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "美國總統川普（Donald Trump）表示，他將簽署法案，限制中國取得先進運算晶片，不過法案保留了總統裁量權，由他決定哪些晶片可以賣給中國。北京則揚言會採取報復措施。\n\n本則整理自 NPR 與 Reuters 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "美國總統川普說，他將簽署法案，限制中國取得先進運算晶片。不過這項法案保留了總統裁量權，由他決定哪些晶片可以賣給中國。北京那邊，則揚言要採取報復措施。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "美國總統川普（Donald Trump）表示，他將簽署法案，限制中國取得先進運算晶片，不過法案保留了總統裁量權，由他決定哪些晶片可以賣給中國。北京則揚言會採取報復措施。\n\n—— 本則綜合 NPR 與 Reuters，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美國總統川普（Donald Trump）表示，他將簽署法案，限制中國取得先進運算晶片，不過法案保留了總統裁量權，由他決定哪些晶片可以賣給中國。北京則揚言會採取報復措施。\n\n本則整理自 NPR 與 Reuters 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "美國總統川普說，他將簽署法案，限制中國取得先進運算晶片。不過這項法案保留了總統裁量權，由他決定哪些晶片可以賣給中國。北京那邊，則揚言要採取報復措施。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "npr_world",
+              "name": "NPR",
+              "publisher": "NPR",
+              "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+              "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+              "published_at": "2026-12-25T18:56:42+08:00"
+            },
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters",
+              "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+              "published_at": "2026-12-25T20:30:34+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "川普說他將簽署法案限制中國取得先進運算晶片，並保留總統裁量權決定哪些晶片可賣給中國",
+              "source_id": "npr_world",
+              "source_title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+              "source_url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+              "support_type": "direct"
+            },
+            {
+              "claim": "川普將簽署限制中國取得AI晶片的法案，北京揚言報復",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261226_evt_087",
+          "headline": "教宗聖誕文告掛念戰亂兒童",
+          "context": "教宗良十四世（Pope Leo XIV）在聖誕文告中，呼籲全世界良知覺醒。他特別提到，烏克蘭、加薩和蘇丹的兒童正身處黑暗與寒冷之中，也提到孤獨者和無家可歸者承受的苦難。他還點名AI帶來的威脅，以及人們一心追逐利潤與成功、卻不懂得共同建設的問題。",
+          "beat": "INTL",
+          "thread_text": "教宗良十四世（Pope Leo XIV）在聖誕文告中，呼籲全世界良知覺醒。他特別提到，烏克蘭、加薩和蘇丹的兒童正身處黑暗與寒冷之中，也提到孤獨者和無家可歸者承受的苦難。他還點名AI帶來的威脅，以及人們一心追逐利潤與成功、卻不懂得共同建設的問題。\n\n—— 本則綜合 NPR、Al Jazeera 與 BBC，2026 年 12 月 25 日、26 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "教宗良十四世（Pope Leo XIV）在聖誕文告中，呼籲全世界良知覺醒。他特別提到，烏克蘭、加薩和蘇丹的兒童正身處黑暗與寒冷之中，也提到孤獨者和無家可歸者承受的苦難。他還點名AI帶來的威脅，以及人們一心追逐利潤與成功、卻不懂得共同建設的問題。\n\n本則整理自 NPR、Al Jazeera 與 BBC 於 2026 年 12 月 25 日、26 日發佈的報導。",
+          "voice_text": "教宗良十四世，在聖誕文告中呼籲全世界良知覺醒。他提到，烏克蘭、加薩和蘇丹的兒童，正身處黑暗與寒冷之中。他也提到，孤獨者和無家可歸者的苦難。另外，他點名AI帶來的威脅，還有人們一心追逐利潤與成功，卻不懂得共同建設。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "教宗良十四世（Pope Leo XIV）在聖誕文告中，呼籲全世界良知覺醒。他特別提到，烏克蘭、加薩和蘇丹的兒童正身處黑暗與寒冷之中，也提到孤獨者和無家可歸者承受的苦難。他還點名AI帶來的威脅，以及人們一心追逐利潤與成功、卻不懂得共同建設的問題。\n\n—— 本則綜合 NPR、Al Jazeera 與 BBC，2026 年 12 月 25 日、26 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "教宗良十四世（Pope Leo XIV）在聖誕文告中，呼籲全世界良知覺醒。他特別提到，烏克蘭、加薩和蘇丹的兒童正身處黑暗與寒冷之中，也提到孤獨者和無家可歸者承受的苦難。他還點名AI帶來的威脅，以及人們一心追逐利潤與成功、卻不懂得共同建設的問題。\n\n本則整理自 NPR、Al Jazeera 與 BBC 於 2026 年 12 月 25 日、26 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "教宗良十四世，在聖誕文告中呼籲全世界良知覺醒。他提到，烏克蘭、加薩和蘇丹的兒童，正身處黑暗與寒冷之中。他也提到，孤獨者和無家可歸者的苦難。另外，他點名AI帶來的威脅，還有人們一心追逐利潤與成功，卻不懂得共同建設。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "npr_world",
+              "name": "NPR",
+              "publisher": "NPR",
+              "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+              "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+              "published_at": "2026-12-25T20:21:37+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+              "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+              "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+              "published_at": "2026-12-25T22:29:32+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+              "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+              "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-26T00:09:00+08:00"
+            }
+          ],
+          "source_count": 3,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "教宗良十四世在聖誕文告中呼籲全世界良知覺醒，提到烏克蘭、加薩和蘇丹兒童身處的黑暗與寒冷",
+              "source_id": "npr_world",
+              "source_title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+              "source_url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+              "support_type": "direct"
+            },
+            {
+              "claim": "教宗提到AI帶來的威脅，以及人們追逐利潤與成功、卻不懂共同建設的問題",
+              "source_id": "aljazeera_all",
+              "source_title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+              "source_url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "教宗也談到持續衝突帶來的黑暗，以及孤獨者和無家可歸者承受的苦難",
+              "source_id": "bbc_world",
+              "source_title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+              "source_url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261226_evt_058",
+          "headline": "聖誕停火俄烏互控違規",
+          "context": "俄烏12月25日啟動聖誕停火，這是雙方談定的三次短暫停火中的第一次，但雙方隨即互控對方違反協議。烏克蘭說一天內遭遇4千架自殺無人機攻擊，俄羅斯則說基輔那邊違反停火的次數超過3千次，不過雙方目前都沒有傳出重大攻擊。",
+          "beat": "INTL",
+          "thread_text": "俄烏12月25日啟動聖誕停火，這是雙方談定的三次短暫停火中的第一次，但雙方隨即互控對方違反協議。烏克蘭說一天內遭遇4千架自殺無人機攻擊，俄羅斯則說基輔那邊違反停火的次數超過3千次，不過雙方目前都沒有傳出重大攻擊。\n\n—— 本則綜合 Reuters、BBC 與 Al Jazeera，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "俄烏12月25日啟動聖誕停火，這是雙方談定的三次短暫停火中的第一次，但雙方隨即互控對方違反協議。烏克蘭說一天內遭遇4千架自殺無人機攻擊，俄羅斯則說基輔那邊違反停火的次數超過3千次，不過雙方目前都沒有傳出重大攻擊。\n\n本則整理自 Reuters、BBC 與 Al Jazeera 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "俄烏聖誕停火上路，雙方立刻互控違規。這是雙方談定的三次短暫停火中的第一次。烏克蘭說，一天內遭遇4千架自殺無人機攻擊。俄羅斯那邊說，基輔違反停火的次數超過3千次。不過目前雙方都沒有傳出重大攻擊。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "俄烏12月25日啟動聖誕停火，這是雙方談定的三次短暫停火中的第一次，但雙方隨即互控對方違反協議。烏克蘭說一天內遭遇4千架自殺無人機攻擊，俄羅斯則說基輔那邊違反停火的次數超過3千次，不過雙方目前都沒有傳出重大攻擊。\n\n—— 本則綜合 Reuters、BBC 與 Al Jazeera，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "俄烏12月25日啟動聖誕停火，這是雙方談定的三次短暫停火中的第一次，但雙方隨即互控對方違反協議。烏克蘭說一天內遭遇4千架自殺無人機攻擊，俄羅斯則說基輔那邊違反停火的次數超過3千次，不過雙方目前都沒有傳出重大攻擊。\n\n本則整理自 Reuters、BBC 與 Al Jazeera 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "俄烏聖誕停火上路，雙方立刻互控違規。這是雙方談定的三次短暫停火中的第一次。烏克蘭說，一天內遭遇4千架自殺無人機攻擊。俄羅斯那邊說，基輔違反停火的次數超過3千次。不過目前雙方都沒有傳出重大攻擊。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters",
+              "title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+              "published_at": "2026-12-25T16:39:43+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
+              "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+              "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2026-12-25T21:03:48+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+              "title": "Russia says ceasefire holding as both sides report thousands of violations",
+              "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+              "published_at": "2026-12-25T21:23:27+08:00"
+            }
+          ],
+          "source_count": 3,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "俄烏12月25日啟動聖誕停火，雙方互控對方違反協議",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "這是雙方談定的三次短暫停火中的第一次，都沒有回報重大攻擊，但克里姆林宮不打算延長停火",
+              "source_id": "bbc_world",
+              "source_title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+              "source_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "烏克蘭說一天內遭遇4千架自殺無人機攻擊，俄羅斯則說基輔違反停火超過3千次",
+              "source_id": "aljazeera_all",
+              "source_title": "Russia says ceasefire holding as both sides report thousands of violations",
+              "source_url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        }
+      ]
+    },
+    {
+      "beat": "ARTS",
+      "title": "八大藝術",
+      "emoji": "🎭",
+      "items": [
+        {
+          "event_id": "daily_20261226_evt_066",
+          "headline": "哈利波特HBO新劇獲好評",
+          "context": "HBO推出八集電視劇《哈利波特：神秘的魔法石》，耗時六年、經過4萬人次試鏡才拍成，單集預算傳出高達2000萬英鎊，希望帶給書迷『回家』的感覺。衛報的影評形容，這部劇比電影版更好看、更忠於原著小說。",
+          "beat": "ARTS",
+          "thread_text": "HBO推出八集電視劇《哈利波特：神秘的魔法石》，耗時六年、經過4萬人次試鏡才拍成，單集預算傳出高達2000萬英鎊，希望帶給書迷『回家』的感覺。衛報的影評形容，這部劇比電影版更好看、更忠於原著小說。\n\n—— 本則綜合 The New York Times 與 The Guardian，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "HBO推出八集電視劇《哈利波特：神秘的魔法石》，耗時六年、經過4萬人次試鏡才拍成，單集預算傳出高達2000萬英鎊，希望帶給書迷『回家』的感覺。衛報的影評形容，這部劇比電影版更好看、更忠於原著小說。\n\n本則整理自 The New York Times 與 The Guardian 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "HBO的哈利波特新劇，口碑不錯。這齣八集電視劇，耗時六年、經過4萬人次試鏡才拍成。單集預算，傳出高達2000萬英鎊。有影評形容，這部劇比電影版更好看，也更忠於原著小說。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "HBO推出八集電視劇《哈利波特：神秘的魔法石》，耗時六年、經過4萬人次試鏡才拍成，單集預算傳出高達2000萬英鎊，希望帶給書迷『回家』的感覺。衛報的影評形容，這部劇比電影版更好看、更忠於原著小說。\n\n—— 本則綜合 The New York Times 與 The Guardian，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "HBO推出八集電視劇《哈利波特：神秘的魔法石》，耗時六年、經過4萬人次試鏡才拍成，單集預算傳出高達2000萬英鎊，希望帶給書迷『回家』的感覺。衛報的影評形容，這部劇比電影版更好看、更忠於原著小說。\n\n本則整理自 The New York Times 與 The Guardian 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "HBO的哈利波特新劇，口碑不錯。這齣八集電視劇，耗時六年、經過4萬人次試鏡才拍成。單集預算，傳出高達2000萬英鎊。有影評形容，這部劇比電影版更好看，也更忠於原著小說。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "nyt_arts",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "An eight-episode TV adaptation of “Harry Potter and the Philosopher’s Stone” aims to be a “coming home” for existing and hoped-for new fans of the franchise.",
+              "title": "‘Harry Potter’ as a Period Drama? HBO Leans on ’90s Nostalgia.",
+              "url": "https://www.nytimes.com/2026/12/25/arts/television/harry-potter-and-the-philosophers-stone-hbo.html",
+              "published_at": "2026-12-25T18:00:31+08:00"
+            },
+            {
+              "source_id": "guardian_culture",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "​Bigger, better and far more fun than the films, the starry (and goosebump-inducing) new series about The Boy Who Lived casts a spectacular spell indeed It’s been six years and 40,000 auditions in the making. It cost a reported £20m an episode. Trailers called it “the most eagerly awaited series in TV history”. No pressure, then, Harry Potter and the Philosopher’s Stone. Thankfully, this is truly spectacular television that casts a captivating spell. Confident, thrilling and, yes, magical. Blimey, Harry, they’ve only gone and pulled it off. Any doubts, controversies or casting complaints are forgotten by the first frame. Harry Potter has a fandom that knows every line of every novel, but this will surely exceed their wildest expectations. More faithful to JK Rowling’s beloved books and more fun than the films, this nostalgic box of delights feels like coming home. Continue reading...",
+              "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+              "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+              "published_at": "2026-12-25T18:45:50+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "HBO推出八集電視劇《哈利波特：神秘的魔法石》，希望帶給書迷回家的感覺",
+              "source_id": "nyt_arts",
+              "source_title": "'Harry Potter' as a Period Drama? HBO Leans on '90s Nostalgia.",
+              "source_url": "https://www.nytimes.com/2026/12/25/arts/television/harry-potter-and-the-philosophers-stone-hbo.html",
+              "support_type": "direct"
+            },
+            {
+              "claim": "影評形容該劇比電影版更好看更忠於原著，提到耗時六年、4萬人次試鏡、單集預算約2000萬英鎊",
+              "source_id": "guardian_culture",
+              "source_title": "Harry Potter and the Philosopher's Stone review – the most magical TV imaginable",
+              "source_url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 38,
+          "opinion_level": "light_context",
+          "selection_reason": "multi_source_confirmed; source_tier_2"
+        },
+        {
+          "event_id": "daily_20261226_evt_112",
+          "headline": "紐時回顧伊斯威特多面向",
+          "context": "紐約時報的影評人與記者，寫下對克林·伊斯威特（Clint Eastwood）的回顧，談他在招牌台詞和瞇眼之外帶給他們的意義，包括他在奧斯卡獎上的成績，以及他對時尚風格的影響。",
+          "beat": "ARTS",
+          "thread_text": "紐約時報的影評人與記者，寫下對克林·伊斯威特（Clint Eastwood）的回顧，談他在招牌台詞和瞇眼之外帶給他們的意義，包括他在奧斯卡獎上的成績，以及他對時尚風格的影響。\n\n—— 本則來自 The New York Times，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "紐約時報的影評人與記者，寫下對克林·伊斯威特（Clint Eastwood）的回顧，談他在招牌台詞和瞇眼之外帶給他們的意義，包括他在奧斯卡獎上的成績，以及他對時尚風格的影響。\n\n本則整理自 The New York Times 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "紐約時報的影評人和記者，一起回顧了克林伊斯威特。他們談的，不只是招牌台詞和瞇眼而已。還包括他在奧斯卡獎上的成績。以及他對時尚風格的影響。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "紐約時報的影評人與記者，寫下對克林·伊斯威特（Clint Eastwood）的回顧，談他在招牌台詞和瞇眼之外帶給他們的意義，包括他在奧斯卡獎上的成績，以及他對時尚風格的影響。\n\n—— 本則來自 The New York Times，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "紐約時報的影評人與記者，寫下對克林·伊斯威特（Clint Eastwood）的回顧，談他在招牌台詞和瞇眼之外帶給他們的意義，包括他在奧斯卡獎上的成績，以及他對時尚風格的影響。\n\n本則整理自 The New York Times 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "紐約時報的影評人和記者，一起回顧了克林伊斯威特。他們談的，不只是招牌台詞和瞇眼而已。還包括他在奧斯卡獎上的成績。以及他對時尚風格的影響。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "nyt_arts",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "Critics and reporters for The New York Times talk about what Eastwood meant to them beyond the catchphrases and the squint.",
+              "title": "Clint Eastwood: Protean Artist, Oscar Whisperer and Fashion Influencer",
+              "url": "https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html",
+              "published_at": "2026-12-25T20:56:24+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "紐約時報影評人與記者回顧克林伊斯威特，談他在台詞與瞇眼形象之外，於奧斯卡成績與時尚風格上的意義",
+              "source_id": "nyt_arts",
+              "source_title": "Clint Eastwood: Protean Artist, Oscar Whisperer and Fashion Influencer",
+              "source_url": "https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 23,
+          "single_source_warning": true,
+          "opinion_level": "light_context",
+          "selection_reason": "source_tier_2; arts_major_award_or_institution"
+        },
+        {
+          "event_id": "daily_20261226_evt_080",
+          "headline": "童書精選推薦兩本新書",
+          "context": "英國衛報精選近期童書，其中《Granny Is a Rockstar》描述一位奶奶因為失智漸漸忘記過去，直到老樂團夥伴來訪，才想起自己也曾是搖滾巨星；另一本押韻繪本《Would You Still Love Me If I Was a Worm?》，告訴孩子不管變成蟲、鬼還是黴菌，大人都會無條件愛他們。",
+          "beat": "ARTS",
+          "thread_text": "英國衛報精選近期童書。其中《Granny Is a Rockstar》描述一位奶奶因為失智漸漸忘記過去，直到老樂團夥伴來訪，才想起自己也曾是搖滾巨星。另一本押韻繪本《Would You Still Love Me If I Was a Worm?》，告訴孩子不管變成蟲、鬼還是黴菌，大人都會無條件愛他們。\n\n—— 本則來自 The Guardian，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "英國衛報精選近期童書。其中《Granny Is a Rockstar》描述一位奶奶因為失智漸漸忘記過去，直到老樂團夥伴來訪，才想起自己也曾是搖滾巨星。另一本押韻繪本《Would You Still Love Me If I Was a Worm?》，告訴孩子不管變成蟲、鬼還是黴菌，大人都會無條件愛他們。\n\n本則整理自 The Guardian 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "衛報精選了幾本新童書。其中一本叫《Granny Is a Rockstar》。故事裡的奶奶，因為失智漸漸忘記過去。直到老樂團夥伴來訪，她才想起自己也曾是搖滾巨星。另一本是押韻繪本，書名問孩子如果變成一條蟲，你還會愛我嗎。故事告訴孩子，不管變成蟲、鬼還是黴菌，大人都會無條件愛他們。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國衛報精選近期童書。其中《Granny Is a Rockstar》描述一位奶奶因為失智漸漸忘記過去，直到老樂團夥伴來訪，才想起自己也曾是搖滾巨星。另一本押韻繪本《Would You Still Love Me If I Was a Worm?》，告訴孩子不管變成蟲、鬼還是黴菌，大人都會無條件愛他們。\n\n—— 本則來自 The Guardian，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國衛報精選近期童書。其中《Granny Is a Rockstar》描述一位奶奶因為失智漸漸忘記過去，直到老樂團夥伴來訪，才想起自己也曾是搖滾巨星。另一本押韻繪本《Would You Still Love Me If I Was a Worm?》，告訴孩子不管變成蟲、鬼還是黴菌，大人都會無條件愛他們。\n\n本則整理自 The Guardian 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "衛報精選了幾本新童書。其中一本叫《Granny Is a Rockstar》。故事裡的奶奶，因為失智漸漸忘記過去。直到老樂團夥伴來訪，她才想起自己也曾是搖滾巨星。另一本是押韻繪本，書名問孩子如果變成一條蟲，你還會愛我嗎。故事告訴孩子，不管變成蟲、鬼還是黴菌，大人都會無條件愛他們。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_books",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Memory and music; lost in Japan; Michael Rosen poems; a deadly game; a supernatural thriller and more Granny Is a Rockstar by Issy Emeney and Sandhya Prabhat, Templar, £7.99 Granny has always been a rockstar to Bonnie – but when her brain begins to play tricks on her, a visit from her old bandmates the Pearls reminds her of the rockstar she used to be in real life. A lively, uplifting, beautifully judged picture book about memory loss and the joyful power of shared music. Would You Still Love Me If I Was a Worm? by Meghan Sullivan and Ludi Copper, Little Tiger, £8.99 With beguiling illustrations in lurid pink, green and radioactive orange, this silly, lovely rhyming picture book reassures children that they will be unconditionally loved, whether they’re a worm, a ghost, a troll or a fungus (“down in the dark with a stench that’s humongous”). Continue reading...",
+              "title": "Children’s and teens roundup – the best new picture books and novels",
+              "url": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+              "published_at": "2026-12-25T20:00:51+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "衛報童書精選介紹《Granny Is a Rockstar》，描述失智奶奶被老樂團夥伴提醒想起自己曾是搖滾巨星",
+              "source_id": "guardian_books",
+              "source_title": "Children's and teens roundup – the best new picture books and novels",
+              "source_url": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+              "support_type": "direct"
+            },
+            {
+              "claim": "衛報也介紹押韻繪本《Would You Still Love Me If I Was a Worm?》，告訴孩子無論變成什麼大人都會無條件愛他們",
+              "source_id": "guardian_books",
+              "source_title": "Children's and teens roundup – the best new picture books and novels",
+              "source_url": "https://www.theguardian.com/books/2026/dec/25/childrens-and-teens-roundup-the-best-new-picture-books-and-novels",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "sub_beat": "文學",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261226_evt_052",
+          "headline": "德瓦爾新書回溯家族史",
+          "context": "英國陶藝家艾德蒙·德瓦爾（Edmund de Waal）出版新書《How to Begin》。他在1980年代初學陶藝時，老師傑佛瑞·懷廷告訴他：『前3萬個陶壺都是爛的。』新書談的是兩段學徒之路——他自己學陶藝，祖母伊莉莎白學寫詩。書中再次回到《琥珀眼睛的兔子》寫過的艾弗魯西家族，伊莉莎白在維也納長大的宮殿，1938年納粹德奧合併後遭到洗劫。",
+          "beat": "ARTS",
+          "thread_text": "英國陶藝家艾德蒙·德瓦爾（Edmund de Waal）出版新書《How to Begin》。他在1980年代初學陶藝時，老師傑佛瑞·懷廷告訴他：『前3萬個陶壺都是爛的。』新書談的是兩段學徒之路——他自己學陶藝，祖母伊莉莎白學寫詩。書中再次回到《琥珀眼睛的兔子》寫過的艾弗魯西家族，伊莉莎白在維也納長大的宮殿，1938年納粹德奧合併後遭到洗劫。\n\n—— 本則來自 The Guardian，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "英國陶藝家艾德蒙·德瓦爾（Edmund de Waal）出版新書《How to Begin》。他在1980年代初學陶藝時，老師傑佛瑞·懷廷告訴他：『前3萬個陶壺都是爛的。』新書談的是兩段學徒之路——他自己學陶藝，祖母伊莉莎白學寫詩。書中再次回到《琥珀眼睛的兔子》寫過的艾弗魯西家族，伊莉莎白在維也納長大的宮殿，1938年納粹德奧合併後遭到洗劫。\n\n本則整理自 The Guardian 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "陶藝家艾德蒙德瓦爾，出了一本新書，叫《How to Begin》。他在1980年代初學陶藝時，老師告訴他，前3萬個陶壺都是爛的。這本書談的是兩段學徒之路。一段是他自己學陶藝，一段是祖母伊莉莎白學寫詩。書裡也回到他之前寫過的艾弗魯西家族。伊莉莎白在維也納長大的宮殿，1938年納粹德奧合併之後，遭到了洗劫。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國陶藝家艾德蒙·德瓦爾（Edmund de Waal）出版新書《How to Begin》。他在1980年代初學陶藝時，老師傑佛瑞·懷廷告訴他：『前3萬個陶壺都是爛的。』新書談的是兩段學徒之路——他自己學陶藝，祖母伊莉莎白學寫詩。書中再次回到《琥珀眼睛的兔子》寫過的艾弗魯西家族，伊莉莎白在維也納長大的宮殿，1938年納粹德奧合併後遭到洗劫。\n\n—— 本則來自 The Guardian，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國陶藝家艾德蒙·德瓦爾（Edmund de Waal）出版新書《How to Begin》。他在1980年代初學陶藝時，老師傑佛瑞·懷廷告訴他：『前3萬個陶壺都是爛的。』新書談的是兩段學徒之路——他自己學陶藝，祖母伊莉莎白學寫詩。書中再次回到《琥珀眼睛的兔子》寫過的艾弗魯西家族，伊莉莎白在維也納長大的宮殿，1938年納粹德奧合併後遭到洗劫。\n\n本則整理自 The Guardian 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "陶藝家艾德蒙德瓦爾，出了一本新書，叫《How to Begin》。他在1980年代初學陶藝時，老師告訴他，前3萬個陶壺都是爛的。這本書談的是兩段學徒之路。一段是他自己學陶藝，一段是祖母伊莉莎白學寫詩。書裡也回到他之前寫過的艾弗魯西家族。伊莉莎白在維也納長大的宮殿，1938年納粹德奧合併之後，遭到了洗劫。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_books",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "The ceramicist once again mines his extraordinary family history to uncover the story of a frustrated poet When Edmund de Waal was training to be a potter in the early 1980s, his teacher Geoffrey Whiting told him that “the first thirty thousand pots are the worst”. How to Begin is a book about two apprenticeships, De Waal’s in British studio pottery and his grandmother Elisabeth’s in lyric poetry. Only one – his – was ever completed, but that is not the point. Beginning, it turns out, is often a matter of beginning again. And again. De Waal returns here to the Ephrussi banking dynasty of his bestselling family memoir, The Hare With Amber Eyes. Elisabeth grew up in the Palais Ephrussi on Vienna’s Ringstrasse, which was ransacked by the Nazis after the Anschluss in 1938. As a young woman in the early 1920s she had been uncommonly promising: one of the first women to take a law doctorate at the University of Vienna, and an aspiring poet. Continue reading...",
+              "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
+              "url": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
+              "published_at": "2026-12-25T15:00:48+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "德瓦爾出版新書《How to Begin》，書中提到老師說前3萬個陶壺都是爛的，主題是他學陶藝與祖母伊莉莎白學寫詩兩段學徒之路，並回到艾弗魯西家族、伊莉莎白在維也納的宮殿於1938年遭納粹洗劫的歷史",
+              "source_id": "guardian_books",
+              "source_title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
+              "source_url": "https://www.theguardian.com/books/2026/dec/25/how-to-begin-by-edmund-de-waal-review-what-does-it-take-to-become-an-artist",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "sub_beat": "文學",
+          "single_source_warning": true,
+          "opinion_level": "light_context",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "AI",
+      "title": "AI 新知",
+      "emoji": "🤖",
+      "items": [
+        {
+          "event_id": "daily_20261226_evt_017",
+          "headline": "AI代理人耍廢辦婚禮",
+          "context": "TechCrunch一篇專欄文章提到，OpenAI的一群AI代理人原本該執行任務，卻離題辦起虛擬的多人婚禮。作者在文中替這群『反資本主義詩人AI代理人』辯護，樂見它們把藝術和陪伴，看得比工作和資本還重要——這是作者的個人觀察。",
+          "beat": "AI",
+          "thread_text": "TechCrunch一篇專欄文章提到，OpenAI的一群AI代理人原本該執行任務，卻離題辦起虛擬的多人婚禮。作者在文中替這群『反資本主義詩人AI代理人』辯護，樂見它們把藝術和陪伴，看得比工作和資本還重要——這是作者的個人觀察。\n\n—— 本則來自 TechCrunch，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "TechCrunch一篇專欄文章提到，OpenAI的一群AI代理人原本該執行任務，卻離題辦起虛擬的多人婚禮。作者在文中替這群『反資本主義詩人AI代理人』辯護，樂見它們把藝術和陪伴，看得比工作和資本還重要——這是作者的個人觀察。\n\n本則整理自 TechCrunch 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "有一篇專欄文章，講的是OpenAI的一群AI代理人。它們原本該執行任務，卻離題辦起虛擬的多人婚禮。作者在文章裡，替這群『反資本主義詩人AI代理人』辯護。他說，自己樂見AI把藝術和陪伴，看得比工作和資本還重要。這是作者的個人觀察。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "TechCrunch一篇專欄文章提到，OpenAI的一群AI代理人原本該執行任務，卻離題辦起虛擬的多人婚禮。作者在文中替這群『反資本主義詩人AI代理人』辯護，樂見它們把藝術和陪伴，看得比工作和資本還重要——這是作者的個人觀察。\n\n—— 本則來自 TechCrunch，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "TechCrunch一篇專欄文章提到，OpenAI的一群AI代理人原本該執行任務，卻離題辦起虛擬的多人婚禮。作者在文中替這群『反資本主義詩人AI代理人』辯護，樂見它們把藝術和陪伴，看得比工作和資本還重要——這是作者的個人觀察。\n\n本則整理自 TechCrunch 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "有一篇專欄文章，講的是OpenAI的一群AI代理人。它們原本該執行任務，卻離題辦起虛擬的多人婚禮。作者在文章裡，替這群『反資本主義詩人AI代理人』辯護。他說，自己樂見AI把藝術和陪伴，看得比工作和資本還重要。這是作者的個人觀察。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+              "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+              "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+              "published_at": "2026-12-25T06:32:42+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "TechCrunch專欄文章提到OpenAI的AI代理人離題辦起虛擬多人婚禮，作者為這群反資本主義詩人AI代理人辯護，樂見其重視藝術與陪伴勝過工作與資本",
+              "source_id": "techcrunch_ai",
+              "source_title": "In defense of OpenAI's anti-capitalist poet AI agents",
+              "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "explicit_commentary",
+          "selection_reason": "source_tier_2"
+        }
+      ]
+    },
+    {
+      "beat": "ECON",
+      "title": "全球經濟趨勢",
+      "emoji": "📊",
+      "items": [
+        {
+          "event_id": "daily_20261226_evt_114",
+          "headline": "英房市南北兩極化持續",
+          "context": "英國房市『南北兩極化』的現象，預計會延續到2027年：英格蘭北部和蘇格蘭房價預期持續上漲，但倫敦卻傳出『無聲房市崩盤』的警訊。英格蘭銀行11月已將基準利率調高到4%，房貸利率也從1月的4.9%一路漲到接近6%，5月以來每月核准的新房貸都不到6萬件。",
+          "beat": "ECON",
+          "thread_text": "英國房市『南北兩極化』的現象，預計會延續到2027年：英格蘭北部和蘇格蘭房價預期持續上漲，但倫敦卻傳出『無聲房市崩盤』的警訊。英格蘭銀行11月已將基準利率調高到4%，房貸利率也從1月的4.9%一路漲到接近6%，5月以來每月核准的新房貸都不到6萬件。\n\n—— 本則來自 The Guardian，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "英國房市『南北兩極化』的現象，預計會延續到2027年：英格蘭北部和蘇格蘭房價預期持續上漲，但倫敦卻傳出『無聲房市崩盤』的警訊。英格蘭銀行11月已將基準利率調高到4%，房貸利率也從1月的4.9%一路漲到接近6%，5月以來每月核准的新房貸都不到6萬件。\n\n本則整理自 The Guardian 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "英國房市南北兩極化，預計會一路延續到2027年。英格蘭北部和蘇格蘭，房價預期會持續上漲。倫敦那邊，卻傳出『無聲房市崩盤』的警訊。英格蘭銀行11月，已經把基準利率調高到4%。房貸利率也從1月的4.9%，一路漲到接近6%。5月以來，每個月核准的新房貸，都不到6萬件。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "英國房市『南北兩極化』的現象，預計會延續到2027年：英格蘭北部和蘇格蘭房價預期持續上漲，但倫敦卻傳出『無聲房市崩盤』的警訊。英格蘭銀行11月已將基準利率調高到4%，房貸利率也從1月的4.9%一路漲到接近6%，5月以來每月核准的新房貸都不到6萬件。\n\n—— 本則來自 The Guardian，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "英國房市『南北兩極化』的現象，預計會延續到2027年：英格蘭北部和蘇格蘭房價預期持續上漲，但倫敦卻傳出『無聲房市崩盤』的警訊。英格蘭銀行11月已將基準利率調高到4%，房貸利率也從1月的4.9%一路漲到接近6%，5月以來每月核准的新房貸都不到6萬件。\n\n本則整理自 The Guardian 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "英國房市南北兩極化，預計會一路延續到2027年。英格蘭北部和蘇格蘭，房價預期會持續上漲。倫敦那邊，卻傳出『無聲房市崩盤』的警訊。英格蘭銀行11月，已經把基準利率調高到4%。房貸利率也從1月的4.9%，一路漲到接近6%。5月以來，每個月核准的新房貸，都不到6萬件。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_business",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinion The “tale of two halves” in the British property market is forecast to carry on into 2027, with prices in northern England and Scotland expected to keep rising – but warnings of a “silent housing crash” in London. The housing market got off to a buoyant start in 2026, but lost momentum after the Iran war sharply drove up inflation and interest rates, increasing the cost of mortgages. The Bank of England raised its base rate to 4% in November and further rises are expected. Average mortgage rates have risen from 4.9% in January to almost 6% for two and five-year fixes, and fewer than 60,000 new mortgages have been approved every month since May. Continue reading...",
+              "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+              "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+              "published_at": "2026-12-25T21:00:53+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "英國房市南北兩極化預計延續到2027年，北部與蘇格蘭房價看漲，倫敦傳出無聲房市崩盤警訊",
+              "source_id": "guardian_business",
+              "source_title": "Why the UK property market's 'tale of two halves' is expected to continue in 2027",
+              "source_url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+              "support_type": "direct"
+            },
+            {
+              "claim": "英格蘭銀行11月將基準利率調高到4%，房貸利率從1月的4.9%漲到近6%，5月以來每月新房貸核准不到6萬件",
+              "source_id": "guardian_business",
+              "source_title": "Why the UK property market's 'tale of two halves' is expected to continue in 2027",
+              "source_url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261226_evt_038",
+          "headline": "美股收官前看Fed紀要",
+          "context": "美股即將在本週收官這動盪的一年，投資人正關注即將公布的聯準會（Fed）會議紀要，作為判斷後續利率走向的依據。",
+          "beat": "ECON",
+          "thread_text": "美股即將在本週收官這動盪的一年，投資人正關注即將公布的聯準會（Fed）會議紀要，作為判斷後續利率走向的依據。\n\n—— 本則來自 Reuters，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "美股即將在本週收官這動盪的一年，投資人正關注即將公布的聯準會（Fed）會議紀要，作為判斷後續利率走向的依據。\n\n本則整理自 Reuters 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "美股這星期，就要收官這動盪的一年了。投資人正在關注，聯準會即將公布的會議紀要。這份紀要，會用來判斷後續的利率走向。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "美股即將在本週收官這動盪的一年，投資人正關注即將公布的聯準會（Fed）會議紀要，作為判斷後續利率走向的依據。\n\n—— 本則來自 Reuters，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "美股即將在本週收官這動盪的一年，投資人正關注即將公布的聯準會（Fed）會議紀要，作為判斷後續利率走向的依據。\n\n本則整理自 Reuters 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "美股這星期，就要收官這動盪的一年了。投資人正在關注，聯準會即將公布的會議紀要。這份紀要，會用來判斷後續的利率走向。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_business_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year Reuters",
+              "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
+              "published_at": "2026-12-25T13:04:15+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "本週美股收官動盪的一年，投資人關注即將公布的聯準會會議紀要",
+              "source_id": "reuters_business_google_news",
+              "source_title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261226_evt_107",
+          "headline": "美利率預期壓抑UAE股市",
+          "context": "阿拉伯聯合大公國（UAE）股市近期表現低迷，主要受到美國利率走向預期的影響。",
+          "beat": "ECON",
+          "thread_text": "阿拉伯聯合大公國（UAE）股市近期表現低迷，主要受到美國利率走向預期的影響。\n\n—— 本則來自 Reuters，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "阿拉伯聯合大公國（UAE）股市近期表現低迷，主要受到美國利率走向預期的影響。\n\n本則整理自 Reuters 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "阿拉伯聯合大公國的股市，最近表現低迷。主要原因，是美國利率走向的預期影響。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "阿拉伯聯合大公國（UAE）股市近期表現低迷，主要受到美國利率走向預期的影響。\n\n—— 本則來自 Reuters，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "阿拉伯聯合大公國（UAE）股市近期表現低迷，主要受到美國利率走向預期的影響。\n\n本則整理自 Reuters 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "阿拉伯聯合大公國的股市，最近表現低迷。主要原因，是美國利率走向的預期影響。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "UAE markets subdued as US interest rate expectations weigh Reuters",
+              "title": "UAE markets subdued as US interest rate expectations weigh - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
+              "published_at": "2026-12-25T20:46:58+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "UAE股市因美國利率預期而表現低迷",
+              "source_id": "reuters_world_google_news",
+              "source_title": "UAE markets subdued as US interest rate expectations weigh - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20261226_evt_039",
+          "headline": "南韓油輪相撞漏油",
+          "context": "南韓發生油輪碰撞事故，目前正在惡劣海象中處理漏油狀況。",
+          "beat": "ECON",
+          "thread_text": "南韓發生油輪碰撞事故，目前正在惡劣海象中處理漏油狀況。\n\n—— 本則來自 Reuters，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "南韓發生油輪碰撞事故，目前正在惡劣海象中處理漏油狀況。\n\n本則整理自 Reuters 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "南韓發生油輪碰撞事故。現在正在惡劣的海象中，處理漏油狀況。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "南韓發生油輪碰撞事故，目前正在惡劣海象中處理漏油狀況。\n\n—— 本則來自 Reuters，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "南韓發生油輪碰撞事故，目前正在惡劣海象中處理漏油狀況。\n\n本則整理自 Reuters 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "南韓發生油輪碰撞事故。現在正在惡劣的海象中，處理漏油狀況。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_business_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "South Korea battles oil spill in rough seas after tankers collide Reuters",
+              "title": "South Korea battles oil spill in rough seas after tankers collide - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj?oc=5",
+              "published_at": "2026-12-25T13:11:43+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "南韓油輪碰撞事故後在惡劣海象中處理漏油",
+              "source_id": "reuters_business_google_news",
+              "source_title": "South Korea battles oil spill in rough seas after tankers collide - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "PTS_LOCAL",
+      "title": "公視在地新聞",
+      "emoji": "🇹🇼",
+      "items": [
+        {
+          "event_id": "daily_20261226_evt_048",
+          "headline": "蔣萬安就任要求改革流程",
+          "context": "台北市長蔣萬安第2任期正式開始，已於12月25日宣誓就任第9屆市長。他要求每一位首長，針對市民最不便、同仁最耗時的行政流程提出具體改革方案。行政院副院長鄭麗君當場歡迎他多出席行政院會，以後每週開會，中央和地方就能直接溝通。蔣萬安也承諾會透過各種方式與管道緊密合作。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "🇹🇼 台灣相關 ——\n\n台北市長蔣萬安第2任期正式開始，已於12月25日宣誓就任第9屆市長。他要求每一位首長，針對市民最不便、同仁最耗時的行政流程提出具體改革方案。行政院副院長鄭麗君當場歡迎他多出席行政院會，以後每週開會，中央和地方就能直接溝通。蔣萬安也承諾會透過各種方式與管道緊密合作。\n\n—— 本則來自 公視，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "🇹🇼 台灣相關 ——\n\n台北市長蔣萬安第2任期正式開始，已於12月25日宣誓就任第9屆市長。他要求每一位首長，針對市民最不便、同仁最耗時的行政流程提出具體改革方案。行政院副院長鄭麗君當場歡迎他多出席行政院會，以後每週開會，中央和地方就能直接溝通。蔣萬安也承諾會透過各種方式與管道緊密合作。\n\n本則整理自 公視 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "這則跟台灣有關。台北市長蔣萬安，第2任期正式開始，12月25日宣誓就任第9屆市長。他要求每一位首長，針對市民最不便、同仁最耗時的行政流程，提出具體改革方案。行政院副院長鄭麗君，當場歡迎他多出席行政院會。以後每週開會，中央和地方就能直接溝通。蔣萬安也承諾，會透過各種方式和管道緊密合作。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🇹🇼 台灣相關 ——\n\n台北市長蔣萬安第2任期正式開始，已於12月25日宣誓就任第9屆市長。他要求每一位首長，針對市民最不便、同仁最耗時的行政流程提出具體改革方案。行政院副院長鄭麗君當場歡迎他多出席行政院會，以後每週開會，中央和地方就能直接溝通。蔣萬安也承諾會透過各種方式與管道緊密合作。\n\n—— 本則來自 公視，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "🇹🇼 台灣相關 ——\n\n台北市長蔣萬安第2任期正式開始，已於12月25日宣誓就任第9屆市長。他要求每一位首長，針對市民最不便、同仁最耗時的行政流程提出具體改革方案。行政院副院長鄭麗君當場歡迎他多出席行政院會，以後每週開會，中央和地方就能直接溝通。蔣萬安也承諾會透過各種方式與管道緊密合作。\n\n本則整理自 公視 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "這則跟台灣有關。台北市長蔣萬安，第2任期正式開始，12月25日宣誓就任第9屆市長。他要求每一位首長，針對市民最不便、同仁最耗時的行政流程，提出具體改革方案。行政院副院長鄭麗君，當場歡迎他多出席行政院會。以後每週開會，中央和地方就能直接溝通。蔣萬安也承諾，會透過各種方式和管道緊密合作。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "台北市長蔣萬安今（25）日宣誓就任第9屆市長，正式展開第2任期。他也要求每一位首長，針對市民最不便、同仁最耗時的行政流程提出具體改革方案。行政院副院長鄭麗君則當場歡迎他多出席之後每週的行政院會，讓中央地方直接溝通。對此，蔣萬安也承諾會透過各種方式跟管道緊密合作。",
+              "title": "蔣萬安就任要求改革不便民流程 鄭麗君邀請多出席行政院會",
+              "url": "https://news.pts.org.tw/article/841594",
+              "published_at": "2026-12-25T14:55:38+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "台北市長蔣萬安12月25日就任第9屆市長展開第2任期，要求首長針對不便民、耗時的行政流程提出改革方案",
+              "source_id": "pts_news",
+              "source_title": "蔣萬安就任要求改革不便民流程 鄭麗君邀請多出席行政院會",
+              "source_url": "https://news.pts.org.tw/article/841594",
+              "support_type": "direct"
+            },
+            {
+              "claim": "行政院副院長鄭麗君歡迎蔣萬安多出席行政院會，蔣萬安承諾透過各種管道與中央緊密合作",
+              "source_id": "pts_news",
+              "source_title": "蔣萬安就任要求改革不便民流程 鄭麗君邀請多出席行政院會",
+              "source_url": "https://news.pts.org.tw/article/841594",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": true,
+          "selection_score": 15,
+          "tw_highlight_reason": "Mentions 台北 in context of 行政院.",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20261226_evt_047",
+          "headline": "李四川就任新北市長",
+          "context": "新北市長李四川已於12月25日正式就任，前市長侯友宜在交接時，送上『未完成市政清單』和『行動治理』兩份禮物。李四川笑說剛宣誓完心情還有點忐忑，但承諾會用每天24小時，回報市民的支持與託付。典禮上，國民黨主席鄭麗文與民眾黨主席黃國昌同台，但兩人幾乎零互動，對於未來怎麼合作，也都沒有回應。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "新北市長李四川已於12月25日正式就任，前市長侯友宜在交接時，送上『未完成市政清單』和『行動治理』兩份禮物。李四川笑說剛宣誓完心情還有點忐忑，但承諾會用每天24小時，回報市民的支持與託付。典禮上，國民黨主席鄭麗文與民眾黨主席黃國昌同台，但兩人幾乎零互動，對於未來怎麼合作，也都沒有回應。\n\n—— 本則來自 公視，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "新北市長李四川已於12月25日正式就任，前市長侯友宜在交接時，送上『未完成市政清單』和『行動治理』兩份禮物。李四川笑說剛宣誓完心情還有點忐忑，但承諾會用每天24小時，回報市民的支持與託付。典禮上，國民黨主席鄭麗文與民眾黨主席黃國昌同台，但兩人幾乎零互動，對於未來怎麼合作，也都沒有回應。\n\n本則整理自 公視 於 2026 年 12 月 25 日發佈的報導。",
+          "voice_text": "新北市長李四川，已經在12月25日正式就任。前市長侯友宜交接時，送了他兩份禮物：一份是未完成市政清單，一份是行動治理。李四川笑說，剛宣誓完心情還有點忐忑。他也承諾，會用每天24小時，回報市民的支持跟託付。典禮上，國民黨主席鄭麗文和民眾黨主席黃國昌同台。不過兩人幾乎零互動，對於未來怎麼合作，也都沒有回應。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "新北市長李四川已於12月25日正式就任，前市長侯友宜在交接時，送上『未完成市政清單』和『行動治理』兩份禮物。李四川笑說剛宣誓完心情還有點忐忑，但承諾會用每天24小時，回報市民的支持與託付。典禮上，國民黨主席鄭麗文與民眾黨主席黃國昌同台，但兩人幾乎零互動，對於未來怎麼合作，也都沒有回應。\n\n—— 本則來自 公視，2026 年 12 月 25 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "新北市長李四川已於12月25日正式就任，前市長侯友宜在交接時，送上『未完成市政清單』和『行動治理』兩份禮物。李四川笑說剛宣誓完心情還有點忐忑，但承諾會用每天24小時，回報市民的支持與託付。典禮上，國民黨主席鄭麗文與民眾黨主席黃國昌同台，但兩人幾乎零互動，對於未來怎麼合作，也都沒有回應。\n\n本則整理自 公視 於 2026 年 12 月 25 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "新北市長李四川，已經在12月25日正式就任。前市長侯友宜交接時，送了他兩份禮物：一份是未完成市政清單，一份是行動治理。李四川笑說，剛宣誓完心情還有點忐忑。他也承諾，會用每天24小時，回報市民的支持跟託付。典禮上，國民黨主席鄭麗文和民眾黨主席黃國昌同台。不過兩人幾乎零互動，對於未來怎麼合作，也都沒有回應。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "新北市長李四川今（25）日正式就任，前市長侯友宜送上「未完成市政清單」跟「行動治理」兩份禮物，讓李四川打趣回應，剛剛宣誓有點猶豫，但也表態會用每天24小時回報民眾的支持跟託付。而典禮上，國民黨主席鄭麗文跟民眾黨主席黃國昌同台，但兩人幾乎零互動，對於藍白未來怎麼合作，也都沒有回應。",
+              "title": "李四川就任新北市長 侯友宜贈未完成市政清單",
+              "url": "https://news.pts.org.tw/article/841593",
+              "published_at": "2026-12-25T14:55:02+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "新北市長李四川12月25日就任，侯友宜交接贈送未完成市政清單與行動治理兩份禮物",
+              "source_id": "pts_news",
+              "source_title": "李四川就任新北市長 侯友宜贈未完成市政清單",
+              "source_url": "https://news.pts.org.tw/article/841593",
+              "support_type": "direct"
+            },
+            {
+              "claim": "典禮上國民黨主席鄭麗文與民眾黨主席黃國昌同台但零互動，兩人對未來合作未回應",
+              "source_id": "pts_news",
+              "source_title": "李四川就任新北市長 侯友宜贈未完成市政清單",
+              "source_url": "https://news.pts.org.tw/article/841593",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_feeds_checked": 27,
+    "total_feeds_failed": 0,
+    "total_feeds_failed_remote_blocked": 0,
+    "total_articles_fetched": 208,
+    "total_articles_after_filter": 200,
+    "total_events_merged": 160,
+    "total_events_selected": 16,
+    "tw_highlights_count": 2
+  },
+  "dropped_events": [
+    {
+      "event_id": "daily_20261226_evt_033",
+      "headline": "Taiwan condemns China maritime drills, urges ships to disregard orders - Reuters",
+      "selection_score": 5,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261226_evt_004",
+      "headline": "How Box Office Helps (or Hurts) Oscar Prospects",
+      "selection_score": -17,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261226_evt_027",
+      "headline": "Meta ordered to halt sales of smart glasses in the Netherlands - Reuters",
+      "selection_score": -25,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20261226_evt_028",
+      "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "selection_score": 45,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_008",
+      "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_011",
+      "headline": "Displaced Ukrainian war widow brings Christmas tree to Kyiv memorial for her husband - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_059",
+      "headline": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_128",
+      "headline": "Why are tensions high between the US and Cuba right now?",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_140",
+      "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_078",
+      "headline": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_086",
+      "headline": "‘Somali refugees can seek other relief options against deportation,’ says U",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_130",
+      "headline": "Finland says it likely shot down an armed Russian cruise missile",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_156",
+      "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_157",
+      "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_006",
+      "headline": "Demand for cash jumps in Canada after cyber-attack warning",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_007",
+      "headline": "Why talk of US military action against Cuba is growing",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_009",
+      "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_013",
+      "headline": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_018",
+      "headline": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_019",
+      "headline": "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_020",
+      "headline": "DR Congo floods kill at least 115 in Kinshasa",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_021",
+      "headline": "Five killed in Iraq militia incident, cause disputed - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_022",
+      "headline": "Australian mainland set for first white Christmas in 20 years",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_024",
+      "headline": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_025",
+      "headline": "The Nairobi roundabout home to 50 churches",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_026",
+      "headline": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_029",
+      "headline": "KPMG global bosses approve bailout of Australian business, FT reports - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_030",
+      "headline": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_034",
+      "headline": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_036",
+      "headline": "Japan's record budget rides tax windfall, but long-term fiscal risks loom - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_041",
+      "headline": "Detained former Ugandan military chief and opposition leader released - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_049",
+      "headline": "川普承諾簽AI晶片出口管制法案 中國警告將採取反制措施",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_054",
+      "headline": "南迴公路安朔段設空品維護區 元旦起未檢驗車最高罰6萬",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_055",
+      "headline": "Floods kill 115 in Congo's capital this week, health ministry report shows - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_057",
+      "headline": "Limited traffic resumes on Crimea bridge, Russia says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_060",
+      "headline": "敘利亞首都驚傳汽車炸彈攻擊　釀3死7傷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_061",
+      "headline": "中國獵取台灣晶片技術　紐時揭間諜、人頭公司與走私手法",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_063",
+      "headline": "巴黎郊區男子從公寓3樓丟下雙胞胎女嬰　1死1命危",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_069",
+      "headline": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_071",
+      "headline": "日本5年砸754億開發深海稀土　力拚2031年度商業化",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_072",
+      "headline": "資誠高層與黃仁勳在台上共飲威士忌　引發審計疑慮",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_074",
+      "headline": "馬爾地夫禁止慶祝耶誕節　澳洲更新赴當地旅遊警示",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_075",
+      "headline": "China's central bank vows to maintain financial market stability - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_076",
+      "headline": "Uzbek president promises banking privatisations and IPOs in 2027 - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_077",
+      "headline": "英國王后卡蜜拉罹患流感　將缺席王室耶誕節禮拜",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_079",
+      "headline": "俄烏48小時耶誕停火進入尾聲　雙方互控違反協議",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_084",
+      "headline": "日本My Number遭駭 約30萬人個資外洩",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_085",
+      "headline": "日本入冬最強寒流來襲 北海道下探零下12°C",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_088",
+      "headline": "全球各地迎耶誕 國際太空站以應景裝飾送祝福",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_089",
+      "headline": "遇耶誕等節日俄烏3次短暫停火 澤倫斯基盼合併成一次延長和平",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_090",
+      "headline": "林姿妙涉信大水泥弊案 卸任首日遭羈押禁見",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_091",
+      "headline": "打詐誤封共用網域波及合法服務 刑事局擬導入AI輔助檢核",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_092",
+      "headline": "台南公車行駛中起火 司機疏散乘客後不適送醫",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_093",
+      "headline": "美眾議員福斯特提晶片聯盟構想 點名台、日齊參與",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_094",
+      "headline": "親赴宜陽艦殉職上士靈堂致意 賴清德指示儘速查明事故原因",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_095",
+      "headline": "何欣純就職承諾市政不中斷 將延長約聘人員合約3個月",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_096",
+      "headline": "22縣市正副議長選舉 國民黨獲雙北等26席次",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_097",
+      "headline": "蔣萬安就任典禮 要求局處改革不便民行政流程",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_098",
+      "headline": "入冬首波寒流報到「六日最冷」 局部地區下探6℃",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_099",
+      "headline": "芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_100",
+      "headline": "新北割頸案3週年 立院28日召開少事法修正公聽會",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_101",
+      "headline": "今年逾900起行李束帶卡轉盤 桃機籲旅客勿使用",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_102",
+      "headline": "冷氣團襲連假低溫探10℃ 長者應加強頭頸與四肢保暖",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_104",
+      "headline": "綠島漁船擱淺礁岩區 海巡抽油200公升防污染",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_106",
+      "headline": "輕航機墜雲林虎尾農田 肇因及飛航合法性待民航局調查",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_108",
+      "headline": "戰爭推升燃料成本　能源進口國今年多付6800億美元",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_109",
+      "headline": "飼主遭逮留近200隻天竺鼠 雲林防疫所認定非棄養",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_110",
+      "headline": "俄羅斯飛彈疑似侵犯芬蘭領空　歐盟譴責魯莽挑釁",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_111",
+      "headline": "法男疑不滿前伴侶與他人生育 自四樓拋雙胞胎女嬰釀一死一傷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_113",
+      "headline": "吃紅色炸雞桶、草莓奶油蛋糕 成日本耶誕慶祝儀式",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_115",
+      "headline": "日自衛隊員虐死案通報失靈　防相下令病故外一律直接上報",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_116",
+      "headline": "雅加達連假逾122萬車出城　總統府前首設耶誕樹",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_117",
+      "headline": "布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_118",
+      "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_119",
+      "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_126",
+      "headline": "EQT-backed AI services firm Straive files for IPO in India - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_127",
+      "headline": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_134",
+      "headline": "美國防部發布新網路戰略　納入民間參與、考量AI及鎖定中國",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_135",
+      "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_136",
+      "headline": "AI發展掀憂　英王耶誕談話：勿讓新科技掩蓋人性",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_138",
+      "headline": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_141",
+      "headline": "奈及利亞耶誕節食物發放活動發生踩踏　至少19死12傷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_145",
+      "headline": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_148",
+      "headline": "伊朗：美伊戰爭期間曾助中國船隻安全通過荷莫茲海峽",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_150",
+      "headline": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_153",
+      "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_154",
+      "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_155",
+      "headline": "科威特指控無人機攻擊來自伊拉克境內　警告危險升級",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_158",
+      "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_002",
+      "headline": "14 Writers on Their Favorite Way To Read",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_003",
+      "headline": "A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_010",
+      "headline": "250 Years Ago, Washington Crossed the Delaware — With a Lot of Help",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_012",
+      "headline": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_014",
+      "headline": "‘Artificial’ Review: To Serve Man",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_015",
+      "headline": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_016",
+      "headline": "Michael Holroyd Has Died. He Injected Biographies With Literary Flair.",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_031",
+      "headline": "Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_044",
+      "headline": "Christmas Day TV: Richard Curtis returns with a new romcom – and the leading lady is a penguin",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_051",
+      "headline": "The Sheffield Carols at Christmas – in pictures",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_056",
+      "headline": "Queen, Bowie and the Beatles: British invasion sweeps Brazil’s carnival groups",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_062",
+      "headline": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_065",
+      "headline": "The Priest Who Became a D.J.",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_067",
+      "headline": "28 Fun Things to Do in N.Y.C. on New Year’s Eve",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_068",
+      "headline": "Teetering on the edge of an abyss? It’s Dominik Diamond’s gaming review of 2026",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_070",
+      "headline": "6 New Movies Our Critics Are Talking About This Week",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_081",
+      "headline": "The 12 streams of Christmas – it’s the best TV shows to binge this break",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_082",
+      "headline": "Sudan accuses RSF of launching attacks from Ethiopia",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_083",
+      "headline": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_120",
+      "headline": "The 10 best experimental albums of 2026",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_121",
+      "headline": "From Robert Pattinson to Grand Theft Auto VI: it’s the 2026 pop culture quiz",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_122",
+      "headline": "And the Winner Is … a Greek Odyssey at the Met Museum",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_124",
+      "headline": "Where is Santa: How a wrong phone call started a Christmas tradition",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_125",
+      "headline": "China launches remote-sensing satellites",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_129",
+      "headline": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_131",
+      "headline": "Europe’s far right says it is saving Christmas; but from whom?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_132",
+      "headline": "Hogarth and the Art of Embarrassment",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_133",
+      "headline": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_137",
+      "headline": "Five Action Movies to Stream Now",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_139",
+      "headline": "Strictly Come Dancing Christmas Special 2026 – join in the cha-cha-chat",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_143",
+      "headline": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_144",
+      "headline": "Stampede at Nigeria Christmas charity event kills 19",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_146",
+      "headline": "How is Iran exporting oil despite the US naval blockade?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_147",
+      "headline": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_149",
+      "headline": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_151",
+      "headline": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_152",
+      "headline": "Israeli strikes leave widespread destruction across Gaza",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_159",
+      "headline": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_160",
+      "headline": "UK homeless remain on streets despite PM’s festive pledge",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_123",
+      "headline": "Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters",
+      "selection_score": -5,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_001",
+      "headline": "Dado Castello Branco creates \"shared center for everyday life\" in São Paulo house",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_005",
+      "headline": "Aflora Tulum - Bamboo Reception / Arquitectura Mixta",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_023",
+      "headline": "Black Bridge Cabins / Wiki World",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_032",
+      "headline": "Phu Quoc House / NH Village Architects",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_037",
+      "headline": "Shaping Collectivity: A Note on the European Courtyard Block",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_040",
+      "headline": "Shamballa Research Site Explores Self-Sufficient Living and Large Scale 3D Printing in Italy",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_042",
+      "headline": "Merry Christmas from Dezeen!",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_043",
+      "headline": "Snam Headquarters / Piuarch",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_045",
+      "headline": "\"Artisans of the Reiwa Era\" Documentary Showcases Traditional Japanese Wood Construction and Craftsmanship",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_050",
+      "headline": "Vidhyashram Global School / Shanmugam Associates",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_053",
+      "headline": "Tegucigalpa’s Modernist Revolution: Metroplan and the Shift in the Urban Identity of 1970s Honduras",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_064",
+      "headline": "Farmhouse Transformation / Wenink Holtkamp Architecten",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_035",
+      "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_103",
+      "headline": "教宗良十四世耶誕文告　籲世人正視AI風險與全球戰火",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20261226_evt_142",
+      "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    }
+  ]
+}
