@@ -1,0 +1,2195 @@
+{
+  "reportId": "daily_20270102",
+  "date": "2027-01-02",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2027-01-02T05:23:49.521993+08:00",
+  "status": "ok",
+  "warnings": [],
+  "sections": [
+    {
+      "beat": "INTL",
+      "title": "國際大事",
+      "emoji": "🌍",
+      "items": [
+        {
+          "event_id": "daily_20270102_evt_039",
+          "headline": "美國再升高對加拿大車稅",
+          "context": "川普政府再次升高對加拿大的汽車關稅，讓美加貿易戰進一步升溫。專家說，這會衝擊北美僅次於中國的第二大汽車產業。原本受貿易協定保護的零件，現在也要課稅，加拿大本來就艱困的汽車工廠，壓力又更大了。",
+          "beat": "INTL",
+          "thread_text": "川普政府再度升高對加拿大的汽車關稅，讓美加貿易戰進一步升溫。半島電視台報導，原本受貿易協定保護的零件，現在也要被課稅，讓加拿大本來就艱困的汽車工廠壓力更大。BBC則引述專家說法指出，這些關稅可能衝擊北美僅次於中國的全球第二大汽車產業。\n\n—— 本則整理自 BBC 與 Al Jazeera 於 2027 年 1 月 1 日發佈的報導。",
+          "threads_text": "川普政府再次調高對加拿大的汽車關稅，美加貿易戰又升溫了一階。原本受貿易協定保護的零件，現在也要被課稅，加拿大本來就艱困的汽車工廠，壓力更大。有專家指出，這批新關稅可能衝擊北美僅次於中國的全球第二大汽車產業。\n\n—— 本則整理自 BBC 與 Al Jazeera 於 2027 年 1 月 1 日發佈的報導。",
+          "voice_text": "美國再次調高加拿大汽車關稅，貿易戰又升溫了。原本受貿易協定保護的零件，現在也要被課稅。加拿大本來就艱困的汽車工廠，壓力又更大了。這批新關稅，可能衝擊北美僅次於中國的全球第二大汽車產業。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "川普政府再度升高對加拿大的汽車關稅，讓美加貿易戰進一步升溫。半島電視台報導，原本受貿易協定保護的零件，現在也要被課稅，讓加拿大本來就艱困的汽車工廠壓力更大。BBC則引述專家說法指出，這些關稅可能衝擊北美僅次於中國的全球第二大汽車產業。\n\n—— 本則整理自 BBC 與 Al Jazeera 於 2027 年 1 月 1 日發佈的報導。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "川普政府再次調高對加拿大的汽車關稅，美加貿易戰又升溫了一階。原本受貿易協定保護的零件，現在也要被課稅，加拿大本來就艱困的汽車工廠，壓力更大。有專家指出，這批新關稅可能衝擊北美僅次於中國的全球第二大汽車產業。\n\n—— 本則整理自 BBC 與 Al Jazeera 於 2027 年 1 月 1 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "美國再次調高加拿大汽車關稅，貿易戰又升溫了。原本受貿易協定保護的零件，現在也要被課稅。加拿大本來就艱困的汽車工廠，壓力又更大了。這批新關稅，可能衝擊北美僅次於中國的全球第二大汽車產業。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2027-01-01T12:10:27+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
+              "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+              "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+              "published_at": "2027-01-01T22:16:47+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "川普政府升高對加拿大的汽車關稅，美加貿易戰升溫",
+              "source_id": "bbc_world",
+              "source_title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "source_url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            },
+            {
+              "claim": "原本受貿易協定保護的零件現在也要課稅，加拿大汽車工廠壓力更大",
+              "source_id": "aljazeera_all",
+              "source_title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+              "source_url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 78,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2; major_geopolitical_event"
+        },
+        {
+          "event_id": "daily_20270102_evt_135",
+          "headline": "黎巴嫩跨年抗議致24人受傷",
+          "context": "黎巴嫩軍方說，跨年夜（12月31日）貝魯特爆發真主黨支持者的抗議行動，造成24名軍人與安全人員受傷，另外兩人因涉入這場抗議遭到逮捕。",
+          "beat": "INTL",
+          "thread_text": "黎巴嫩軍方說，跨年夜（12月31日）貝魯特爆發真主黨支持者的抗議行動，造成24名軍人與安全人員受傷。軍方表示，另外兩人因涉入這場抗議遭到逮捕。\n\n—— 本則整理自 Reuters 與 Al Jazeera 於 2027 年 1 月 1 日發佈的報導。",
+          "threads_text": "黎巴嫩軍方表示，跨年夜（12月31日）貝魯特爆發的真主黨支持者抗議行動，造成24名軍人與安全人員受傷。另外有兩人因涉入這場抗議，遭到逮捕。\n\n—— 本則整理自 Reuters 與 Al Jazeera 於 2027 年 1 月 1 日發佈的報導。",
+          "voice_text": "黎巴嫩跨年夜在貝魯特爆發抗議，24名軍人與安全人員受傷。軍方說，這起抗議跟真主黨支持者有關，發生在12月31日的跨年夜。另外兩人因為涉入這場抗議，遭到逮捕。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "黎巴嫩軍方說，跨年夜（12月31日）貝魯特爆發真主黨支持者的抗議行動，造成24名軍人與安全人員受傷。軍方表示，另外兩人因涉入這場抗議遭到逮捕。\n\n—— 本則整理自 Reuters 與 Al Jazeera 於 2027 年 1 月 1 日發佈的報導。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "黎巴嫩軍方表示，跨年夜（12月31日）貝魯特爆發的真主黨支持者抗議行動，造成24名軍人與安全人員受傷。另外有兩人因涉入這場抗議，遭到逮捕。\n\n—— 本則整理自 Reuters 與 Al Jazeera 於 2027 年 1 月 1 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "黎巴嫩跨年夜在貝魯特爆發抗議，24名軍人與安全人員受傷。軍方說，這起抗議跟真主黨支持者有關，發生在12月31日的跨年夜。另外兩人因為涉入這場抗議，遭到逮捕。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Lebanon says 24 security personnel were wounded in New Year's Eve protests Reuters",
+              "title": "Lebanon says 24 security personnel were wounded in New Year's Eve protests - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
+              "published_at": "2027-01-01T22:09:12+08:00"
+            },
+            {
+              "source_id": "aljazeera_all",
+              "name": "Al Jazeera",
+              "publisher": "Al Jazeera",
+              "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
+              "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+              "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+              "published_at": "2027-01-01T22:47:35+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "黎巴嫩軍方說跨年夜貝魯特抗議造成24名軍人與安全人員受傷",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Lebanon says 24 security personnel were wounded in New Year's Eve protests - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "黎巴嫩軍方說兩人因涉入真主黨支持者的抗議遭逮捕",
+              "source_id": "aljazeera_all",
+              "source_title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+              "source_url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20270102_evt_016",
+          "headline": "加州玫瑰花車遊行延期",
+          "context": "受暴風雨影響，加州帕薩迪納的玫瑰花車遊行原訂1月1日登場，如今延到1月2日（週六）舉行，是有史以來第一次延期。當地已經有超過3.5萬戶停電，週四（12月31日）上午也有多架班機延誤。",
+          "beat": "INTL",
+          "thread_text": "加州帕薩迪納的玫瑰花車遊行，因為暴風雨預報延到1月2日（週六）舉行，是有史以來第一次延期。BBC報導，當地已經有超過3.5萬戶停電，週四（12月31日）上午也有多架班機延誤。\n\n—— 本則整理自 Reuters 與 BBC 於 2027 年 1 月 1 日發佈的報導。",
+          "threads_text": "加州帕薩迪納的玫瑰花車遊行，原訂1月1日登場，因暴風雨預報延到1月2日（週六），是有史以來頭一次延期。當地超過3.5萬戶停電，週四（12月31日）上午也有多架班機延誤。\n\n—— 本則整理自 Reuters 與 BBC 於 2027 年 1 月 1 日發佈的報導。",
+          "voice_text": "加州的玫瑰花車遊行延期了，這是有史以來第一次。原本排在1月1日，現在因為暴風雨預報，延到1月2日週六舉行。當地已經有超過3.5萬戶停電。12月31日週四上午，也有多架班機延誤。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "加州帕薩迪納的玫瑰花車遊行，因為暴風雨預報延到1月2日（週六）舉行，是有史以來第一次延期。BBC報導，當地已經有超過3.5萬戶停電，週四（12月31日）上午也有多架班機延誤。\n\n—— 本則整理自 Reuters 與 BBC 於 2027 年 1 月 1 日發佈的報導。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "加州帕薩迪納的玫瑰花車遊行，原訂1月1日登場，因暴風雨預報延到1月2日（週六），是有史以來頭一次延期。當地超過3.5萬戶停電，週四（12月31日）上午也有多架班機延誤。\n\n—— 本則整理自 Reuters 與 BBC 於 2027 年 1 月 1 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "加州的玫瑰花車遊行延期了，這是有史以來第一次。原本排在1月1日，現在因為暴風雨預報，延到1月2日週六舉行。當地已經有超過3.5萬戶停電。12月31日週四上午，也有多架班機延誤。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Rose Parade in California moved to Saturday due to storm forecast, postponed for first time Reuters",
+              "title": "Rose Parade in California moved to Saturday due to storm forecast, postponed for first time - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQjNHYWsyb0V0WHVuTDhEVk9pS0owTUNHakpMdXJqRXl1YkJ3Nk5VcGdnU2dqekgxbGNPeEJNbFNvQjNJN3BnVkFHOUNSTFNkNWlsOHdCZUxHSFI1YlZIOEFONXJuU1g1cTJ4STNGQWpEYVZhZm5LX05na2pZSnh6dm1KQUpObWsxUGJ4cmZES2VOQ2lJbTZZeFFIeWR0d3FYdGVaRkZjd0pvaGRaamRyV1kzU184S1NsTDlRSDA3UQ?oc=5",
+              "published_at": "2027-01-01T06:26:40+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+              "title": "California's Rose Parade postponed for first time ever over relentless storm",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+              "published_at": "2027-01-01T10:43:08+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "加州玫瑰花車遊行因暴風雨預報延到1月2日週六，是首次延期",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Rose Parade in California moved to Saturday due to storm forecast, postponed for first time - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQjNHYWsyb0V0WHVuTDhEVk9pS0owTUNHakpMdXJqRXl1YkJ3Nk5VcGdnU2dqekgxbGNPeEJNbFNvQjNJN3BnVkFHOUNSTFNkNWlsOHdCZUxHSFI1YlZIOEFONXJuU1g1cTJ4STNGQWpEYVZhZm5LX05na2pZSnh6dm1KQUpObWsxUGJ4cmZES2VOQ2lJbTZZeFFIeWR0d3FYdGVaRkZjd0pvaGRaamRyV1kzU184S1NsTDlRSDA3UQ?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "加州有超過3.5萬戶停電、週四上午多架班機延誤",
+              "source_id": "bbc_world",
+              "source_title": "California's Rose Parade postponed for first time ever over relentless storm",
+              "source_url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 45,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1"
+        },
+        {
+          "event_id": "daily_20270102_evt_173",
+          "headline": "加薩以色列攻擊單日死亡創新高",
+          "context": "路透社說，加薩走廊的以色列軍事行動造成20人死亡，是以色列總理加迪·艾森科特（Gadi Eisenkot）上任以來單日死亡人數最高的一次。BBC則引述當地醫護人員與目擊者的說法，指稱至少18名巴勒斯坦人罹難。艾森科特上任時曾誓言終結哈瑪斯統治，此後以色列幾乎天天對加薩發動攻擊。",
+          "beat": "INTL",
+          "thread_text": "路透社報導，加薩走廊的以色列軍事行動造成20人死亡，是以色列總理加迪·艾森科特（Gadi Eisenkot）上任以來單日死亡人數最高的一次。BBC則引述當地醫護人員與目擊者的說法，指稱至少18名巴勒斯坦人罹難。艾森科特上任時誓言終結哈瑪斯統治，此後以色列軍隊幾乎天天攻擊加薩。\n\n—— 本則整理自 Reuters 與 BBC 於 2027 年 1 月 2 日發佈的報導。",
+          "threads_text": "加薩走廊的以色列軍事行動，一天之內造成20人死亡，路透社說這是以色列總理加迪·艾森科特（Gadi Eisenkot）上任以來單日死亡人數最高的一次。當地醫護人員與目擊者則向BBC證實，罹難的巴勒斯坦人至少有18人。自艾森科特上任、誓言終結哈瑪斯統治以來，以色列軍隊幾乎天天攻擊加薩。\n\n—— 本則整理自 Reuters 與 BBC 於 2027 年 1 月 2 日發佈的報導。",
+          "voice_text": "加薩走廊的以色列軍事行動，一天之內造成20人死亡。這是以色列總理加迪·艾森科特上任以來，單日死亡人數最高的一次。當地醫護人員與目擊者則說，罹難的巴勒斯坦人至少有18人。艾森科特上任時曾誓言終結哈瑪斯統治，此後以色列幾乎天天攻擊加薩。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "路透社報導，加薩走廊的以色列軍事行動造成20人死亡，是以色列總理加迪·艾森科特（Gadi Eisenkot）上任以來單日死亡人數最高的一次。BBC則引述當地醫護人員與目擊者的說法，指稱至少18名巴勒斯坦人罹難。艾森科特上任時誓言終結哈瑪斯統治，此後以色列軍隊幾乎天天攻擊加薩。\n\n—— 本則整理自 Reuters 與 BBC 於 2027 年 1 月 2 日發佈的報導。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "加薩走廊的以色列軍事行動，一天之內造成20人死亡，路透社說這是以色列總理加迪·艾森科特（Gadi Eisenkot）上任以來單日死亡人數最高的一次。當地醫護人員與目擊者則向BBC證實，罹難的巴勒斯坦人至少有18人。自艾森科特上任、誓言終結哈瑪斯統治以來，以色列軍隊幾乎天天攻擊加薩。\n\n—— 本則整理自 Reuters 與 BBC 於 2027 年 1 月 2 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "加薩走廊的以色列軍事行動，一天之內造成20人死亡。這是以色列總理加迪·艾森科特上任以來，單日死亡人數最高的一次。當地醫護人員與目擊者則說，罹難的巴勒斯坦人至少有18人。艾森科特上任時曾誓言終結哈瑪斯統治，此後以色列幾乎天天攻擊加薩。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot Reuters",
+              "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+              "published_at": "2027-01-02T02:20:27+08:00"
+            },
+            {
+              "source_id": "bbc_world",
+              "name": "BBC",
+              "publisher": "BBC",
+              "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+              "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+              "published_at": "2027-01-02T04:09:27+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "路透社說加薩以色列軍事行動一天內造成20人死亡，創艾森科特上任以來單日新高",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+              "support_type": "direct"
+            },
+            {
+              "claim": "BBC引述醫護人員與目擊者說至少18名巴勒斯坦人罹難，艾森科特上任後以色列幾乎天天攻擊加薩",
+              "source_id": "bbc_world",
+              "source_title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+              "source_url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 45,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1"
+        },
+        {
+          "event_id": "daily_20270102_evt_026",
+          "headline": "習近平呼籲兩岸和平交往",
+          "context": "中國國家主席習近平（Xi Jinping）呼籲以和平方式處理兩岸關係。同一時間，美國總統川普的相關言論，讓不少人感到不安。",
+          "beat": "INTL",
+          "thread_text": "🇹🇼 台灣相關 ——\n\n中國國家主席習近平（Xi Jinping）呼籲以和平方式維持兩岸關係，同一時間，美國總統川普的相關言論，讓不少人感到不安。\n\n—— 本則整理自 Reuters 於 2027 年 1 月 1 日發佈的報導。",
+          "threads_text": "🇹🇼 台灣相關 ——\n\n中國國家主席習近平（Xi Jinping）呼籲雙方以和平方式維持兩岸關係。同一時間，美國總統川普的相關言論，也讓不少人感到不安。\n\n—— 本則整理自 Reuters 於 2027 年 1 月 1 日發佈的報導。",
+          "voice_text": "這則跟台灣有關。中國國家主席習近平呼籲以和平方式維持兩岸關係。同一時間，美國總統川普的相關言論，讓不少人感到不安。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "🇹🇼 台灣相關 ——\n\n中國國家主席習近平（Xi Jinping）呼籲以和平方式維持兩岸關係，同一時間，美國總統川普的相關言論，讓不少人感到不安。\n\n—— 本則整理自 Reuters 於 2027 年 1 月 1 日發佈的報導。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "🇹🇼 台灣相關 ——\n\n中國國家主席習近平（Xi Jinping）呼籲雙方以和平方式維持兩岸關係。同一時間，美國總統川普的相關言論，也讓不少人感到不安。\n\n—— 本則整理自 Reuters 於 2027 年 1 月 1 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "這則跟台灣有關。中國國家主席習近平呼籲以和平方式維持兩岸關係。同一時間，美國總統川普的相關言論，讓不少人感到不安。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern Reuters",
+              "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+              "published_at": "2027-01-01T08:15:14+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "習近平呼籲以和平方式處理兩岸關係，川普的相關言論讓外界感到不安",
+              "source_id": "reuters_world_google_news",
+              "source_title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": true,
+          "selection_score": 45,
+          "tw_highlight_reason": "Mentions Taiwan in context of China.",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "taiwan_related_foreign_report; source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "ARTS",
+      "title": "八大藝術",
+      "emoji": "🎭",
+      "items": [
+        {
+          "event_id": "daily_20270102_evt_069",
+          "headline": "Los Lobos 創辦人裴瑞茲辭世",
+          "context": "Los Lobos 共同創辦人兼詞曲作者路易·裴瑞茲（Louie Pérez）因中風過世，享年73歲。樂團在官網寫道，『超過五十年，我們共享了音樂、友誼、笑聲與手足之情的人生……好好安息，兄弟，我們愛你。』樂團以翻唱墨西哥民謠《La Bamba》走紅，這首歌一度登上排行榜冠軍。",
+          "beat": "ARTS",
+          "thread_text": "Los Lobos 的共同創辦人兼詞曲作者路易·裴瑞茲（Louie Pérez），因中風過世，享年73歲。樂團在官網發表聲明：『超過五十年，我們共享了音樂、友誼、笑聲與手足之情的人生……好好安息，兄弟，我們愛你。』《紐約時報》報導，這支樂團最知名的作品，是翻唱墨西哥民謠《La Bamba》，這首歌曾經登上排行榜冠軍，陪伴墨西哥裔美國人走過好幾個世代。\n\n—— 本則整理自 The Guardian 與 The New York Times 於 2027 年 1 月 1 日至 2027 年 1 月 2 日發佈的報導。",
+          "threads_text": "Los Lobos 共同創辦人路易·裴瑞茲（Louie Pérez）因中風過世，享年73歲，他也是樂團的詞曲作者。樂團在官網寫道：『超過五十年，我們共享了音樂、友誼、笑聲與手足之情的人生……好好安息，兄弟，我們愛你。』這支樂團最為人知的作品，是翻唱墨西哥民謠《La Bamba》，這首歌曾經登上排行榜冠軍，陪伴墨西哥裔美國人走過好幾個世代。\n\n—— 本則整理自 The Guardian 與 The New York Times 於 2027 年 1 月 1 日至 2027 年 1 月 2 日發佈的報導。",
+          "voice_text": "Los Lobos 共同創辦人裴瑞茲過世了，享年73歲。他是樂團的詞曲作者之一，死因是中風。樂團在官網寫道，超過五十年，他們共享了音樂、友誼、笑聲與手足之情的人生。官網也寫道，要他好好安息。這支樂團最知名的作品，是翻唱墨西哥民謠《La Bamba》。這首歌曾經登上排行榜冠軍，陪伴墨西哥裔美國人走過好幾個世代。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "Los Lobos 的共同創辦人兼詞曲作者路易·裴瑞茲（Louie Pérez），因中風過世，享年73歲。樂團在官網發表聲明：『超過五十年，我們共享了音樂、友誼、笑聲與手足之情的人生……好好安息，兄弟，我們愛你。』《紐約時報》報導，這支樂團最知名的作品，是翻唱墨西哥民謠《La Bamba》，這首歌曾經登上排行榜冠軍，陪伴墨西哥裔美國人走過好幾個世代。\n\n—— 本則整理自 The Guardian 與 The New York Times 於 2027 年 1 月 1 日至 2027 年 1 月 2 日發佈的報導。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "Los Lobos 共同創辦人路易·裴瑞茲（Louie Pérez）因中風過世，享年73歲，他也是樂團的詞曲作者。樂團在官網寫道：『超過五十年，我們共享了音樂、友誼、笑聲與手足之情的人生……好好安息，兄弟，我們愛你。』這支樂團最為人知的作品，是翻唱墨西哥民謠《La Bamba》，這首歌曾經登上排行榜冠軍，陪伴墨西哥裔美國人走過好幾個世代。\n\n—— 本則整理自 The Guardian 與 The New York Times 於 2027 年 1 月 1 日至 2027 年 1 月 2 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "Los Lobos 共同創辦人裴瑞茲過世了，享年73歲。他是樂團的詞曲作者之一，死因是中風。樂團在官網寫道，超過五十年，他們共享了音樂、友誼、笑聲與手足之情的人生。官網也寫道，要他好好安息。這支樂團最知名的作品，是翻唱墨西哥民謠《La Bamba》。這首歌曾經登上排行榜冠軍，陪伴墨西哥裔美國人走過好幾個世代。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_music",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Chart-topping band announce death of multi-instrumentalist and lyricist and pay tribute to ‘a life of music, friendship, laughter and brotherhood’ Louie Pérez, the songwriter and multi-instrumentalist who cofounded the chart-topping Latin rock band Los Lobos, has died at 73 from a stroke. The band announced the news on their website, writing: “For more than five decades, we shared a life of music, friendship, laughter and brotherhood. There are no words to express the depth of our loss … Rest easy, brother. We love you.” Continue reading...",
+              "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+              "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+              "published_at": "2027-01-01T17:59:43+08:00"
+            },
+            {
+              "source_id": "nyt_arts",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.",
+              "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+              "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+              "published_at": "2027-01-02T04:48:29+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "Los Lobos共同創辦人路易·裴瑞茲因中風過世享年73歲，樂團發文悼念",
+              "source_id": "guardian_music",
+              "source_title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+              "source_url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+              "support_type": "direct"
+            },
+            {
+              "claim": "Los Lobos最知名作品是翻唱墨西哥民謠La Bamba，曾登上排行榜冠軍",
+              "source_id": "nyt_arts",
+              "source_title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+              "source_url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 53,
+          "sub_beat": "音樂",
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2"
+        },
+        {
+          "event_id": "daily_20270102_evt_037",
+          "headline": "基佛·蘇德蘭遭控三項輕罪",
+          "context": "《24反恐任務》男星基佛·蘇德蘭（Kiefer Sutherland），被控涉嫌攻擊一名共乘司機拉斐爾·曼維連（Rafael Manvelyan），洛杉磯市檢察官週三（12月30日）以刑事恐嚇、毆打、可能導致重傷的攻擊等三項輕罪起訴這位60歲演員，他先前曾說自己是出於自衛。",
+          "beat": "ARTS",
+          "thread_text": "洛杉磯市檢察官週三（12月30日），以刑事恐嚇、毆打，以及可能導致重傷的攻擊等三項輕罪，起訴《24反恐任務》男星基佛·蘇德蘭（Kiefer Sutherland）。《衛報》報導，這起事件發生在將近一年前的洛杉磯，蘇德蘭當時被控攻擊一名共乘司機拉斐爾·曼維連，他先前曾說自己是出於自衛，這名60歲演員如今可能面臨牢獄之災。《紐約時報》報導，這起輕罪起訴，源自去年在好萊塢發生的事件，當時蘇德蘭因此被捕。\n\n—— 本則整理自 The Guardian 與 The New York Times 於 2027 年 1 月 1 日至 2027 年 1 月 2 日發佈的報導。",
+          "threads_text": "《24反恐任務》男星基佛·蘇德蘭（Kiefer Sutherland），被洛杉磯市檢察官以刑事恐嚇、毆打，以及可能導致重傷的攻擊等三項輕罪起訴，時間是週三（12月30日）。這起事件發生在將近一年前的洛杉磯，蘇德蘭當時被控攻擊一名共乘司機拉斐爾·曼維連，他先前曾說自己是出於自衛，這名60歲演員如今可能面臨牢獄之災。案子源自去年在好萊塢發生的事件，當時蘇德蘭也因此被捕。\n\n—— 本則整理自 The Guardian 與 The New York Times 於 2027 年 1 月 1 日至 2027 年 1 月 2 日發佈的報導。",
+          "voice_text": "影星基佛·蘇德蘭，被控涉嫌攻擊一名共乘司機。洛杉磯市檢察官週三，也就是12月30日，起訴了這位60歲的《24反恐任務》男星。罪名是刑事恐嚇、毆打，還有可能導致重傷的攻擊。事發地點在洛杉磯，距離現在已經將近一年。蘇德蘭先前說，自己當時是出於自衛。這起案子源自去年在好萊塢發生的事件，當時他也因此被捕。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "洛杉磯市檢察官週三（12月30日），以刑事恐嚇、毆打，以及可能導致重傷的攻擊等三項輕罪，起訴《24反恐任務》男星基佛·蘇德蘭（Kiefer Sutherland）。《衛報》報導，這起事件發生在將近一年前的洛杉磯，蘇德蘭當時被控攻擊一名共乘司機拉斐爾·曼維連，他先前曾說自己是出於自衛，這名60歲演員如今可能面臨牢獄之災。《紐約時報》報導，這起輕罪起訴，源自去年在好萊塢發生的事件，當時蘇德蘭因此被捕。",
+                "—— 本則整理自 The Guardian 與 The New York Times 於 2027 年 1 月 1 日至 2027 年 1 月 2 日發佈的報導。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "《24反恐任務》男星基佛·蘇德蘭（Kiefer Sutherland），被洛杉磯市檢察官以刑事恐嚇、毆打，以及可能導致重傷的攻擊等三項輕罪起訴，時間是週三（12月30日）。這起事件發生在將近一年前的洛杉磯，蘇德蘭當時被控攻擊一名共乘司機拉斐爾·曼維連，他先前曾說自己是出於自衛，這名60歲演員如今可能面臨牢獄之災。案子源自去年在好萊塢發生的事件，當時蘇德蘭也因此被捕。\n\n—— 本則整理自 The Guardian 與 The New York Times 於 2027 年 1 月 1 日至 2027 年 1 月 2 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "影星基佛·蘇德蘭，被控涉嫌攻擊一名共乘司機。洛杉磯市檢察官週三，也就是12月30日，起訴了這位60歲的《24反恐任務》男星。罪名是刑事恐嚇、毆打，還有可能導致重傷的攻擊。事發地點在洛杉磯，距離現在已經將近一年。蘇德蘭先前說，自己當時是出於自衛。這起案子源自去年在好萊塢發生的事件，當時他也因此被捕。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_culture",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly assaulted a ride-share driver in Los Angeles almost a year ago . On Wednesday, the LA city attorney charged the 60-year-old actor with one misdemeanor count each of criminal threats, battery and assault likely to produce great bodily injury. Continue reading...",
+              "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+              "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+              "published_at": "2027-01-01T11:16:35+08:00"
+            },
+            {
+              "source_id": "nyt_arts",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "The misdemeanor charges stem from an alleged incident last year in Hollywood that led to Sutherland’s arrest.",
+              "title": "Kiefer Sutherland Charged With Assaulting, Threatening Uber Driver",
+              "url": "https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html",
+              "published_at": "2027-01-02T04:29:45+08:00"
+            }
+          ],
+          "source_count": 2,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "洛杉磯市檢察官週三以三項輕罪起訴基佛·蘇德蘭，他先前稱自衛",
+              "source_id": "guardian_culture",
+              "source_title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+              "source_url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+              "support_type": "direct"
+            },
+            {
+              "claim": "輕罪起訴源自去年好萊塢事件，蘇德蘭當時因此被捕",
+              "source_id": "nyt_arts",
+              "source_title": "Kiefer Sutherland Charged With Assaulting, Threatening Uber Driver",
+              "source_url": "https://www.nytimes.com/2027/01/01/arts/kiefer-sutherland-misdemeanor-charges.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 38,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_2"
+        },
+        {
+          "event_id": "daily_20270102_evt_184",
+          "headline": "奧斯卡美術指導阿里吉辭世",
+          "context": "電影美術指導露奇安娜·阿里吉（Luciana Arrighi）過世，享壽85歲。她在電影與電視產業工作超過半個世紀，以《此情可問天》（Howards End，1992）拿下奧斯卡最佳美術指導，也參與了《長日將盡》（The Remains of the Day）等多部考究細緻的年代劇。",
+          "beat": "ARTS",
+          "thread_text": "電影美術指導露奇安娜·阿里吉（Luciana Arrighi）過世，享壽85歲，在電影與電視產業工作超過半個世紀。《衛報》報導，她擅長拍20世紀上半葉為背景的年代劇，1969年從肯·羅素（Ken Russell）執導的《戀愛中的女人》（Women in Love）開始擔任場景設計師，之後陸續參與《此情可問天》（Howards End），並以此片拿下1992年奧斯卡最佳美術指導。她也參與了改編自麗貝卡·韋斯特小說的《The Return of the Soldier》（1982，艾倫·布里奇斯執導）、羅素執導的《The Rainbow》（1989）、李安的《理性與感性》（Sense and Sensibility，1995），以及改編自A·S·拜厄特小說的《Possession》（2002）等多部文學改編電影。\n\n—— 本則來自 The Guardian，2027 年 1 月 2 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "電影美術指導露奇安娜·阿里吉（Luciana Arrighi）過世，享壽85歲，曾在電影與電視產業工作超過半個世紀，擅長拍20世紀上半葉為背景的年代劇。她1969年從肯·羅素（Ken Russell）執導的《戀愛中的女人》（Women in Love）開始擔任場景設計師，之後以《此情可問天》（Howards End）拿下1992年奧斯卡最佳美術指導。她還參與了李安的《理性與感性》（1995）等多部文學改編電影。\n\n—— 本則來自 The Guardian，2027 年 1 月 2 日發佈，讓圖書館員翻譯給你聽。",
+          "voice_text": "電影美術指導露奇安娜·阿里吉過世了，享壽85歲。她在電影跟電視產業工作超過半個世紀。她最擅長拍20世紀上半葉為背景的年代劇。1969年，她從肯·羅素執導的《戀愛中的女人》開始，擔任場景設計師。後來她以《此情可問天》，拿下1992年奧斯卡最佳美術指導。她還參與了好幾部文學改編電影，包括李安的《理性與感性》。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "電影美術指導露奇安娜·阿里吉（Luciana Arrighi）過世，享壽85歲，在電影與電視產業工作超過半個世紀。《衛報》報導，她擅長拍20世紀上半葉為背景的年代劇，1969年從肯·羅素（Ken Russell）執導的《戀愛中的女人》（Women in Love）開始擔任場景設計師，之後陸續參與《此情可問天》（Howards End），並以此片拿下1992年奧斯卡最佳美術指導。",
+                "她也參與了改編自麗貝卡·韋斯特小說的《The Return of the Soldier》（1982，艾倫·布里奇斯執導）、羅素執導的《The Rainbow》（1989）、李安的《理性與感性》（Sense and Sensibility，1995），以及改編自A·S·拜厄特小說的《Possession》（2002）等多部文學改編電影。—— 本則來自 The Guardian，2027 年 1 月 2 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "電影美術指導露奇安娜·阿里吉（Luciana Arrighi）過世，享壽85歲，曾在電影與電視產業工作超過半個世紀，擅長拍20世紀上半葉為背景的年代劇。她1969年從肯·羅素（Ken Russell）執導的《戀愛中的女人》（Women in Love）開始擔任場景設計師，之後以《此情可問天》（Howards End）拿下1992年奧斯卡最佳美術指導。她還參與了李安的《理性與感性》（1995）等多部文學改編電影。\n\n—— 本則來自 The Guardian，2027 年 1 月 2 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "voice": {
+              "text": "電影美術指導露奇安娜·阿里吉過世了，享壽85歲。她在電影跟電視產業工作超過半個世紀。她最擅長拍20世紀上半葉為背景的年代劇。1969年，她從肯·羅素執導的《戀愛中的女人》開始，擔任場景設計師。後來她以《此情可問天》，拿下1992年奧斯卡最佳美術指導。她還參與了好幾部文學改編電影，包括李安的《理性與感性》。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_art_design",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Production designer behind the lavish and historically accurate film adaptations of Howards End and Remains of the Day The production designer Luciana Arrighi, who has died aged 85, worked on film and television productions for more than half a century, and won an Oscar for art direction for the 1992 film Howards End. Her speciality was intimate period drama, often set in the first half of the 20th century, beginning with her first feature film, Ken Russell’s Women in Love (1969). The DH Lawrence adaptation, for which Arrighi was set designer, launched a long and productive literary run, which included the adaptation of the Rebecca West novel The Return of the Soldier (1982), directed by Alan Bridges , The Rainbow (1989), again by Russell, Ang Lee’s Sense and Sensibility (1995), the film of AS Byatt’s Possession (2002) and Being Julia (2004), directed by István Szabó. Continue reading...",
+              "title": "Luciana Arrighi obituary",
+              "url": "https://www.theguardian.com/film/2027/jan/01/luciana-arrighi-obituary",
+              "published_at": "2027-01-02T03:58:29+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "美術指導露奇安娜·阿里吉過世享壽85歲，曾以此情可問天拿下1992年奧斯卡最佳美術指導",
+              "source_id": "guardian_art_design",
+              "source_title": "Luciana Arrighi obituary",
+              "source_url": "https://www.theguardian.com/film/2027/jan/01/luciana-arrighi-obituary",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 30,
+          "sub_beat": "視覺藝術",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; arts_major_award_or_institution"
+        },
+        {
+          "event_id": "daily_20270102_evt_055",
+          "headline": "布克入圍作家寫倫敦公車眾生相",
+          "context": "英國作家米歇爾·蘿勃茲（Michèle Roberts）曾入圍布克獎決選名單，她的新書《Fleeting: Encounters on London Buses》，用一篇篇短篇小品，寫倫敦公車上的陌生人如何找到共同點。書評提到，社會學家厄文·高夫曼（Erving Goffman）在1962年提出『禮貌性忽視』（civil inattention）的概念，形容人們在擁擠公共空間裡，刻意假裝沒看到彼此的默契。",
+          "beat": "ARTS",
+          "thread_text": "《衛報》書評介紹，英國作家米歇爾·蘿勃茲（Michèle Roberts）曾入圍布克獎決選名單，她的新書《Fleeting: Encounters on London Buses》，用一篇篇短篇小品，寫倫敦公車上的陌生人如何找到共同點。書評提到，社會學家厄文·高夫曼（Erving Goffman）在1962年提出『禮貌性忽視』（civil inattention）的概念，形容人們在擁擠公共空間裡，刻意假裝沒看到彼此。書評形容，蘿勃茲筆下這些公車上的片刻相遇，寫得格外動人。\n\n—— 本則來自 The Guardian，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "曾入圍布克獎決選名單的英國作家米歇爾·蘿勃茲（Michèle Roberts），新書《Fleeting: Encounters on London Buses》用一篇篇短篇小品，寫倫敦公車上陌生人之間如何找到共同點。書評提到社會學家厄文·高夫曼（Erving Goffman）在1962年提出的『禮貌性忽視』（civil inattention）概念，形容人們在擁擠公共空間裡，刻意假裝沒看到彼此的默契，並形容蘿勃茲筆下這些公車上的片刻相遇寫得格外動人。\n\n—— 本則來自 The Guardian，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "voice_text": "英國作家米歇爾·蘿勃茲，曾入圍布克獎決選名單。她的新書，寫的是倫敦公車上的陌生人相遇。書裡用一篇篇短篇小品，寫這些人怎麼找到共同點。書評提到，社會學家厄文·高夫曼，在1962年提出一個概念，叫『禮貌性忽視』。這個詞形容的是，人們在擁擠的公共空間裡，刻意假裝沒看到彼此。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "《衛報》書評介紹，英國作家米歇爾·蘿勃茲（Michèle Roberts）曾入圍布克獎決選名單，她的新書《Fleeting: Encounters on London Buses》，用一篇篇短篇小品，寫倫敦公車上的陌生人如何找到共同點。書評提到，社會學家厄文·高夫曼（Erving Goffman）在1962年提出『禮貌性忽視』（civil inattention）的概念，形容人們在擁擠公共空間裡，刻意假裝沒看到彼此。書評形容，蘿勃茲筆下這些公車上的片刻相遇，寫得格外動人。",
+                "—— 本則來自 The Guardian，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "曾入圍布克獎決選名單的英國作家米歇爾·蘿勃茲（Michèle Roberts），新書《Fleeting: Encounters on London Buses》用一篇篇短篇小品，寫倫敦公車上陌生人之間如何找到共同點。書評提到社會學家厄文·高夫曼（Erving Goffman）在1962年提出的『禮貌性忽視』（civil inattention）概念，形容人們在擁擠公共空間裡，刻意假裝沒看到彼此的默契，並形容蘿勃茲筆下這些公車上的片刻相遇寫得格外動人。\n\n—— 本則來自 The Guardian，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "voice": {
+              "text": "英國作家米歇爾·蘿勃茲，曾入圍布克獎決選名單。她的新書，寫的是倫敦公車上的陌生人相遇。書裡用一篇篇短篇小品，寫這些人怎麼找到共同點。書評提到，社會學家厄文·高夫曼，在1962年提出一個概念，叫『禮貌性忽視』。這個詞形容的是，人們在擁擠的公共空間裡，刻意假裝沒看到彼此。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_books",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "In this glittering series of vignettes, the Booker-shortlisted novelist shows how we find common ground in the city You push through the crowded bus, pirouette clumsily over the shopping bags in the aisle, wedge yourself into a seat. The stranger next to you adjusts their coat, subtly acknowledging your presence. You reply with a barely perceptible nod, and then you both spend the rest of the journey tactfully ignoring each other. In 1962 the sociologist Erving Goffman said this whole weird charade, the way we politely pretend each other doesn’t exist – he called it “civil inattention” – was essential to modern life. How else could we survive overcrowded public space? No wonder that when the performance breaks down it can make you feel a little giddy. What loosens the rules is usually a bit of drama: roadworks, a kitten in a pram, an altercation. If you’re lucky, a shared eyeroll or joke will develop into a conversation. And if you’re very lucky, you’ll find the person you are talking with is Michèle Roberts. Continue reading...",
+              "title": "Fleeting: Encounters on London Buses by Michèle Roberts review – a brilliant portrait of connection",
+              "url": "https://www.theguardian.com/books/2027/jan/01/fleeting-encounters-on-london-buses-by-michele-roberts-review-a-brilliant-portrait-of-connection",
+              "published_at": "2027-01-01T15:00:12+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "米歇爾·蘿勃茲新書以短篇小品寫倫敦公車上陌生人的相遇，書評提及高夫曼1962年提出的禮貌性忽視概念",
+              "source_id": "guardian_books",
+              "source_title": "Fleeting: Encounters on London Buses by Michèle Roberts review – a brilliant portrait of connection",
+              "source_url": "https://www.theguardian.com/books/2027/jan/01/fleeting-encounters-on-london-buses-by-michele-roberts-review-a-brilliant-portrait-of-connection",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 30,
+          "sub_beat": "文學",
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; arts_major_award_or_institution"
+        }
+      ]
+    },
+    {
+      "beat": "AI",
+      "title": "AI 新知",
+      "emoji": "🤖",
+      "items": [
+        {
+          "event_id": "daily_20270102_evt_098",
+          "headline": "實體AI熱潮出現降溫訊號",
+          "context": "實體AI（Physical AI，也就是機器人、自駕等結合物理世界的AI應用）這一年聲勢浩大，但也出現可能降溫的警訊。這股趨勢正在改變工作型態、戰爭型態，還有機器人供應鏈。",
+          "beat": "AI",
+          "thread_text": "Ars Technica 報導，實體AI（Physical AI）這一年聲勢浩大，卻也開始出現可能降溫的警訊。這股趨勢正在改變工作型態、戰爭型態，還有機器人供應鏈的樣貌。\n\n—— 本則來自 Ars Technica，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "實體AI（Physical AI）這一年聲勢浩大，Ars Technica報導卻也開始出現可能降溫的警訊，這股趨勢正在改變工作型態、戰爭型態，還有機器人供應鏈的樣貌。\n\n—— 本則來自 Ars Technica，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "voice_text": "實體AI這一年聲勢浩大，但也開始出現可能降溫的警訊。這股趨勢，正在改變工作型態、戰爭型態，還有機器人供應鏈的樣貌。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "Ars Technica 報導，實體AI（Physical AI）這一年聲勢浩大，卻也開始出現可能降溫的警訊。這股趨勢正在改變工作型態、戰爭型態，還有機器人供應鏈的樣貌。\n\n—— 本則來自 Ars Technica，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "實體AI（Physical AI）這一年聲勢浩大，Ars Technica報導卻也開始出現可能降溫的警訊，這股趨勢正在改變工作型態、戰爭型態，還有機器人供應鏈的樣貌。\n\n—— 本則來自 Ars Technica，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "voice": {
+              "text": "實體AI這一年聲勢浩大，但也開始出現可能降溫的警訊。這股趨勢，正在改變工作型態、戰爭型態，還有機器人供應鏈的樣貌。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "ars_technica_ai",
+              "name": "Ars Technica",
+              "publisher": "Ars Technica",
+              "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+              "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+              "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+              "published_at": "2027-01-01T20:00:59+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "實體AI這一年聲勢浩大但出現可能降溫的警訊，趨勢正改變工作戰爭與機器人供應鏈",
+              "source_id": "ars_technica_ai",
+              "source_title": "Physical AI’s big year came with warning signs of a possible slowdown",
+              "source_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        },
+        {
+          "event_id": "daily_20270102_evt_168",
+          "headline": "社群媒體演算法如何奪回主控",
+          "context": "想戒社群媒體不容易。如果你已經受夠了被演算法主宰的資訊流，卻還沒打算整個放棄社群媒體，其實還是有辦法，重新拿回主導權、讓資訊流為你所用。",
+          "beat": "AI",
+          "thread_text": "TechCrunch 報導，想戒掉社群媒體說起來容易，做起來難。如果你已經受夠了被演算法主宰的資訊流，卻還沒打算整個放棄社群媒體，其實還是有方法，可以重新拿回主導權，讓資訊流為你所用。\n\n—— 本則來自 TechCrunch，2027 年 1 月 2 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "想戒掉社群媒體，說起來容易做起來難。TechCrunch報導，如果你已經受夠了被演算法主宰的資訊流，卻還沒打算整個放棄社群媒體，其實還是有方法可以重新拿回主導權，讓資訊流為你所用。\n\n—— 本則來自 TechCrunch，2027 年 1 月 2 日發佈，讓圖書館員翻譯給你聽。",
+          "voice_text": "想戒掉社群媒體，說起來容易，做起來難。如果你已經受夠了被演算法主宰的資訊流，卻還沒打算整個放棄社群媒體。其實還是有辦法。你可以重新拿回主導權，讓這些資訊流，為你所用。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "TechCrunch 報導，想戒掉社群媒體說起來容易，做起來難。如果你已經受夠了被演算法主宰的資訊流，卻還沒打算整個放棄社群媒體，其實還是有方法，可以重新拿回主導權，讓資訊流為你所用。\n\n—— 本則來自 TechCrunch，2027 年 1 月 2 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "想戒掉社群媒體，說起來容易做起來難。TechCrunch報導，如果你已經受夠了被演算法主宰的資訊流，卻還沒打算整個放棄社群媒體，其實還是有方法可以重新拿回主導權，讓資訊流為你所用。\n\n—— 本則來自 TechCrunch，2027 年 1 月 2 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "voice": {
+              "text": "想戒掉社群媒體，說起來容易，做起來難。如果你已經受夠了被演算法主宰的資訊流，卻還沒打算整個放棄社群媒體。其實還是有辦法。你可以重新拿回主導權，讓這些資訊流，為你所用。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "techcrunch_ai",
+              "name": "TechCrunch",
+              "publisher": "TechCrunch",
+              "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+              "title": "How to regain control of your feed if you’re sticking with social media",
+              "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+              "published_at": "2027-01-02T02:00:00+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "戒社群媒體不容易，但還沒打算放棄的人可以採取步驟重新拿回資訊流主導權",
+              "source_id": "techcrunch_ai",
+              "source_title": "How to regain control of your feed if you’re sticking with social media",
+              "source_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 8,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2"
+        },
+        {
+          "event_id": "daily_20270102_evt_131",
+          "headline": "Sabi推免凝膠腦波感測晶片",
+          "context": "晶片公司Sabi發表新品Nimbus-1，是一款不需要塗抹導電凝膠、隔著頭髮就能讀取腦波訊號的非接觸式EEG晶片。它的輸入電容只有0.5 pF，比德州儀器（TI）的ADS1299低了40倍，不過Sabi目前還沒公布任何真人腦波紀錄。",
+          "beat": "AI",
+          "thread_text": "MarkTechPost 報導，晶片公司Sabi發表新品Nimbus-1，是一款不需要塗抹導電凝膠、隔著頭髮就能讀取腦波訊號的非接觸式EEG晶片。它的輸入電容只有0.5 pF，比德州儀器（TI）的ADS1299低了40倍。不過目前Sabi還沒有公布任何真人腦波紀錄。\n\n—— 本則來自 MarkTechPost，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "晶片公司Sabi發表新品Nimbus-1，MarkTechPost報導這是一款不需要塗抹導電凝膠、隔著頭髮就能讀取腦波訊號的非接觸式EEG晶片，輸入電容只有0.5 pF，比德州儀器（TI）的ADS1299低了40倍，不過Sabi目前還沒有公布任何真人腦波紀錄。\n\n—— 本則來自 MarkTechPost，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "voice_text": "晶片公司Sabi，發表了一款新的腦波感測晶片，叫Nimbus-1。這款晶片不需要塗導電凝膠，隔著頭髮就能讀取腦波訊號。它的輸入電容只有0.5 pF，比德州儀器的同類晶片低了40倍。不過目前為止，Sabi還沒有公布任何真人腦波紀錄。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "MarkTechPost 報導，晶片公司Sabi發表新品Nimbus-1，是一款不需要塗抹導電凝膠、隔著頭髮就能讀取腦波訊號的非接觸式EEG晶片。它的輸入電容只有0.5 pF，比德州儀器（TI）的ADS1299低了40倍。不過目前Sabi還沒有公布任何真人腦波紀錄。\n\n—— 本則來自 MarkTechPost，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "晶片公司Sabi發表新品Nimbus-1，MarkTechPost報導這是一款不需要塗抹導電凝膠、隔著頭髮就能讀取腦波訊號的非接觸式EEG晶片，輸入電容只有0.5 pF，比德州儀器（TI）的ADS1299低了40倍，不過Sabi目前還沒有公布任何真人腦波紀錄。\n\n—— 本則來自 MarkTechPost，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "voice": {
+              "text": "晶片公司Sabi，發表了一款新的腦波感測晶片，叫Nimbus-1。這款晶片不需要塗導電凝膠，隔著頭髮就能讀取腦波訊號。它的輸入電容只有0.5 pF，比德州儀器的同類晶片低了40倍。不過目前為止，Sabi還沒有公布任何真人腦波紀錄。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "marktechpost",
+              "name": "MarkTechPost",
+              "publisher": "MarkTechPost",
+              "summary": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company has not published human recordings. The post Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input appeared first on MarkTechPost .",
+              "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+              "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+              "published_at": "2027-01-01T21:30:39+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "low",
+          "claim_trace": [
+            {
+              "claim": "Sabi發表非接觸式EEG晶片Nimbus-1，輸入電容0.5pF比TI的ADS1299低40倍，尚未公布真人紀錄",
+              "source_id": "marktechpost",
+              "source_title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+              "source_url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": -12,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_3; single_low_tier_source"
+        }
+      ]
+    },
+    {
+      "beat": "ECON",
+      "title": "全球經濟趨勢",
+      "emoji": "📊",
+      "items": [
+        {
+          "event_id": "daily_20270102_evt_083",
+          "headline": "印度股市本週收平盤",
+          "context": "印度股市這週幾乎收平盤。油價變動與聯準會動向，壓低了市場的風險偏好。",
+          "beat": "ECON",
+          "thread_text": "路透社報導，印度股市這週幾乎收平盤，結束本週交易。油價變動與聯準會動向，壓低了市場的風險偏好。\n\n—— 本則來自 Reuters，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "路透社報導，印度股市這週幾乎收平盤。油價的變動，加上聯準會的動向，壓低了市場的風險偏好。\n\n—— 本則來自 Reuters，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "voice_text": "印度股市這週幾乎收平盤。油價變動，還有聯準會的動向，壓低了市場的風險偏好。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "路透社報導，印度股市這週幾乎收平盤，結束本週交易。油價變動與聯準會動向，壓低了市場的風險偏好。\n\n—— 本則來自 Reuters，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "路透社報導，印度股市這週幾乎收平盤。油價的變動，加上聯準會的動向，壓低了市場的風險偏好。\n\n—— 本則來自 Reuters，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "voice": {
+              "text": "印度股市這週幾乎收平盤。油價變動，還有聯準會的動向，壓低了市場的風險偏好。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "Indian shares end the week little changed; oil, Fed dent risk appetite Reuters",
+              "title": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+              "published_at": "2027-01-01T18:28:34+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "印度股市這週收平盤，油價與聯準會動向壓低市場風險偏好",
+              "source_id": "reuters_world_google_news",
+              "source_title": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 35,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20270102_evt_042",
+          "headline": "澳洲經濟走弱 衰退疑慮升高",
+          "context": "持續性的通膨、居高不下的利率，還有下跌的房地產價格，正在讓澳洲的企業與家庭承受壓力，外界預期情況還會更痛苦。",
+          "beat": "ECON",
+          "thread_text": "《紐約時報》報導，持續性的通膨、居高不下的利率，還有下跌的房地產價格，正在讓澳洲的企業與家庭承受壓力，外界預期情況還會更痛苦。\n\n—— 本則來自 The New York Times，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "《紐約時報》報導，澳洲的企業與家庭正承受三重壓力：持續的通膨、居高不下的利率，以及下跌的房地產價格，外界預期情況還會更痛苦。\n\n—— 本則來自 The New York Times，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "voice_text": "澳洲的經濟正在走弱，外界對衰退的擔心也在升高。持續的通膨、居高不下的利率，還有下跌的房地產價格，都讓澳洲的企業跟家庭吃不消。情況預期還會更痛苦。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "《紐約時報》報導，持續性的通膨、居高不下的利率，還有下跌的房地產價格，正在讓澳洲的企業與家庭承受壓力，外界預期情況還會更痛苦。\n\n—— 本則來自 The New York Times，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "《紐約時報》報導，澳洲的企業與家庭正承受三重壓力：持續的通膨、居高不下的利率，以及下跌的房地產價格，外界預期情況還會更痛苦。\n\n—— 本則來自 The New York Times，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "voice": {
+              "text": "澳洲的經濟正在走弱，外界對衰退的擔心也在升高。持續的通膨、居高不下的利率，還有下跌的房地產價格，都讓澳洲的企業跟家庭吃不消。情況預期還會更痛苦。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "nyt_business",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
+              "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+              "url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+              "published_at": "2027-01-01T13:00:26+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "持續通膨、高利率與房價下跌讓澳洲企業與家庭承壓，外界預期情況還會更痛苦",
+              "source_id": "nyt_business",
+              "source_title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+              "source_url": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 28,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_2; economy_macro_policy"
+        },
+        {
+          "event_id": "daily_20270102_evt_020",
+          "headline": "加拿大車稅從25%升至35%",
+          "context": "這波美加汽車關稅風波，白宮週四（12月31日）公布具體數字：加拿大乘用車與汽車零件關稅，從25%調高到35%，不過比川普先前揚言要『翻倍』的門檻低。符合美墨加協定優惠待遇的車輛與零件，只課徵非美國產製部分的價值。加拿大方面則強硬回應，讓這場關稅戰有機會繼續升級。",
+          "beat": "ECON",
+          "thread_text": "同一波汽車關稅風波裡，白宮週四（12月31日）公布了具體數字：加拿大乘用車與汽車零件關稅，從25%調高到35%，比川普先前揚言要『翻倍』的門檻低一些。《衛報》報導，符合《美墨加協定》優惠待遇的加拿大車輛與零件，關稅只會課徵非美國產製部分的價值；至於核心汽車零件，則要面對35%的從價關稅。《紐約時報》報導，加拿大方面做出強硬回應，讓這場關稅戰有機會繼續以牙還牙地升級。\n\n—— 本則整理自 The Guardian、The New York Times 與 Reuters 於 2027 年 1 月 1 日發佈的報導。",
+          "threads_text": "同一波汽車關稅風波的具體數字出來了：白宮週四（12月31日）宣布，加拿大乘用車與汽車零件關稅，從25%調高到35%，比川普先前揚言要『翻倍』的門檻低一些。符合《美墨加協定》優惠待遇的加拿大車輛與零件，關稅只會課徵非美國產製部分的價值；核心汽車零件則要面對35%的從價關稅。加拿大方面做出強硬回應，讓這場關稅戰有機會繼續以牙還牙地升級。\n\n—— 本則整理自 The Guardian、The New York Times 與 Reuters 於 2027 年 1 月 1 日發佈的報導。",
+          "voice_text": "美國對加拿大汽車關稅的戰爭，又多了具體數字。白宮說，加拿大乘用車與汽車零件關稅，從25%調高到35%。這比川普先前揚言要『翻倍』的門檻低一些。符合美墨加協定優惠待遇的車輛和零件，關稅只課非美國產製部分的價值。加拿大方面的回應很強硬，這場關稅戰，還有機會繼續以牙還牙升級。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "同一波汽車關稅風波裡，白宮週四（12月31日）公布了具體數字：加拿大乘用車與汽車零件關稅，從25%調高到35%，比川普先前揚言要『翻倍』的門檻低一些。《衛報》報導，符合《美墨加協定》優惠待遇的加拿大車輛與零件，關稅只會課徵非美國產製部分的價值；至於核心汽車零件，則要面對35%的從價關稅。《紐約時報》報導，加拿大方面做出強硬回應，讓這場關稅戰有機會繼續以牙還牙地升級。\n\n—— 本則整理自 The Guardian、The New York Times 與 Reuters 於 2027 年 1 月 1 日發佈的報導。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "同一波汽車關稅風波的具體數字出來了：白宮週四（12月31日）宣布，加拿大乘用車與汽車零件關稅，從25%調高到35%，比川普先前揚言要『翻倍』的門檻低一些。符合《美墨加協定》優惠待遇的加拿大車輛與零件，關稅只會課徵非美國產製部分的價值；核心汽車零件則要面對35%的從價關稅。加拿大方面做出強硬回應，讓這場關稅戰有機會繼續以牙還牙地升級。\n\n—— 本則整理自 The Guardian、The New York Times 與 Reuters 於 2027 年 1 月 1 日發佈的報導。"
+              ]
+            },
+            "voice": {
+              "text": "美國對加拿大汽車關稅的戰爭，又多了具體數字。白宮說，加拿大乘用車與汽車零件關稅，從25%調高到35%。這比川普先前揚言要『翻倍』的門檻低一些。符合美墨加協定優惠待遇的車輛和零件，關稅只課非美國產製部分的價值。加拿大方面的回應很強硬，這場關稅戰，還有機會繼續以牙還牙升級。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_business",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tariff, and for Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under the US-Canada-Mexico Agreement on trade, the ⁠tariff will apply only to the value of non-US content in the vehicle or part, the White House said. Continue reading...",
+              "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+              "published_at": "2027-01-01T07:20:27+08:00"
+            },
+            {
+              "source_id": "nyt_business",
+              "name": "The New York Times",
+              "publisher": "The New York Times",
+              "summary": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+              "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+              "url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+              "published_at": "2027-01-01T10:39:54+08:00"
+            },
+            {
+              "source_id": "reuters_world_google_news",
+              "name": "Reuters",
+              "publisher": "Reuters",
+              "summary": "US raises tariff on Canadian autos, intensifying trade war Reuters",
+              "title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+              "published_at": "2027-01-01T18:10:54+08:00"
+            }
+          ],
+          "source_count": 3,
+          "confidence": "high",
+          "claim_trace": [
+            {
+              "claim": "白宮宣布加拿大乘用車與汽車零件關稅從25%調高到35%，低於川普先前揚言的翻倍門檻",
+              "source_id": "guardian_business",
+              "source_title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+              "source_url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+              "support_type": "direct"
+            },
+            {
+              "claim": "加拿大對此做出強硬回應，恐引發以牙還牙的關稅戰升級",
+              "source_id": "nyt_business",
+              "source_title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+              "source_url": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+              "support_type": "direct"
+            },
+            {
+              "claim": "美國調高加拿大汽車關稅，貿易戰加劇",
+              "source_id": "reuters_world_google_news",
+              "source_title": "US raises tariff on Canadian autos, intensifying trade war - Reuters",
+              "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 28,
+          "opinion_level": "none",
+          "selection_reason": "multi_source_confirmed; source_tier_1; source_tier_2; economy_macro_policy; same_topic_already_selected"
+        },
+        {
+          "event_id": "daily_20270102_evt_041",
+          "headline": "2027景氣預測軟著陸或硬摔",
+          "context": "倫敦金融城與華爾街分析師對2027年景氣的主流看法偏樂觀：全球經濟穩定成長、通膨降溫，美國的AI熱潮能軟著陸。不過也有人警告，強硬對抗的白宮政策，加上AI前景的不確定性，可能讓全球經濟重摔。Syz Group投資長夏爾-亨利·蒙紹（Charles-Henry Monchau）就說：『一年前，很少有預測者把荷莫茲海峽封鎖這種事，算進他們的情境裡。』",
+          "beat": "ECON",
+          "thread_text": "《衛報》報導，倫敦金融城與華爾街分析師對2027年景氣的主流看法偏樂觀：全球經濟會穩定成長、通膨降溫，美國的AI熱潮能軟著陸；各國央行會進一步升息，企業獲利成長也會帶動股市上漲。不過也有人持不同意見，認為強硬對抗的白宮政策，加上AI前景的不確定性，可能讓全球經濟迎來一場重摔。Syz Group投資長夏爾-亨利·蒙紹（Charles-Henry Monchau）就說：『一年前，很少有預測者把荷莫茲海峽封鎖這種事，算進他們的情境裡。』\n\n—— 本則來自 The Guardian，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "倫敦金融城與華爾街分析師對2027年景氣的主流看法偏樂觀，《衛報》報導他們預期全球經濟會穩定成長、通膨降溫、美國的AI熱潮能軟著陸，各國央行會進一步升息，企業獲利成長也會帶動股市上漲。但也有人持不同意見，認為強硬對抗的白宮政策，加上AI前景的不確定性，可能讓全球經濟重摔。Syz Group投資長夏爾-亨利·蒙紹就說：『一年前，很少有預測者把荷莫茲海峽封鎖這種事，算進他們的情境裡。』\n\n—— 本則來自 The Guardian，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "voice_text": "倫敦金融城跟華爾街的分析師，對2027年的景氣看法偏樂觀。主流預測是，全球經濟會穩定成長，通膨降溫，美國的AI熱潮能軟著陸。各國央行會進一步升息，企業獲利成長，也會帶動股市上漲。不過也有人持不同意見。他們認為，強硬對抗的白宮政策，加上AI前景的不確定性，可能讓全球經濟重摔一跤。一位投資長蒙紹說，一年前很少人料到。沒人把荷莫茲海峽可能封鎖這種事，算進自己的預測情境裡。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "《衛報》報導，倫敦金融城與華爾街分析師對2027年景氣的主流看法偏樂觀：全球經濟會穩定成長、通膨降溫，美國的AI熱潮能軟著陸；各國央行會進一步升息，企業獲利成長也會帶動股市上漲。不過也有人持不同意見，認為強硬對抗的白宮政策，加上AI前景的不確定性，可能讓全球經濟迎來一場重摔。Syz Group投資長夏爾-亨利·蒙紹（Charles-Henry Monchau）就說：『一年前，很少有預測者把荷莫茲海峽封鎖這種事，算進他們的情境裡。』\n\n—— 本則來自 The Guardian，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "倫敦金融城與華爾街分析師對2027年景氣的主流看法偏樂觀，《衛報》報導他們預期全球經濟會穩定成長、通膨降溫、美國的AI熱潮能軟著陸，各國央行會進一步升息，企業獲利成長也會帶動股市上漲。但也有人持不同意見，認為強硬對抗的白宮政策，加上AI前景的不確定性，可能讓全球經濟重摔。Syz Group投資長夏爾-亨利·蒙紹就說：『一年前，很少有預測者把荷莫茲海峽封鎖這種事，算進他們的情境裡。』\n\n—— 本則來自 The Guardian，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "voice": {
+              "text": "倫敦金融城跟華爾街的分析師，對2027年的景氣看法偏樂觀。主流預測是，全球經濟會穩定成長，通膨降溫，美國的AI熱潮能軟著陸。各國央行會進一步升息，企業獲利成長，也會帶動股市上漲。不過也有人持不同意見。他們認為，強硬對抗的白宮政策，加上AI前景的不確定性，可能讓全球經濟重摔一跤。一位投資長蒙紹說，一年前很少人料到。沒人把荷莫茲海峽可能封鎖這種事，算進自己的預測情境裡。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "guardian_business",
+              "name": "The Guardian",
+              "publisher": "The Guardian",
+              "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.” Continue reading...",
+              "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+              "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+              "published_at": "2027-01-01T13:00:10+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "倫敦金融城與華爾街分析師主流看法偏樂觀但部分人警告白宮政策與AI不確定性恐致經濟重摔，蒙紹以荷莫茲海峽為例說明預測的不確定性",
+              "source_id": "guardian_business",
+              "source_title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+              "source_url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    },
+    {
+      "beat": "PTS_LOCAL",
+      "title": "公視在地新聞",
+      "emoji": "🇹🇼",
+      "items": [
+        {
+          "event_id": "daily_20270102_evt_052",
+          "headline": "紫南宮元旦發錢母湧10萬人潮",
+          "context": "1月1日元旦當天，南投竹山紫南宮湧入超過10萬人潮，排隊隊伍超過7公里，大家都是來領『羊年』招財錢母。同一天，台中新任市長何欣純也舉行上任後首場元旦升旗典禮，吸引近2萬名民眾參加。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "公視報導，1月1日元旦當天，南投竹山紫南宮湧入超過10萬人潮，排隊隊伍超過7公里，大家都是來領『羊年』招財錢母。同一天，台中新任市長何欣純，也舉行了上任後的首場元旦升旗典禮，吸引近2萬名民眾參加。\n\n—— 本則來自 公視，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "南投竹山紫南宮在1月1日元旦當天湧入超過10萬人潮，排隊隊伍超過7公里，大家都是來領『羊年』招財錢母。公視報導，同一天台中新任市長何欣純也舉行了上任後的首場元旦升旗典禮，吸引近2萬名民眾參加。\n\n—— 本則來自 公視，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "voice_text": "1月1日元旦當天，南投竹山紫南宮湧入超過10萬人潮。排隊隊伍，長達超過7公里。大家都是來領『羊年』招財錢母的。同一天，台中新任市長何欣純，舉行了上任後的首場元旦升旗典禮。這場升旗典禮，吸引了近2萬名民眾參加。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "公視報導，1月1日元旦當天，南投竹山紫南宮湧入超過10萬人潮，排隊隊伍超過7公里，大家都是來領『羊年』招財錢母。同一天，台中新任市長何欣純，也舉行了上任後的首場元旦升旗典禮，吸引近2萬名民眾參加。\n\n—— 本則來自 公視，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "南投竹山紫南宮在1月1日元旦當天湧入超過10萬人潮，排隊隊伍超過7公里，大家都是來領『羊年』招財錢母。公視報導，同一天台中新任市長何欣純也舉行了上任後的首場元旦升旗典禮，吸引近2萬名民眾參加。\n\n—— 本則來自 公視，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "voice": {
+              "text": "1月1日元旦當天，南投竹山紫南宮湧入超過10萬人潮。排隊隊伍，長達超過7公里。大家都是來領『羊年』招財錢母的。同一天，台中新任市長何欣純，舉行了上任後的首場元旦升旗典禮。這場升旗典禮，吸引了近2萬名民眾參加。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "今（1）日是2027年元旦，南投竹山紫南宮一早就湧入超過10萬人潮，排隊隊伍超過7公里，大家都要來領羊年招財錢母；另外在台中，新任市長何欣純也舉行上任後的首場元旦升旗典禮，吸引近2萬名民眾共襄盛舉。",
+              "title": "竹山紫南宮元旦發羊年錢母 湧逾10萬人排隊長達7公里",
+              "url": "https://news.pts.org.tw/article/842637",
+              "published_at": "2027-01-01T14:42:16+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "南投竹山紫南宮元旦湧入逾10萬人潮排隊逾7公里領錢母，台中新任市長何欣純同日舉行首場元旦升旗典禮吸引近2萬人",
+              "source_id": "pts_news",
+              "source_title": "竹山紫南宮元旦發羊年錢母 湧逾10萬人排隊長達7公里",
+              "source_url": "https://news.pts.org.tw/article/842637",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        },
+        {
+          "event_id": "daily_20270102_evt_045",
+          "headline": "連假首日國道塞車 冷氣團接力報到",
+          "context": "元旦連假首日（1月1日），國道5號南向出現車潮，高公局預計傍晚6點才會紓解。天氣方面，受大陸冷氣團影響，元旦到明天（1月3日，週日）都偏冷；下週一（1月4日）白天回溫，下週二（1月5日）起又有一波冷空氣，週三（1月6日）強烈大陸冷氣團南下，下週四晚間到下週五清晨（1月7日晚間至1月8日清晨），台南以北和東半部地區可能出現10°C以下低溫。",
+          "beat": "PTS_LOCAL",
+          "thread_text": "高公局表示，元旦連假首日（1月1日），國道5號南向出現車潮，預計傍晚6點才會紓解。公視報導，這波大陸冷氣團影響下，元旦到這個週日（1月3日）天氣都偏冷；下週一（1月4日）白天回溫，下週二（1月5日）起又有一波冷空氣南下，溫度再度下降，週三（1月6日）強烈大陸冷氣團到來，天氣更冷，尤其下週四晚間到下週五清晨（1月7日晚間至1月8日清晨），台南以北和東半部地區有可能出現10°C以下的低溫。\n\n—— 本則來自 公視，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "threads_text": "元旦連假首日（1月1日），國道5號南向出現車潮，高公局預計傍晚6點才會紓解。公視報導，這波大陸冷氣團影響下，元旦到這個週日（1月3日）天氣都偏冷，下週一（1月4日）白天才會回溫；不過下週二（1月5日）起又有一波冷空氣南下，週三（1月6日）強烈大陸冷氣團到來，天氣更冷，尤其下週四晚間到下週五清晨（1月7日晚間至1月8日清晨），台南以北和東半部地區有可能出現10°C以下的低溫。\n\n—— 本則來自 公視，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。",
+          "voice_text": "元旦連假第一天，也就是1月1日，國道5號南向開始出現車潮。高公局說，要到傍晚6點才會紓解。這波冷氣團影響下，元旦到這個週日（1月3日）天氣都偏冷。下週一（1月4日）白天會回溫。下週二（1月5日）起，又有一波冷空氣南下，溫度再度下降。週三（1月6日），強烈的大陸冷氣團到來，天氣更冷。尤其下週四晚間到下週五清晨，也就是1月7日晚間到1月8日清晨。台南以北和東半部地區，有可能出現10度以下的低溫。",
+          "platform_outputs": {
+            "x": {
+              "max_chars": 280,
+              "posts": [
+                "高公局表示，元旦連假首日（1月1日），國道5號南向出現車潮，預計傍晚6點才會紓解。公視報導，這波大陸冷氣團影響下，元旦到這個週日（1月3日）天氣都偏冷；下週一（1月4日）白天回溫，下週二（1月5日）起又有一波冷空氣南下，溫度再度下降，週三（1月6日）強烈大陸冷氣團到來，天氣更冷，尤其下週四晚間到下週五清晨（1月7日晚間至1月8日清晨），台南以北和東半部地區有可能出現10°C以下的低溫。\n\n—— 本則來自 公視，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "threads": {
+              "max_chars": 500,
+              "posts": [
+                "元旦連假首日（1月1日），國道5號南向出現車潮，高公局預計傍晚6點才會紓解。公視報導，這波大陸冷氣團影響下，元旦到這個週日（1月3日）天氣都偏冷，下週一（1月4日）白天才會回溫；不過下週二（1月5日）起又有一波冷空氣南下，週三（1月6日）強烈大陸冷氣團到來，天氣更冷，尤其下週四晚間到下週五清晨（1月7日晚間至1月8日清晨），台南以北和東半部地區有可能出現10°C以下的低溫。\n\n—— 本則來自 公視，2027 年 1 月 1 日發佈，讓圖書館員翻譯給你聽。"
+              ]
+            },
+            "voice": {
+              "text": "元旦連假第一天，也就是1月1日，國道5號南向開始出現車潮。高公局說，要到傍晚6點才會紓解。這波冷氣團影響下，元旦到這個週日（1月3日）天氣都偏冷。下週一（1月4日）白天會回溫。下週二（1月5日）起，又有一波冷空氣南下，溫度再度下降。週三（1月6日），強烈的大陸冷氣團到來，天氣更冷。尤其下週四晚間到下週五清晨，也就是1月7日晚間到1月8日清晨。台南以北和東半部地區，有可能出現10度以下的低溫。"
+            }
+          },
+          "sources": [
+            {
+              "source_id": "pts_news",
+              "name": "公視",
+              "publisher": "公視",
+              "summary": "元旦連假第1天，高公局表示，目前國道5號南向，已開始出現車潮，預計要到晚間6時才會紓解。至於天氣部分，因大陸冷氣團影響，元旦到週日天氣都偏冷，除了下週一白天回溫，下週二開始，另一波冷空氣影響，溫度又開始下降，週三強烈大陸冷氣團南下還會更冷，尤其是下週四晚間到下週五清晨，台南以北和東半部地區，有可能出現10°C以下低溫。",
+              "title": "連假首日國道車潮湧現 天氣偏冷下週一回溫",
+              "url": "https://news.pts.org.tw/article/842643",
+              "published_at": "2027-01-01T13:57:30+08:00"
+            }
+          ],
+          "source_count": 1,
+          "confidence": "medium",
+          "claim_trace": [
+            {
+              "claim": "元旦連假首日國道5號南向出現車潮預計傍晚6點紓解，冷氣團影響天氣偏冷到1月3日，之後多波冷空氣接力到1月7至8日恐低於10度",
+              "source_id": "pts_news",
+              "source_title": "連假首日國道車潮湧現 天氣偏冷下週一回溫",
+              "source_url": "https://news.pts.org.tw/article/842643",
+              "support_type": "direct"
+            }
+          ],
+          "tw_highlight": false,
+          "selection_score": 15,
+          "single_source_warning": true,
+          "opinion_level": "none",
+          "selection_reason": "source_tier_1"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_feeds_checked": 27,
+    "total_feeds_failed": 0,
+    "total_feeds_failed_remote_blocked": 0,
+    "total_articles_fetched": 261,
+    "total_articles_after_filter": 248,
+    "total_events_merged": 194,
+    "total_events_selected": 18,
+    "tw_highlights_count": 3
+  },
+  "dropped_events": [
+    {
+      "event_id": "daily_20270102_evt_006",
+      "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "selection_score": 0,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20270102_evt_001",
+      "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "selection_score": -32,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20270102_evt_003",
+      "headline": "AI is coming up with math that even experts find strange",
+      "selection_score": -32,
+      "drop_reason": "reported_recently"
+    },
+    {
+      "event_id": "daily_20270102_evt_015",
+      "headline": "Rwanda deepens role in Congo conflict despite peace push, UN report says - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_031",
+      "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_138",
+      "headline": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_191",
+      "headline": "Historic election gains put new faces in power as Congress convenes - Reuters",
+      "selection_score": 40,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_132",
+      "headline": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_179",
+      "headline": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_186",
+      "headline": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_193",
+      "headline": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "selection_score": 33,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_151",
+      "headline": "Geese on the Grammys, Psyop Accusations and the Perils of Being Cool",
+      "selection_score": 23,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_009",
+      "headline": "'The toughest year for Cubans' - BBC reports from Havana",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_010",
+      "headline": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_011",
+      "headline": "Cuba releases dissident detained shortly after US attack, activist group says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_012",
+      "headline": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_013",
+      "headline": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_014",
+      "headline": "Mary Bell, notorious British child killer, has died, BBC reports - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_017",
+      "headline": "New York sued over children's online safety law - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_018",
+      "headline": "Lana Del Rey announces two new albums in 2027: Stove and You’ve Got a Friend",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_019",
+      "headline": "Trump bans money transfers from US to Somalia, threatening vital lifeline - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_021",
+      "headline": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_022",
+      "headline": "Norfolk Southern reaches $165 million settlements tied to 2023 Ohio train derailment - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_025",
+      "headline": "Sovereign funds cut US investments as Asia and AI attract more capital - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_027",
+      "headline": "South Africans turn to drones to help tackle sky-high crime rate",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_028",
+      "headline": "South Korea exports post best year in more than half a century on AI boom - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_032",
+      "headline": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_033",
+      "headline": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_035",
+      "headline": "Growth sacrifice from rate hikes low, India cenbank chief tells Times of India - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_044",
+      "headline": "俄烏48小時新年停火 新一輪換俘700人",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_053",
+      "headline": "倫敦眼煙火、凱旋門光雕秀 歐洲各地城市喜迎2027",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_059",
+      "headline": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_060",
+      "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_061",
+      "headline": "‘I’ve completely stopped using the oven’: how British households cope with ever-higher energy bills",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_063",
+      "headline": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_064",
+      "headline": "China vows countermeasures over US law banning Chinese cars - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_065",
+      "headline": "Man kills 9-year-old Roma girl in Hungary shooting, shocking nation - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_067",
+      "headline": "川普空襲施壓　古巴前總統卡斯楚新年談話籲團結",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_068",
+      "headline": "高市早苗新年誓言打造富強日本　連2年缺席能登地震追悼式惹議",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_072",
+      "headline": "Alice Winn: ‘Bridget Jones’s Diary is still one of the funniest books I’ve ever read’",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_074",
+      "headline": "The musicians you need to know in 2027: ‘Leeds-tronica’ duo Kiosk dance with the ghosts of Cabaret Voltaire",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_080",
+      "headline": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_081",
+      "headline": "金正恩2026公開活動12年新高　金主愛亮相39次展存在感",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_082",
+      "headline": "泰國「危險7日」　新年前3天交通事故奪109命",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_084",
+      "headline": "韓星Rain緬甸跨年演出惹議　民團指贊助銀行涉軍方",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_085",
+      "headline": "泰國總理新年談話聚焦經濟轉型　未提AI與災害治理",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_086",
+      "headline": "開雲執行長言論趕跑Gucci富裕熟客及一般買家　精品業更艱困",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_087",
+      "headline": "EU opposes any unilateral change across Taiwan Strait, spokesperson says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_088",
+      "headline": "Survivors of Swiss New Year bar fire struggle to heal - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_089",
+      "headline": "英國無菸世代禁令生效開歐洲先河　2009年後出生者終身禁買菸",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_090",
+      "headline": "India RBI receives $166.88 billion under concessional forex swap schemes - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_091",
+      "headline": "川普海湖俱樂部跨年冠蓋雲集　韓媒：台灣金寶董事長出席",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_092",
+      "headline": "Foreign buying of Indian bonds jumps 65% in 2026; index inclusion key for 2027 - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_093",
+      "headline": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_094",
+      "headline": "In pictures: World rings in new year with spectacular celebrations",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_096",
+      "headline": "Binance Wallet suspends crypto relay services after security incident - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_097",
+      "headline": "The best recent poetry – review roundup",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_099",
+      "headline": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_100",
+      "headline": "Coffin prayers and snow cricket: photos of the day – Friday",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_101",
+      "headline": "India cuts windfall tax on diesel exports to zero - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_102",
+      "headline": "Victims of devastating Swiss bar fire gather to remember dead, one year on - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_103",
+      "headline": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_104",
+      "headline": "「粉紅戰士」女駭客打擊偷拍網站　7.5萬部影片換成自己坐馬桶",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_105",
+      "headline": "總統元旦肯定台灣經濟成長 強調台灣、中國製造勿混為一談",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_107",
+      "headline": "藍綠共同出席總統府升旗典禮 賴總統與韓院長握手致意",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_108",
+      "headline": "全國多家醫院迎接元旦寶寶 2026新生兒估計跌破10萬人",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_109",
+      "headline": "禁廚餘養豬首日稽查 37場查獲3場違規",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_110",
+      "headline": "匿名免費梅毒快篩擴至35歲以下 服務院所增至113家",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_111",
+      "headline": "基隆新任里長許家睿涉毒駕肇事 訊後6萬交保",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_112",
+      "headline": "元旦假期各地寒冷 明清晨北部低溫恐探10℃以下",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_113",
+      "headline": "若領國民年金、中低收入補助 普發一萬採直接入帳",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_114",
+      "headline": "面對共軍擾台 總統：有信心守護主權、安全",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_115",
+      "headline": "民調顯示近4成民眾不安心 賴清德指示研究移走水庫光電板",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_116",
+      "headline": "賴總統首公開表態 符合死刑判決要件就會依法執行",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_117",
+      "headline": "睽違5年元旦日出再現 阿里山遊客清晨一睹曙光",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_118",
+      "headline": "喀什米爾雪崩釀65死 印度總理莫迪哀悼",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_119",
+      "headline": "LINE假檔案暗藏木馬 恐竄改防毒設定竊資料",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_120",
+      "headline": "川普簽署法案禁中俄、北韓等國 電動車輛進口、製造及銷售15年",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_121",
+      "headline": "川普控古巴資助美境內抗議行動 無人機威脅海湖莊園",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_122",
+      "headline": "台中新社某香菇寮 疑施作太陽能板焊接不慎起火",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_123",
+      "headline": "台南三合院平房火警 8旬獨居夫妻送醫不治",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_125",
+      "headline": "教宗良十四世主持新年彌撒　呼籲信眾勿崇拜權力",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_127",
+      "headline": "野狼保育有成重返羅馬郊區 人狼共存成新課題",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_128",
+      "headline": "因服裝參考達賴僧袍引爭議  《沙丘》3中國如期上映",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_129",
+      "headline": "印屬喀什米爾雪崩村莊遭埋 釀65死、多人失蹤",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_130",
+      "headline": "李雅萍離任前受訪  談台灣防衛借鏡以色列經驗",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_133",
+      "headline": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_134",
+      "headline": "日本新年假期暴雪強風　逾百航班取消、北陸單日降雪恐100公分",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_136",
+      "headline": "歐盟停止進口俄羅斯液化天然氣　禁令正式生效",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_139",
+      "headline": "Russ Winstanley obituary",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_144",
+      "headline": "印控克什米爾近40年最嚴重雪崩　救災究責同步進行",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_145",
+      "headline": "Pope warns against 'worship of power' in New Year homily - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_149",
+      "headline": "美馬里蘭州購物廣場新年爆槍擊　釀1死多傷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_155",
+      "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_156",
+      "headline": "US strikes stir hopes among Cuban exiles of recovering lost property - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_158",
+      "headline": "Powerful storm threatens second tornado near Los Angeles",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_162",
+      "headline": "Inside Havana shipyard targeted by US strikes",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_163",
+      "headline": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_164",
+      "headline": "古巴首度帶國際媒體查看空襲現場　稱無人機僅供防禦",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_166",
+      "headline": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_169",
+      "headline": "The week around the world in 20 pictures",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_170",
+      "headline": "Three Trump-backed projects win panel's approval as allies rush to reshape Washington - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_171",
+      "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_174",
+      "headline": "美國跨年慶祝活動變調　槍擊事件頻傳多人死傷",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_176",
+      "headline": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_178",
+      "headline": "Hungarians hold candlelit vigil for slain Roma girl - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_181",
+      "headline": "印度克什米爾雪崩死亡人數增至72人　另有10人失蹤",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_182",
+      "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_183",
+      "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_185",
+      "headline": "紐約曼哈頓東村發生卡車爆炸事件　至少3人受傷送醫",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_188",
+      "headline": "Russia, Ukraine accuse each other of thousands of New Year truce violations - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_190",
+      "headline": "At least 29 members of Colombian armed group killed in bombing, president says - Reuters",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_192",
+      "headline": "Truck explosion in New York City injures eight people",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_194",
+      "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "selection_score": 15,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_004",
+      "headline": "Tell Us About Your January Reading Challenge",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_005",
+      "headline": "Meet Eldar Isgandarov, the Breakout Star of ‘The Debut' and ‘Club Kid’",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_007",
+      "headline": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_008",
+      "headline": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_024",
+      "headline": "New Traitors contestants include professional poker player and wrestler",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_040",
+      "headline": "The year ahead: What the world can expect in 2027",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_048",
+      "headline": "The 52 must-see TV shows for 2027",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_049",
+      "headline": "‘Bawling, I told my husband: I’m gonna get fired’: Sarah Greene, the Bad Sisters badass, on explosive new show Grown Ups",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_050",
+      "headline": "New Year’s Day TV: Suranne Jones returns as vengeful Doctor Foster – and she’s getting married",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_056",
+      "headline": "The Pitt to The Wanted Man: the seven best shows to stream this week",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_057",
+      "headline": "Listen and learn: should we be taking a leaf out of Germany’s booming audiobooks for kids?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_062",
+      "headline": "The Twin review – double Jamie Dornan makes for irresistible fun",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_066",
+      "headline": "Books to look out for in 2027 – nonfiction",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_071",
+      "headline": "The best theatre to stream this month: Tamsin Greig welcomes you to Cranford",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_073",
+      "headline": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_075",
+      "headline": "How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_076",
+      "headline": "8 Things Our Critics Are Looking Forward to in 2027",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_077",
+      "headline": "23 Fun Things to Do in N.Y.C. in January",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_078",
+      "headline": "He Spent His Life Collecting Art, but Couldn’t Escape His Family’s Past",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_079",
+      "headline": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_095",
+      "headline": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_126",
+      "headline": "Books Our Editors Loved This Week",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_137",
+      "headline": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_140",
+      "headline": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_141",
+      "headline": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_142",
+      "headline": "Stories They Don’t Tell at the Lucas Museum",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_146",
+      "headline": "Cuba’s Castro makes first address since US attack",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_147",
+      "headline": "Patti LuPone, ‘Real Housewives’ and More Star in Off Broadway Shows in January",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_148",
+      "headline": "Kashmiri man mourns 28 family members killed in avalanche",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_150",
+      "headline": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_152",
+      "headline": "Five Horror Movies to Stream Now",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_153",
+      "headline": "Franklin expedition wreck dives paused: What it means for the mystery",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_154",
+      "headline": "Review: Puccini’s ‘Fanciulla,’ Newly Staged at the Met Opera",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_157",
+      "headline": "Chinese astronauts ring in 2027 from orbit",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_159",
+      "headline": "Israeli tanks advance in southern Syria on first day of 2027",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_160",
+      "headline": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_161",
+      "headline": "New Year floods and landslides hit Indonesia",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_165",
+      "headline": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_167",
+      "headline": "Cuba relying on China to develop drones, US intel assessment claims",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_172",
+      "headline": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_175",
+      "headline": "What might happen if the global cost of living crisis continues?",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_177",
+      "headline": "T Magazine’s Most Popular Long Reads of 2026",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_180",
+      "headline": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_187",
+      "headline": "Thousands take part in Dutch new year dive into sea",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_189",
+      "headline": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "selection_score": 8,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_036",
+      "headline": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - Reuters",
+      "selection_score": 0,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_002",
+      "headline": "CV House / WINTERI Arquitectura",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_023",
+      "headline": "Gaochuang WORLD Industrial Park / gad",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_030",
+      "headline": "Bibury Building / Cho and Partners",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_034",
+      "headline": "Dapur Naga Communal Kitchen and Dining Space / Bamboo U",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_038",
+      "headline": "How to Frame the Landscape: Design Strategies Applied to Residences",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_043",
+      "headline": "\"Nature is an Incredible Teacher\": Jenny Sabin on the Fusion of the Digital, Biological and Physical in Louisiana Channel Interview",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_046",
+      "headline": "Nuovo Cam.Polo / INOUTarchitettura",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_047",
+      "headline": "Happy new year from Dezeen!",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_051",
+      "headline": "CCA's Exhibition Exploring Álvaro Siza's Approach to City-Making on View Until February 2027",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_054",
+      "headline": "Circle Club / Studionomad",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_058",
+      "headline": "Beyond the Lines: 11 Tennis Projects from Clubhouses to Stadiums",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_070",
+      "headline": "Lakeside Gallery Residence / Atelier Échelle",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_124",
+      "headline": "House of Verdizela / Estúdio AMATAM",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_143",
+      "headline": "Sōko Restaurant / CAAM Arquitectos",
+      "selection_score": -12,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_029",
+      "headline": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "selection_score": -30,
+      "drop_reason": "beat_limit_reached"
+    },
+    {
+      "event_id": "daily_20270102_evt_106",
+      "headline": "What Is a Distillation Attack? How It Works and Defenses",
+      "selection_score": -12,
+      "drop_reason": "total_limit_reached"
+    }
+  ]
+}
